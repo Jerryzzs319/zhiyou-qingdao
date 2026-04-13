@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Maritime Intelligence - Edit Profile</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "surface-container-highest": "#e1e3e4",
+                        "surface-container": "#edeeef",
+                        "surface": "#f8f9fa",
+                        "secondary-container": "#72aafe",
+                        "on-tertiary-fixed": "#001f27",
+                        "tertiary": "#00222b",
+                        "on-surface-variant": "#43474f",
+                        "surface-container-low": "#f3f4f5",
+                        "on-primary-fixed-variant": "#1f477b",
+                        "surface-dim": "#d9dadb",
+                        "on-primary-container": "#799dd6",
+                        "outline-variant": "#c3c6d1",
+                        "on-secondary": "#ffffff",
+                        "secondary-fixed-dim": "#a8c8ff",
+                        "on-primary": "#ffffff",
+                        "surface-tint": "#3a5f94",
+                        "inverse-primary": "#a7c8ff",
+                        "error-container": "#ffdad6",
+                        "tertiary-fixed": "#b3ebff",
+                        "on-error-container": "#93000a",
+                        "on-secondary-fixed-variant": "#004689",
+                        "on-tertiary-container": "#00aacc",
+                        "primary-fixed-dim": "#a7c8ff",
+                        "surface-variant": "#e1e3e4",
+                        "error": "#ba1a1a",
+                        "surface-bright": "#f8f9fa",
+                        "on-surface": "#191c1d",
+                        "inverse-surface": "#2e3132",
+                        "background": "#f8f9fa",
+                        "primary": "#001e40",
+                        "secondary": "#175ead",
+                        "surface-container-lowest": "#ffffff",
+                        "tertiary-fixed-dim": "#4cd6fb",
+                        "tertiary-container": "#003946",
+                        "inverse-on-surface": "#f0f1f2",
+                        "surface-container-high": "#e7e8e9",
+                        "on-secondary-fixed": "#001b3c",
+                        "on-secondary-container": "#003d79",
+                        "on-tertiary-fixed-variant": "#004e5f",
+                        "primary-container": "#003366",
+                        "on-error": "#ffffff",
+                        "secondary-fixed": "#d5e3ff",
+                        "on-background": "#191c1d",
+                        "primary-fixed": "#d5e3ff",
+                        "on-tertiary": "#ffffff",
+                        "on-primary-fixed": "#001b3c",
+                        "outline": "#737780"
+                    },
+                    fontFamily: {
+                        "headline": ["Manrope"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(20px);
+        }
+    </style>
+</head>
+<body class="bg-surface font-body text-on-surface antialiased overflow-hidden">
+<!-- Background Content Layer (Blurred) -->
+<div class="fixed inset-0 z-0 flex overflow-hidden filter blur-md grayscale-[0.2]">
+<!-- SideNavBar Shared Component (Inactive State) -->
+<aside class="h-screen w-64 bg-[#001e40] flex flex-col p-4 gap-2">
+<div class="flex items-center gap-3 px-2 mb-8 mt-2">
+<div class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center">
+<span class="material-symbols-outlined text-white" data-icon="anchor">anchor</span>
+</div>
+<div>
+<div class="text-lg font-['Manrope'] font-bold text-white">Qingdao Port</div>
+<div class="text-[10px] text-slate-300 uppercase tracking-widest">Sector A-12</div>
+</div>
+</div>
+<nav class="flex-1 space-y-1">
+<div class="flex items-center gap-3 px-4 py-3 text-slate-300 hover:text-white hover:bg-white/10 rounded-lg transition-all">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span class="font-['Inter'] text-sm font-medium">Overview</span>
+</div>
+<div class="flex items-center gap-3 px-4 py-3 bg-[#003366] text-white rounded-lg transition-all">
+<span class="material-symbols-outlined" data-icon="directions_boat">directions_boat</span>
+<span class="font-['Inter'] text-sm font-medium">Vessel Tracking</span>
+</div>
+<div class="flex items-center gap-3 px-4 py-3 text-slate-300 hover:text-white hover:bg-white/10 rounded-lg transition-all">
+<span class="material-symbols-outlined" data-icon="lan">lan</span>
+<span class="font-['Inter'] text-sm font-medium">Port Operations</span>
+</div>
+<div class="flex items-center gap-3 px-4 py-3 text-slate-300 hover:text-white hover:bg-white/10 rounded-lg transition-all">
+<span class="material-symbols-outlined" data-icon="tsunami">tsunami</span>
+<span class="font-['Inter'] text-sm font-medium">Environmental Data</span>
+</div>
+<div class="flex items-center gap-3 px-4 py-3 text-slate-300 hover:text-white hover:bg-white/10 rounded-lg transition-all">
+<span class="material-symbols-outlined" data-icon="insights">insights</span>
+<span class="font-['Inter'] text-sm font-medium">Intelligence Feed</span>
+</div>
+</nav>
+<div class="mt-auto pt-4 space-y-1">
+<div class="flex items-center gap-3 px-4 py-3 text-slate-300 hover:text-white hover:bg-white/5 rounded-lg">
+<span class="material-symbols-outlined" data-icon="help_outline">help_outline</span>
+<span class="font-['Inter'] text-sm font-medium">Help Center</span>
+</div>
+<!-- Monochromatic Skyline Silhouette Placeholder -->
+<div class="mt-4 px-4 opacity-5">
+<div class="h-12 w-full bg-white rounded-t-full"></div>
+</div>
+</div>
+</aside>
+<main class="flex-1 flex flex-col min-h-screen">
+<!-- TopAppBar Shared Component -->
+<header class="bg-white/70 backdrop-blur-xl shadow-[0_8px_32px_rgba(25,28,29,0.04)] flex justify-between items-center w-full px-8 py-4 sticky top-0 z-50">
+<div class="text-xl font-bold font-['Manrope'] tracking-tight text-[#001e40]">Maritime Intelligence</div>
+<div class="hidden md:flex gap-8 items-center">
+<a class="text-slate-500 hover:text-[#001e40] transition-colors font-['Manrope'] tracking-tight" href="#">Dashboard</a>
+<a class="text-slate-500 hover:text-[#001e40] transition-colors font-['Manrope'] tracking-tight" href="#">Fleet</a>
+<a class="text-slate-500 hover:text-[#001e40] transition-colors font-['Manrope'] tracking-tight" href="#">Analytics</a>
+<a class="text-slate-500 hover:text-[#001e40] transition-colors font-['Manrope'] tracking-tight" href="#">Reports</a>
+</div>
+<div class="flex items-center gap-4">
+<button onclick="window.location.href='notifications.html'" class="p-2 rounded-full hover:bg-slate-100/50 transition-colors">
+<span class="material-symbols-outlined text-slate-600" data-icon="notifications">notifications</span>
+</button>
+<button onclick="window.location.href='settings.html'" class="p-2 rounded-full hover:bg-slate-100/50 transition-colors">
+<span class="material-symbols-outlined text-slate-600" data-icon="settings">settings</span>
+</button>
+<div class="h-8 w-8 rounded-full overflow-hidden ml-2 border border-outline-variant/20">
+<img alt="User Profile Avatar" class="w-full h-full object-cover" data-alt="professional portrait of a male maritime executive in a dark blue business suit with neutral office background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD3_UHddLhWoF10OwxNoJsmk1_LEzmEH-RhEUrcCoY212MbwHrUQe1ma2DyGNimirkIJvIHR9PjU9HaXfvTytidYnX7SUPvteCO71mc7VmodWQ2wMycsQykJXJuuYu4B6bqAROihPCT6uDkCxcNG8SEULcbcm_KsC8cu1JtnzIsu0pUozn8bJg7_CU-05qX1PQm4IRU6TQntCuyRsVFlLFCvDmrzpOTUfW43rYVcubet-u9hdCp_EchJO44EBrqxt-FaYVr_EJ5ra4"/>
+</div>
+</div>
+</header>
+<div class="p-10 space-y-10">
+<div class="h-40 bg-surface-container-low rounded-xl"></div>
+<div class="grid grid-cols-3 gap-8">
+<div class="h-64 bg-surface-container-lowest rounded-xl"></div>
+<div class="h-64 bg-surface-container-lowest rounded-xl"></div>
+<div class="h-64 bg-surface-container-lowest rounded-xl"></div>
+</div>
+</div>
+</main>
+</div>
+<!-- Modal Overlay -->
+<div class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-primary/20 backdrop-blur-sm">
+<!-- Editable User Profile Modal -->
+<div class="bg-surface-container-lowest w-full max-w-xl rounded-xl shadow-[0_20px_50px_rgba(0,30,64,0.15)] overflow-hidden border border-white/40">
+<!-- Modal Header -->
+<div class="px-8 py-6 border-b border-surface-container flex items-center justify-between bg-surface-container-lowest/80 backdrop-blur-md">
+<h2 class="font-headline text-xl font-bold text-primary tracking-tight">编辑个人资料</h2>
+<button onclick="window.location.href='profile.html'" class="p-2 rounded-full hover:bg-surface-container transition-colors text-on-surface-variant">
+<span class="material-symbols-outlined" data-icon="close">close</span>
+</button>
+</div>
+<!-- Modal Content -->
+<div class="px-8 py-8 space-y-8">
+<!-- Profile Picture Section -->
+<div class="flex items-center gap-6">
+<div class="relative group">
+<div class="w-24 h-24 rounded-full overflow-hidden border-4 border-surface ring-1 ring-outline-variant/30 shadow-sm">
+<img alt="Profile" class="w-full h-full object-cover" data-alt="close-up profile photo of a middle-aged asian male professional wearing a white shirt and confident expression" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA0OIOB2DueJoRmGBuKvTpVEyoO-FCJuGaGJWe75CrVk3oEEW1iy4nX2XRS5iJF92q4uQ7wVmrllnTwq1Sji0n5oChl7gPy2KleX5tbtccUBSdO5tgq_aMQOhTD68h7LNOpVSD-xjwWBHiRz6qO38brNLHdA53tYa5UW_OT4XwnW-4q0hj3q62gvsXtWIOSLNO35fC4sxL_RPpSzpS5H0WxyjJlS3ZKqTuuQKGgbjWf0R3n0eWUBqtOfbExUbdGXPDcLA3sXDWfiTc"/>
+</div>
+<div onclick="document.getElementById('global-avatar-upload').click();" class="absolute inset-0 bg-primary/40 rounded-full flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity cursor-pointer">
+<span class="material-symbols-outlined text-white text-xl" data-icon="photo_camera">photo_camera</span>
+</div>
+</div>
+<div>
+<button onclick="document.getElementById('global-avatar-upload').click();" class="px-4 py-2 bg-surface-container-highest text-primary font-medium text-sm rounded-md hover:bg-surface-variant transition-all flex items-center gap-2" title="从相册中导入照片">
+<span class="material-symbols-outlined text-lg" data-icon="upload">upload</span>
+                            更换头像
+                        </button><p class="mt-1 text-[10px] text-primary/60 font-medium italic">点击从相册中导入照片</p>
+<p class="mt-2 text-xs text-on-surface-variant/70 font-label">建议尺寸: 400x400px, JPG 或 PNG</p>
+</div>
+</div>
+<!-- Form Fields: Grid Layout -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-x-6 gap-y-6">
+<!-- Full Name -->
+<div class="space-y-1.5">
+<label class="block font-label text-[11px] font-semibold text-on-surface-variant uppercase tracking-wider">全名</label>
+<input class="w-full px-4 py-2.5 bg-surface border-none rounded-lg focus:ring-2 focus:ring-primary-container text-on-surface font-body text-sm transition-all shadow-inner" type="text" id="input-name" value="陈经理"/>
+</div>
+<!-- Job Title -->
+<div class="space-y-1.5">
+<label class="block font-label text-[11px] font-semibold text-on-surface-variant uppercase tracking-wider">职位</label>
+<input class="w-full px-4 py-2.5 bg-surface border-none rounded-lg focus:ring-2 focus:ring-primary-container text-on-surface font-body text-sm transition-all shadow-inner" type="text" id="input-role" value="高级数据分析师"/>
+</div>
+<!-- Department -->
+<div class="md:col-span-2 space-y-1.5">
+<label class="block font-label text-[11px] font-semibold text-on-surface-variant uppercase tracking-wider">部门</label>
+<div class="relative">
+<input class="w-full px-4 py-2.5 bg-surface border-none rounded-lg focus:ring-2 focus:ring-primary-container text-on-surface font-body text-sm transition-all shadow-inner" type="text" value="海事智能决策中心 (MIDC)"/>
+<span class="absolute right-3 top-1/2 -translate-y-1/2 material-symbols-outlined text-on-surface-variant/40 text-lg" data-icon="corporate_fare">corporate_fare</span>
+</div>
+</div>
+<!-- Email -->
+<div class="md:col-span-2 space-y-1.5">
+<label class="block font-label text-[11px] font-semibold text-on-surface-variant uppercase tracking-wider">电子邮件</label>
+<div class="relative">
+<input class="w-full px-4 py-2.5 bg-surface border-none rounded-lg focus:ring-2 focus:ring-primary-container text-on-surface font-body text-sm transition-all shadow-inner" type="email" value="chen.manager@maritime-qd.com"/>
+<span class="absolute right-3 top-1/2 -translate-y-1/2 material-symbols-outlined text-on-surface-variant/40 text-lg" data-icon="mail">mail</span>
+</div>
+</div>
+<!-- Contact Number -->
+<div class="md:col-span-2 space-y-1.5">
+<label class="block font-label text-[11px] font-semibold text-on-surface-variant uppercase tracking-wider">联系电话</label>
+<div class="relative">
+<input class="w-full px-4 py-2.5 bg-surface border-none rounded-lg focus:ring-2 focus:ring-primary-container text-on-surface font-body text-sm transition-all shadow-inner" type="tel" value="+86 (0532) 8888 2341"/>
+<span class="absolute right-3 top-1/2 -translate-y-1/2 material-symbols-outlined text-on-surface-variant/40 text-lg" data-icon="call">call</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Modal Footer Action Buttons -->
+<div class="px-8 py-6 bg-surface-container-low/50 border-t border-surface-container flex items-center justify-end gap-3">
+<button onclick="window.location.href='profile.html'" class="px-6 py-2.5 rounded-md text-on-surface-variant font-medium text-sm hover:bg-surface-container-highest transition-all">
+                    取消
+                </button>
+<button onclick="saveProfileData()" class="px-8 py-2.5 bg-primary text-on-primary rounded-md font-semibold text-sm hover:bg-primary-container shadow-lg shadow-primary/10 transition-all flex items-center gap-2">
+<span class="material-symbols-outlined text-lg" data-icon="save" data-weight="fill">save</span>
+                    保存更改
+                </button>
+</div>
+</div>
+</div>
+<!-- Background Skyline Graphic (Subtle Detail) -->
+<div class="fixed bottom-0 left-0 right-0 h-32 pointer-events-none opacity-[0.03] z-10 overflow-hidden flex items-end justify-center">
+<svg class="w-full h-full fill-primary" viewbox="0 0 1200 120">
+<path d="M0,120 L1200,120 L1200,80 L1150,60 L1100,80 L1050,40 L1000,70 L950,20 L900,90 L850,50 L800,80 L750,30 L700,70 L650,40 L600,100 L550,60 L500,90 L450,40 L400,80 L350,20 L300,70 L250,50 L200,90 L150,30 L100,70 L50,40 L0,80 Z"></path>
+</svg>
+</div>
+<script id="global-search-script"></script>
+
+<script>
+    document.addEventListener("DOMContentLoaded", () => {
+        // 全局搜索栏拦截逻辑
+        const topSearch = document.getElementById("global-search-input");
+        if (topSearch) {
+            topSearch.addEventListener("keypress", (e) => {
+                if (e.key === "Enter" && topSearch.value.trim() !== "") {
+                    localStorage.setItem("ai_query", topSearch.value.trim());
+                    // 如果当前不是主页，跳转到主页
+                    if (!window.location.pathname.endsWith("index.html") && window.location.pathname !== "/") {
+                        window.location.href = "index.html";
+                    } else {
+                        // 如果已经在主页，模拟触发中间主搜框
+                        const mainInput = document.getElementById("ai-query-input");
+                        const mainBtn = document.getElementById("ai-query-btn");
+                        if (mainInput && mainBtn) {
+                            mainInput.value = topSearch.value.trim();
+                            localStorage.removeItem("ai_query");
+                            mainBtn.click();
+                        }
+                    }
+                }
+            });
+        }
+    });
+</script>
+
+<input type="file" id="global-avatar-upload" accept="image/*" style="display:none">
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+    const avatarImgEls = document.querySelectorAll('img[alt="User Avatar"], img[alt="Profile"]');
+    const savedAvatar = localStorage.getItem("custom_avatar");
+    if(savedAvatar) {
+        avatarImgEls.forEach(img => img.src = savedAvatar);
+    }
+    
+    // Change click event to trigger upload instead of navigation
+    avatarImgEls.forEach(img => {
+        // Remove old inline onclick if any
+        img.removeAttribute("onclick");
+        img.style.cursor = "pointer";
+        img.title = "点击更换全网通用头像";
+        
+        img.addEventListener('click', (e) => {
+            e.preventDefault();
+            e.stopPropagation();
+            const uploader = document.getElementById("global-avatar-upload");
+            if(uploader) uploader.click();
+        });
+    });
+
+    const uploader = document.getElementById("global-avatar-upload");
+    if(uploader) {
+        uploader.addEventListener("change", (e) => {
+            const file = e.target.files[0];
+            if(file) {
+                const reader = new FileReader();
+                reader.onload = (event) => {
+                    const dataUrl = event.target.result;
+                    localStorage.setItem("custom_avatar", dataUrl);
+                    avatarImgEls.forEach(img => img.src = dataUrl);
+                    
+                    // Show a quick global toast
+                    const toast = document.createElement("div");
+                    toast.style.cssText = "position:fixed;top:20px;right:20px;z-index:99999;background:#001e40;color:white;padding:12px 24px;border-radius:8px;box-shadow:0 10px 15px -3px rgba(0,0,0,0.1);font-weight:bold;font-size:14px;border-left:4px solid #4cd6fb;animation:slideInAvatar 0.3s cubic-bezier(0.16,1,0.3,1) forwards;";
+                    toast.innerHTML = `<span class="material-symbols-outlined" style="vertical-align:middle;margin-right:8px;color:#4cd6fb;">check_circle</span> 账号核心头像已全平台下发更新！`;
+                    document.body.appendChild(toast);
+                    
+                    if(!document.getElementById("avatar-keyframes")) {
+                        const style = document.createElement("style");
+                        style.id = "avatar-keyframes";
+                        style.innerHTML = `@keyframes slideInAvatar { from { transform: translateX(100%); opacity: 0; } to { transform: translateX(0); opacity: 1; } }`;
+                        document.head.appendChild(style);
+                    }
+                    
+                    setTimeout(() => { toast.style.opacity='0'; toast.style.transition='opacity 0.4s'; setTimeout(()=>toast.remove(),400); }, 3000);
+                };
+                reader.readAsDataURL(file);
+            }
+        });
+    }
+});
+</script>
+<style>
+@keyframes spin { 100% { transform: rotate(360deg); } }
+.spinning { animation: spin 1s linear infinite; }
+</style>
+<script>
+function saveProfileData() {
+    let n = document.getElementById('input-name');
+    let r = document.getElementById('input-role');
+    if(n) localStorage.setItem('profile_name', n.value);
+    if(r) localStorage.setItem('profile_role', r.value);
+    
+    const toast = document.createElement("div");
+    toast.style.cssText = "position:fixed;top:20px;right:20px;z-index:99999;background:#001e40;color:white;padding:12px 24px;border-radius:8px;box-shadow:0 10px 15px -3px rgba(0,0,0,0.1);font-weight:bold;font-size:14px;border-left:4px solid #4cd6fb;animation:slideIn 0.3s cubic-bezier(0.16,1,0.3,1) forwards;";
+    toast.innerHTML = `<span class="material-symbols-outlined" style="vertical-align:middle;margin-right:8px;color:#4cd6fb;">check_circle</span> 个人资料已安全保存！正在重载主控制区...`;
+    document.body.appendChild(toast);
+    
+    const btn = document.querySelector('button[onclick="saveProfileData()"]');
+    if(btn) {
+        btn.innerHTML = `<span class="material-symbols-outlined text-lg spinning">sync</span> 同步中...`;
+        btn.style.pointerEvents = 'none';
+        btn.style.opacity = '0.7';
+    }
+    
+    setTimeout(() => {
+        window.location.replace('profile.html');
+    }, 1500);
+}
+</script>
+</body>
+</html>

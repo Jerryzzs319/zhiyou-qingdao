@@ -1,0 +1,1192 @@
+<!DOCTYPE html>
+
+<html class="light" lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script src="./runtime-config.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-container-low": "#f3f4f5",
+              "tertiary-container": "#003946",
+              "background": "#f8f9fa",
+              "surface-container-lowest": "#ffffff",
+              "surface-container-high": "#e7e8e9",
+              "on-surface-variant": "#43474f",
+              "primary": "#001e40",
+              "on-primary-container": "#799dd6",
+              "surface-container-highest": "#e1e3e4",
+              "error": "#ba1a1a",
+              "on-primary-fixed-variant": "#1f477b",
+              "surface-variant": "#e1e3e4",
+              "on-error": "#ffffff",
+              "on-surface": "#191c1d",
+              "primary-container": "#003366",
+              "on-secondary-container": "#003d79",
+              "surface-container": "#edeeef",
+              "on-primary": "#ffffff",
+              "outline-variant": "#c3c6d1",
+              "secondary-container": "#72aafe",
+              "secondary-fixed-dim": "#a8c8ff",
+              "on-tertiary-fixed": "#001f27",
+              "on-primary-fixed": "#001b3c",
+              "on-tertiary": "#ffffff",
+              "error-container": "#ffdad6",
+              "surface-tint": "#3a5f94",
+              "on-tertiary-container": "#00aacc",
+              "outline": "#737780",
+              "tertiary-fixed": "#b3ebff",
+              "on-secondary-fixed": "#001b3c",
+              "on-secondary-fixed-variant": "#004689",
+              "inverse-surface": "#2e3132",
+              "primary-fixed-dim": "#a7c8ff",
+              "inverse-on-surface": "#f0f1f2",
+              "on-secondary": "#ffffff",
+              "inverse-primary": "#a7c8ff",
+              "primary-fixed": "#d5e3ff",
+              "surface-dim": "#d9dadb",
+              "on-error-container": "#93000a",
+              "secondary": "#175ead",
+              "secondary-fixed": "#d5e3ff",
+              "on-background": "#191c1d",
+              "surface-bright": "#f8f9fa",
+              "tertiary": "#00222b",
+              "surface": "#f8f9fa",
+              "on-tertiary-fixed-variant": "#004e5f",
+              "tertiary-fixed-dim": "#4cd6fb"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(20px);
+        }
+        .radar-grid {
+            background-image: radial-gradient(circle, #e1e3e4 1px, transparent 1px);
+            background-size: 30px 30px;
+        }
+    </style>
+
+<style id="hide-native-arrow">
+input::-webkit-calendar-picker-indicator {
+    display: none !important;
+    opacity: 0 !important;
+}
+input::-webkit-list-button {
+    display: none !important;
+}
+</style>
+</head>
+<body class="bg-background font-body text-on-surface">
+<!-- SideNavBar -->
+<aside class="h-screen w-64 fixed left-0 top-0 z-40 bg-[#001e40] dark:bg-slate-950 flex flex-col h-full py-8 px-4 shadow-2xl shadow-black/20 tonal-layering no-border">
+<div class="mb-10 px-2">
+<h1 class="text-xl font-black text-white tracking-widest uppercase font-headline">智游青岛</h1>
+<p class="text-xs text-slate-400 font-medium">决策支持系统</p>
+</div>
+<nav class="flex-1 space-y-1">
+<a class="flex items-center px-4 py-3 text-slate-300 hover:text-white hover:bg-white/5 transition-all duration-300 rounded-lg group" href="index.html">
+<span class="material-symbols-outlined mr-3">home</span>
+<span class="font-['Inter'] text-sm font-medium">首页</span>
+</a>
+<a class="flex items-center px-4 py-3 text-slate-300 hover:text-white hover:bg-white/5 transition-all duration-300 rounded-lg group" href="enterprise_profile.html">
+<span class="material-symbols-outlined mr-3">analytics</span>
+<span class="font-['Inter'] text-sm font-medium">企业画像</span>
+</a>
+<a class="flex items-center px-4 py-3 bg-white/10 text-cyan-400 border-r-4 border-cyan-400 font-bold rounded-lg group translate-x-1 duration-200" href="business_evaluation.html">
+<span class="material-symbols-outlined mr-3">assessment</span>
+<span class="font-['Inter'] text-sm">经营评估</span>
+</a>
+<a class="flex items-center px-4 py-3 text-slate-300 hover:text-white hover:bg-white/5 transition-all duration-300 rounded-lg group" href="peer_benchmarking.html">
+<span class="material-symbols-outlined mr-3">compare_arrows</span>
+<span class="font-['Inter'] text-sm font-medium">同行对标</span>
+</a>
+<a class="flex items-center px-4 py-3 text-slate-300 hover:text-white hover:bg-white/5 transition-all duration-300 rounded-lg group" href="risk_opportunities.html">
+<span class="material-symbols-outlined mr-3">warning</span>
+<span class="font-['Inter'] text-sm font-medium">风险机会</span>
+</a>
+<a class="flex items-center px-4 py-3 text-slate-300 hover:text-white hover:bg-white/5 transition-all duration-300 rounded-lg group" href="report_generation.html">
+<span class="material-symbols-outlined mr-3">description</span>
+<span class="font-['Inter'] text-sm font-medium">报告生成</span>
+</a>
+<a class="flex items-center px-4 py-3 text-slate-300 hover:text-white hover:bg-white/5 transition-all duration-300 rounded-lg group" href="data_desc.html">
+<span class="material-symbols-outlined mr-3">source</span>
+<span class="font-['Inter'] text-sm font-medium">数据说明</span>
+</a>
+</nav>
+<div class="mt-auto space-y-4">
+
+<div class="pt-6 border-t border-white/10">
+<a class="flex items-center px-4 py-2 text-slate-300 hover:text-white transition-colors" href="profile.html">
+<span class="material-symbols-outlined mr-3">account_circle</span>
+<span class="text-sm">个人中心</span>
+</a>
+<a class="flex items-center px-4 py-2 text-slate-300 hover:text-white transition-colors" href="index.html">
+<span class="material-symbols-outlined mr-3 text-error">logout</span>
+<span class="text-sm">退出登录</span>
+</a>
+</div>
+</div>
+<!-- Silhouette of Qingdao Skyline (Subtle texture) -->
+<div class="absolute bottom-0 left-0 w-full h-24 pointer-events-none opacity-[0.05] overflow-hidden">
+<svg fill="white" viewbox="0 0 500 150" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 150V120L20 115L40 120L60 100L80 110L100 80L130 95L160 50L190 85L220 70L250 110L280 40L310 90L350 60L400 115L450 90L500 125V150H0Z"></path>
+</svg>
+</div>
+</aside>
+<!-- Main Content Area -->
+<main class="ml-64 min-h-screen relative">
+<!-- TopAppBar -->
+<header class="fixed top-0 right-0 left-64 z-50 bg-slate-50/70 backdrop-blur-md flex justify-between items-center px-8 py-4 shadow-sm shadow-black/5 no-border">
+<div class="flex items-center space-x-4">
+<span class="text-lg font-bold text-[#001e40] font-headline tracking-tight">智游青岛——智能体赋能的文旅企业运营分析与决策支持系统</span>
+</div>
+<div class="flex items-center space-x-6">
+<div class="relative flex items-center bg-surface-container rounded-full px-4 py-1.5">
+<span class="material-symbols-outlined text-outline text-sm mr-2">search</span>
+<input id="global-search-input" class="bg-transparent border-none focus:ring-0 text-sm w-48 text-on-surface" placeholder="✨ 随时呼叫智能体：全局搜索..." type="text"/>
+</div>
+<div class="flex items-center space-x-3">
+<button onclick="window.location.href='notifications.html'" class="p-2 rounded-full hover:bg-slate-200/50 transition-colors text-slate-500">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<button onclick="window.location.href='settings.html'" class="p-2 rounded-full hover:bg-slate-200/50 transition-colors text-slate-500">
+<span class="material-symbols-outlined">settings</span>
+</button>
+<div class="w-8 h-8 rounded-full overflow-hidden border border-outline-variant">
+<img onclick="window.location.href='profile.html'" style="cursor:pointer;" alt="User Avatar" data-alt="close-up of a professional business avatar in a clean corporate style with soft lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDq7wk8TAawdjABRHD5OKTqJ0RppiAl_rXTijH8Q_R3nkZF9D547J2C9uML9qd4HNStmfqb2xFPcy6ZOs0MVuCNivh1SaiS03N_6nHGeCiG8WbZXxr85_bNnKt-jgXMUJO--1pBH8dlNva_2YBXJVn6qrXRBBQ2wb4JD2QFjECk4gwOV725_rf_aNYFcT8R8JIjgMIU1WXjgHKvCbRMPXztLWorMueVvDybJeYNB4rjQqiUVtmRYhHcWFCfxITdRJc3xngw0oxt2Yg"/>
+</div>
+</div>
+</div>
+</header>
+<!-- Content Canvas -->
+<div class="pt-24 px-10 pb-12">
+<!-- Breadcrumbs & Title -->
+
+<!-- Target Configurator -->
+<div class="bg-surface-container-low rounded-2xl p-6 shadow-sm border border-outline-variant/20 flex flex-wrap gap-6 items-center justify-between mb-8">
+    <div class="flex items-center gap-4 flex-1">
+        <div class="w-12 h-12 rounded-xl bg-primary flex items-center justify-center shadow-lg shadow-primary/20 shrink-0">
+            <span class="material-symbols-outlined text-white">domain</span>
+        </div>
+        <div class="flex-1 relative">
+            <label class="text-[10px] font-bold text-slate-400 uppercase tracking-widest mb-1 block">当前运营评估对象 (Target Enterprise)</label>
+            <div class="relative flex items-center">
+                <input list="qingdao-enterprises-be-new" id="eval-enterprise-switcher" class="w-full bg-transparent border-none text-xl font-bold text-primary p-0 focus:ring-0 placeholder-primary/30 cursor-pointer" placeholder="搜索或选择青岛文旅企业..." value="青岛海滨文旅集团">
+            </div>
+            <datalist id="qingdao-enterprises-be-new">
+                <option value="青岛旅游集团"></option>
+                <option value="青岛海滨文旅集团"></option>
+                <option value="青岛啤酒文旅运营中心"></option>
+                <option value="青岛城投文旅"></option>
+                <option value="青岛邮轮母港文旅"></option>
+                <option value="青岛海昌极地海洋公园"></option>
+                <option value="青岛红树林度假世界"></option>
+                <option value="青岛方特梦幻王国"></option>
+                <option value="青岛崂山风景名胜区"></option>
+                <option value="青岛世博园文旅"></option>
+                <option value="青岛西海岸文旅投资"></option>
+                <option value="青岛八大关宾馆文旅"></option>
+            </datalist>
+        </div>
+    </div>
+    <div class="flex gap-3 shrink-0">
+        <button id="btn-recalculate-top" class="px-6 py-2.5 bg-[#4cd6fb] text-[#001e40] font-bold rounded-lg hover:bg-cyan-400 transition-all flex items-center gap-2 shadow-lg shadow-cyan-400/20" onclick="document.getElementById('btn-recalculate') && document.getElementById('btn-recalculate').click()">
+            <span class="material-symbols-outlined text-sm">sync</span> 变更评测主体
+        </button>
+    </div>
+</div>
+
+<!-- Breadcrumbs & Title -->
+<div class="mb-8 flex justify-between items-end">
+<div>
+<h2 class="text-3xl font-headline font-bold text-primary tracking-tight">企业综合经营评估分析</h2>
+<p class="text-on-surface-variant mt-1">数据更新截止至：2023年Q4季度财报</p>
+</div>
+<div class="flex space-x-3">
+<button id="btn-export-eval-pdf" class="px-5 py-2 bg-slate-200 hover:bg-slate-300 text-primary transition-colors rounded text-sm font-semibold flex items-center shadow-sm">
+<span class="material-symbols-outlined text-sm mr-2">download</span> 导出PDF
+                    </button>
+<button id="btn-recalculate" class="px-5 py-2 bg-primary hover:bg-primary/90 transition-colors text-white rounded text-sm font-semibold flex items-center shadow-md shadow-primary/30">
+<span class="material-symbols-outlined text-sm mr-2">refresh</span> 实时重算
+                    </button>
+</div>
+</div>
+<!-- Bento Grid Layout -->
+<div class="grid grid-cols-12 gap-6">
+<!-- Assessment Header: Large Score Card -->
+<div class="col-span-4 bg-primary text-white rounded-xl p-8 flex flex-col justify-between overflow-hidden relative shadow-sm">
+<div class="z-10">
+<p class="text-primary-fixed-dim font-medium tracking-wide text-sm mb-2">综合经营评分</p>
+<div class="flex items-baseline space-x-2">
+<span class="text-7xl font-headline font-extrabold tracking-tighter">88</span>
+<span class="text-2xl font-medium text-tertiary-fixed-dim">/ 100</span>
+</div>
+</div>
+<div class="mt-8 z-10">
+<div class="inline-flex items-center px-3 py-1 bg-tertiary-fixed-dim/20 rounded-full border border-tertiary-fixed-dim/30">
+<span class="w-2 h-2 rounded-full bg-tertiary-fixed-dim mr-2"></span>
+<span class="text-tertiary-fixed-dim text-sm font-bold">行业领先</span>
+</div>
+<p class="mt-4 text-primary-fixed-dim/80 text-sm leading-relaxed">
+                            该分数基于5大维度32项关键财务与运营指标加权得出，高于85%的同类规模文旅企业。
+                        </p>
+</div>
+<!-- Decorative background element -->
+<div class="absolute -right-8 -bottom-8 opacity-10">
+<span class="material-symbols-outlined !text-[200px]" style="font-variation-settings: 'FILL' 1;">waves</span>
+</div>
+</div>
+<!-- Visual Assessment: Radar Chart -->
+<div class="col-span-8 bg-surface-container-lowest rounded-xl p-8 flex items-center justify-between shadow-sm relative overflow-hidden radar-grid">
+<div class="w-1/2">
+<h3 class="text-lg font-headline font-bold text-primary mb-6">经营效能雷达图</h3>
+<div class="relative w-full aspect-square flex items-center justify-center">
+<!-- Simulated Radar Chart using SVG -->
+<svg class="w-full h-full drop-shadow-lg" viewbox="0 0 200 200">
+<!-- Grid Lines -->
+<polygon fill="none" points="100,20 176,75 147,165 53,165 24,75" stroke="#e1e3e4" stroke-width="1"></polygon>
+<polygon fill="none" points="100,50 145,83 128,137 72,137 55,83" stroke="#e1e3e4" stroke-width="1"></polygon>
+<polygon fill="none" points="100,80 115,91 109,109 91,109 85,91" stroke="#e1e3e4" stroke-width="1"></polygon>
+<!-- Axes -->
+<line stroke="#e1e3e4" x1="100" x2="100" y1="100" y2="20"></line>
+<line stroke="#e1e3e4" x1="100" x2="176" y1="100" y2="75"></line>
+<line stroke="#e1e3e4" x1="100" x2="147" y1="100" y2="165"></line>
+<line stroke="#e1e3e4" x1="100" x2="53" y1="100" y2="165"></line>
+<line stroke="#e1e3e4" x1="100" x2="24" y1="100" y2="75"></line>
+<!-- Data Shape -->
+<polygon fill="rgba(76, 214, 251, 0.2)" points="100,35 160,80 135,140 65,150 40,85" stroke="#4cd6fb" stroke-width="3"></polygon>
+<!-- Labels (Manual Positioning) -->
+<text fill="#191c1d" font-size="8" font-weight="bold" text-anchor="middle" x="100" y="15">盈利能力</text>
+<text fill="#191c1d" font-size="8" font-weight="bold" text-anchor="start" x="180" y="75">成长能力</text>
+<text fill="#191c1d" font-size="8" font-weight="bold" text-anchor="middle" x="150" y="175">偿债能力</text>
+<text fill="#191c1d" font-size="8" font-weight="bold" text-anchor="middle" x="50" y="175">营运能力</text>
+<text fill="#191c1d" font-size="8" font-weight="bold" text-anchor="end" x="20" y="75">文旅特色</text>
+</svg>
+</div>
+</div>
+<div class="w-5/12 space-y-4">
+<div class="bg-surface-container-low p-4 rounded-lg">
+<span class="text-xs text-on-surface-variant font-medium">表现最强项</span>
+<p class="text-lg font-bold text-primary">盈利能力 (92分)</p>
+<p class="text-xs text-secondary mt-1">领先全市 96.4% 企业</p>
+</div>
+<div class="bg-surface-container-low p-4 rounded-lg border-l-4 border-error/50">
+<span class="text-xs text-on-surface-variant font-medium">待优化项</span>
+<p class="text-lg font-bold text-on-surface">营运能力 (76分)</p>
+<p class="text-xs text-error mt-1">环比下降 2.3%</p>
+</div>
+</div>
+</div>
+<!-- Detailed Scores Grid -->
+<div class="col-span-12 grid grid-cols-5 gap-6">
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-sm border-t-2 border-primary">
+<p class="text-on-surface-variant text-xs font-bold uppercase tracking-wider mb-2">盈利能力</p>
+<div class="flex items-center justify-between">
+<span class="text-3xl font-headline font-bold">92</span>
+<span class="text-xs bg-tertiary-fixed-dim/20 text-on-tertiary-fixed-variant px-2 py-0.5 rounded font-bold">Excellent</span>
+</div>
+<div class="w-full bg-surface-container-high h-1 mt-4 rounded-full overflow-hidden">
+<div class="bg-primary h-full" style="width: 92%"></div>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-sm border-t-2 border-primary">
+<p class="text-on-surface-variant text-xs font-bold uppercase tracking-wider mb-2">成长能力</p>
+<div class="flex items-center justify-between">
+<span class="text-3xl font-headline font-bold">85</span>
+<span class="text-xs bg-tertiary-fixed-dim/20 text-on-tertiary-fixed-variant px-2 py-0.5 rounded font-bold">Strong</span>
+</div>
+<div class="w-full bg-surface-container-high h-1 mt-4 rounded-full overflow-hidden">
+<div class="bg-primary h-full" style="width: 85%"></div>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-sm border-t-2 border-primary">
+<p class="text-on-surface-variant text-xs font-bold uppercase tracking-wider mb-2">偿债能力</p>
+<div class="flex items-center justify-between">
+<span class="text-3xl font-headline font-bold">88</span>
+<span class="text-xs bg-tertiary-fixed-dim/20 text-on-tertiary-fixed-variant px-2 py-0.5 rounded font-bold">Stable</span>
+</div>
+<div class="w-full bg-surface-container-high h-1 mt-4 rounded-full overflow-hidden">
+<div class="bg-primary h-full" style="width: 88%"></div>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-sm border-t-2 border-primary">
+<p class="text-on-surface-variant text-xs font-bold uppercase tracking-wider mb-2">营运能力</p>
+<div class="flex items-center justify-between">
+<span class="text-3xl font-headline font-bold">76</span>
+<span class="text-xs bg-surface-container-high text-on-surface-variant px-2 py-0.5 rounded font-bold">Fair</span>
+</div>
+<div class="w-full bg-surface-container-high h-1 mt-4 rounded-full overflow-hidden">
+<div class="bg-primary h-full" style="width: 76%"></div>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-sm border-t-2 border-primary">
+<p class="text-on-surface-variant text-xs font-bold uppercase tracking-wider mb-2">文旅特色</p>
+<div class="flex items-center justify-between">
+<span class="text-3xl font-headline font-bold">89</span>
+<span class="text-xs bg-tertiary-fixed-dim/20 text-on-tertiary-fixed-variant px-2 py-0.5 rounded font-bold">Distinctive</span>
+</div>
+<div class="w-full bg-surface-container-high h-1 mt-4 rounded-full overflow-hidden">
+<div class="bg-primary h-full" style="width: 89%"></div>
+</div>
+</div>
+</div>
+<!-- AI Decision Support: Diagnostic Conclusion -->
+<div class="col-span-7 bg-surface-container-lowest rounded-xl p-8 shadow-sm flex flex-col">
+<div class="flex items-center mb-6">
+<div class="w-10 h-10 bg-primary-container rounded-lg flex items-center justify-center mr-4">
+<span class="material-symbols-outlined text-tertiary-fixed-dim">psychology</span>
+</div>
+<h3 class="text-xl font-headline font-bold text-primary">AI 诊断结论</h3>
+</div>
+<div class="flex-1 space-y-6">
+<div class="relative pl-6 border-l-2 border-primary-container">
+<p class="text-on-surface leading-relaxed text-sm">
+                                青岛海滨文旅集团在2023年度表现出极强的<span class="font-bold text-primary">盈利韧性</span>。雷达图显示，企业的资金使用效率较高，且在核心景区的文旅数字化转型方面取得了显著成效。然而，受淡旺季波动影响，企业的固定资产周转率略有下滑，需关注资产闲置带来的潜在风险。
+                            </p>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div class="bg-surface-container-low p-5 rounded-lg">
+<h4 class="text-sm font-bold text-primary mb-3 flex items-center">
+<span class="material-symbols-outlined text-sm mr-2 text-error">dangerous</span>
+                                    核心问题
+                                </h4>
+<ul class="text-xs space-y-2 text-on-surface-variant">
+<li class="flex items-start">
+<span class="w-1 h-1 rounded-full bg-error mt-1.5 mr-2 flex-shrink-0"></span>
+                                        营销投入产出比(ROI)略微下降，传统渠道拓客乏力
+                                    </li>
+<li class="flex items-start">
+<span class="w-1 h-1 rounded-full bg-error mt-1.5 mr-2 flex-shrink-0"></span>
+                                        淡季资源空置率环比上涨12%，固定成本压力增大
+                                    </li>
+</ul>
+</div>
+<div class="bg-surface-container-low p-5 rounded-lg">
+<h4 class="text-sm font-bold text-primary mb-3 flex items-center">
+<span class="material-symbols-outlined text-sm mr-2 text-on-tertiary-container">tips_and_updates</span>
+                                    改进建议
+                                </h4>
+<ul class="text-xs space-y-2 text-on-surface-variant">
+<li class="flex items-start">
+<span class="w-1 h-1 rounded-full bg-on-tertiary-container mt-1.5 mr-2 flex-shrink-0"></span>
+                                        加强私域流量运营，建立忠诚用户数字档案
+                                    </li>
+<li class="flex items-start">
+<span class="w-1 h-1 rounded-full bg-on-tertiary-container mt-1.5 mr-2 flex-shrink-0"></span>
+                                        优化淡旺季资源调配，开发冬季“沉浸式”室内文旅产品
+                                    </li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<!-- Auxiliary Information: Image/Map Card -->
+<div class="col-span-5 bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm flex flex-col">
+<div class="h-48 relative">
+<img alt="Qingdao Coastline" class="w-full h-full object-cover" data-alt="dramatic wide-angle landscape of Qingdao May Fourth Square at night with glowing red sculpture and modern skyscraper skyline reflecting in the sea" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC8I-NINt4O59BnlfxhTOnuShxfT1iSy0zkj1TUOpaH-1WZeXUY2qEDJpWOWV7gJ7uR2EWCR7I6gwVngd5tPA252Rmf3mTYOrc01QV37YKGUqSOtMVG_0l896MwylsKGyT_e9MW1jDS0JS3w7XqFP8VixK53omozIjFpgekfG__I8w96ViGYlDxuoB7hBEnbuPWAcLWDI02jsQQImMOnNYczepoQosiaB3-Su70DJdYYYLY0sRL-5dMFFvZ56eZrDVfo2uE6og13RQ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/60 to-transparent"></div>
+<div class="absolute bottom-4 left-4">
+<div class="bg-tertiary-fixed-dim text-primary text-[10px] font-bold px-2 py-0.5 rounded mb-1 inline-block">核心资产</div>
+<h4 class="text-white font-bold">海滨度假核心区经营动态</h4>
+</div>
+</div>
+<div class="p-6 flex-1">
+<div class="flex justify-between items-center mb-4">
+<span class="text-sm font-medium text-on-surface-variant">今日实时流量</span>
+<span class="text-lg font-bold text-primary">42,851 <small class="text-xs font-normal">人次</small></span>
+</div>
+<div class="space-y-3">
+<div class="flex items-center text-xs justify-between">
+<span class="text-on-surface-variant">奥帆中心</span>
+<span class="font-bold">12,400</span>
+<span class="text-tertiary-fixed-dim">+5.2%</span>
+</div>
+<div class="flex items-center text-xs justify-between">
+<span class="text-on-surface-variant">五四广场</span>
+<span class="font-bold">18,251</span>
+<span class="text-tertiary-fixed-dim">+1.8%</span>
+</div>
+<div class="flex items-center text-xs justify-between">
+<span class="text-on-surface-variant">极地海洋世界</span>
+<span class="font-bold">12,200</span>
+<span class="text-error">-2.1%</span>
+</div>
+</div>
+<button id="btn-asset-monitor" class="w-full mt-6 py-2 border border-outline-variant rounded text-sm font-medium hover:bg-surface-container transition-colors flex items-center justify-center gap-2">
+                            <span class="material-symbols-outlined text-sm text-tertiary-fixed-dim">monitoring</span> 查看实时资产监控
+                        </button>
+
+<!-- Real-time Asset Monitoring Modal -->
+<div id="asset-monitor-modal" style="display:none;" class="fixed inset-0 z-[9999] flex items-center justify-center">
+    <div class="absolute inset-0 bg-black/60 backdrop-blur-sm" onclick="document.getElementById('asset-monitor-modal').style.display='none'"></div>
+    <div class="relative w-[90vw] max-w-5xl max-h-[85vh] overflow-y-auto bg-[#0a1628] rounded-2xl shadow-2xl border border-cyan-500/20" style="animation: modalIn 0.3s cubic-bezier(0.16,1,0.3,1) forwards;">
+        <!-- Modal Header -->
+        <div class="sticky top-0 z-10 bg-[#0a1628]/95 backdrop-blur-md px-8 py-5 border-b border-cyan-500/10 flex justify-between items-center">
+            <div class="flex items-center gap-4">
+                <div class="w-10 h-10 rounded-xl bg-cyan-500/20 flex items-center justify-center">
+                    <span class="material-symbols-outlined text-[#4cd6fb]">satellite_alt</span>
+                </div>
+                <div>
+                    <h3 class="text-white font-bold text-lg font-headline tracking-tight">实时资产监控中心</h3>
+                    <p class="text-cyan-300/60 text-xs flex items-center gap-2">
+                        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                        <span id="monitor-timestamp">实时数据流接入中...</span>
+                    </p>
+                </div>
+            </div>
+            <button onclick="document.getElementById('asset-monitor-modal').style.display='none'" class="text-slate-400 hover:text-white transition-colors p-2 hover:bg-white/10 rounded-lg">
+                <span class="material-symbols-outlined">close</span>
+            </button>
+        </div>
+        <!-- Modal Body -->
+        <div class="p-8 space-y-6">
+            <!-- KPI Ticker Row -->
+            <div class="grid grid-cols-4 gap-4">
+                <div class="bg-white/5 rounded-xl p-4 border border-white/5">
+                    <p class="text-[10px] text-cyan-300/60 uppercase tracking-widest font-bold mb-1">全域客流总量</p>
+                    <p class="text-2xl font-bold text-white font-headline" id="kpi-total-visitors">42,851</p>
+                    <p class="text-xs text-emerald-400 mt-1">↑ 3.7% 较昨日同期</p>
+                </div>
+                <div class="bg-white/5 rounded-xl p-4 border border-white/5">
+                    <p class="text-[10px] text-cyan-300/60 uppercase tracking-widest font-bold mb-1">实时营收流水</p>
+                    <p class="text-2xl font-bold text-white font-headline" id="kpi-revenue">¥ 1,283,600</p>
+                    <p class="text-xs text-emerald-400 mt-1">↑ 8.2% 二消占比提升</p>
+                </div>
+                <div class="bg-white/5 rounded-xl p-4 border border-white/5">
+                    <p class="text-[10px] text-cyan-300/60 uppercase tracking-widest font-bold mb-1">设备在线率</p>
+                    <p class="text-2xl font-bold text-[#4cd6fb] font-headline">98.6%</p>
+                    <p class="text-xs text-slate-400 mt-1">IoT 传感器 2,140 / 2,170</p>
+                </div>
+                <div class="bg-white/5 rounded-xl p-4 border border-white/5">
+                    <p class="text-[10px] text-cyan-300/60 uppercase tracking-widest font-bold mb-1">安全告警</p>
+                    <p class="text-2xl font-bold text-emerald-400 font-headline">0</p>
+                    <p class="text-xs text-emerald-400 mt-1">✓ 全域安全绿盾运行中</p>
+                </div>
+            </div>
+            <!-- Asset Table -->
+            <div class="bg-white/5 rounded-xl border border-white/5 overflow-hidden">
+                <table class="w-full text-sm">
+                    <thead>
+                        <tr class="border-b border-white/10">
+                            <th class="text-left px-6 py-3 text-[10px] text-cyan-300/60 uppercase tracking-widest font-bold">资产/景区</th>
+                            <th class="text-right px-6 py-3 text-[10px] text-cyan-300/60 uppercase tracking-widest font-bold">实时客流</th>
+                            <th class="text-right px-6 py-3 text-[10px] text-cyan-300/60 uppercase tracking-widest font-bold">承载率</th>
+                            <th class="text-right px-6 py-3 text-[10px] text-cyan-300/60 uppercase tracking-widest font-bold">今日营收</th>
+                            <th class="text-center px-6 py-3 text-[10px] text-cyan-300/60 uppercase tracking-widest font-bold">状态</th>
+                        </tr>
+                    </thead>
+                    <tbody id="asset-table-body" class="text-white/90">
+                    </tbody>
+                </table>
+            </div>
+            <!-- AI Commentary -->
+            <div class="bg-gradient-to-r from-cyan-900/30 to-blue-900/30 rounded-xl p-5 border border-cyan-500/10 flex gap-4 items-start">
+                <span class="material-symbols-outlined text-[#4cd6fb] shrink-0 mt-0.5" style="font-variation-settings:'FILL' 1;">smart_toy</span>
+                <div>
+                    <p class="text-xs font-bold text-[#4cd6fb] mb-1">AI 实时态势感知</p>
+                    <p id="ai-monitor-insight" class="text-xs text-cyan-100/70 leading-relaxed">正在分析客流热力图与营收波动数据...</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<style>
+@keyframes modalIn { from { opacity:0; transform:scale(0.95) translateY(10px); } to { opacity:1; transform:scale(1) translateY(0); } }
+</style>
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+    const btnMonitor = document.getElementById("btn-asset-monitor");
+    const modal = document.getElementById("asset-monitor-modal");
+    let refreshTimer = null;
+
+    const assets = [
+        { name: "奥帆中心", icon: "sailing", base: 12400, cap: 25000, rev: 386000 },
+        { name: "五四广场", icon: "park", base: 18251, cap: 40000, rev: 142000 },
+        { name: "极地海洋世界", icon: "water", base: 12200, cap: 18000, rev: 458000 },
+        { name: "栈桥景区", icon: "landscape", base: 8900, cap: 15000, rev: 67000 },
+        { name: "崂山风景区", icon: "terrain", base: 6420, cap: 20000, rev: 312000 },
+        { name: "金沙滩", icon: "beach_access", base: 9800, cap: 30000, rev: 89000 },
+        { name: "八大关", icon: "holiday_village", base: 5100, cap: 12000, rev: 41000 },
+        { name: "信号山公园", icon: "forest", base: 3200, cap: 8000, rev: 28000 }
+    ];
+
+    const insights = [
+        "当前五四广场区域客流量正在逼近今日峰值。AI建议启动二号停车场溢出引流，同步推送周边商圈优惠券至游客终端设备。",
+        "极地海洋世界今日二次消费（餐饮+纪念品）占比达38.2%，高于月均值6.1个百分点，IP衍生品销售表现出色。",
+        "崂山风景区IoT传感器探测到山顶步道人流密度偏高，建议临时开放北线替代路径进行人群均衡化疏导。",
+        "金沙滩区域今日营收较昨日同期下降12%，主要受阴天天气影响。AI已自动向周边3公里用户推送室内替代游玩方案。",
+        "全域总客流量预计将在14:30-15:30达到今日绝对峰值。基于弹性调度算法，已提前向各景区调派126名应急安保力量。"
+    ];
+
+    function renderTable() {
+        const tbody = document.getElementById("asset-table-body");
+        if (!tbody) return;
+        tbody.innerHTML = "";
+        let totalVisitors = 0;
+        let totalRev = 0;
+        assets.forEach(a => {
+            const jitter = (Math.random() - 0.5) * 0.06;
+            const visitors = Math.floor(a.base * (1 + jitter));
+            const ratio = (visitors / a.cap * 100).toFixed(1);
+            const rev = Math.floor(a.rev * (1 + jitter));
+            totalVisitors += visitors;
+            totalRev += rev;
+            const ratioNum = parseFloat(ratio);
+            let barColor = "bg-emerald-500";
+            let statusText = '<span class="text-emerald-400 text-xs font-bold">● 正常</span>';
+            if (ratioNum > 80) { barColor = "bg-red-500"; statusText = '<span class="text-red-400 text-xs font-bold animate-pulse">● 高负荷</span>'; }
+            else if (ratioNum > 60) { barColor = "bg-amber-500"; statusText = '<span class="text-amber-400 text-xs font-bold">● 繁忙</span>'; }
+
+            tbody.innerHTML += `
+                <tr class="border-b border-white/5 hover:bg-white/5 transition-colors">
+                    <td class="px-6 py-3 flex items-center gap-3">
+                        <span class="material-symbols-outlined text-[#4cd6fb] text-sm">${a.icon}</span>
+                        <span class="font-semibold">${a.name}</span>
+                    </td>
+                    <td class="text-right px-6 py-3 font-bold tabular-nums">${visitors.toLocaleString()}</td>
+                    <td class="text-right px-6 py-3">
+                        <div class="flex items-center justify-end gap-2">
+                            <div class="w-20 h-1.5 bg-white/10 rounded-full overflow-hidden"><div class="${barColor} h-full rounded-full transition-all duration-700" style="width:${ratio}%"></div></div>
+                            <span class="text-xs tabular-nums w-12 text-right">${ratio}%</span>
+                        </div>
+                    </td>
+                    <td class="text-right px-6 py-3 font-semibold text-emerald-400 tabular-nums">¥ ${rev.toLocaleString()}</td>
+                    <td class="text-center px-6 py-3">${statusText}</td>
+                </tr>
+            `;
+        });
+        const kpiV = document.getElementById("kpi-total-visitors");
+        const kpiR = document.getElementById("kpi-revenue");
+        if (kpiV) kpiV.textContent = totalVisitors.toLocaleString();
+        if (kpiR) kpiR.textContent = "¥ " + totalRev.toLocaleString();
+
+        // Update timestamp
+        const ts = document.getElementById("monitor-timestamp");
+        if (ts) ts.textContent = "数据刷新于 " + new Date().toLocaleTimeString("zh-CN") + " · 自动刷新 5s";
+
+        // Update AI insight
+        const insightEl = document.getElementById("ai-monitor-insight");
+        if (insightEl) insightEl.textContent = insights[Math.floor(Math.random() * insights.length)];
+    }
+
+    if (btnMonitor && modal) {
+        btnMonitor.addEventListener("click", () => {
+            modal.style.display = "flex";
+            renderTable();
+            if (refreshTimer) clearInterval(refreshTimer);
+            refreshTimer = setInterval(renderTable, 5000);
+        });
+
+        // Stop refresh when modal closes
+        const observer = new MutationObserver(() => {
+            if (modal.style.display === "none" && refreshTimer) {
+                clearInterval(refreshTimer);
+                refreshTimer = null;
+            }
+        });
+        observer.observe(modal, { attributes: true, attributeFilter: ["style"] });
+    }
+});
+</script>
+</div>
+</div>
+</div>
+</div>
+</main>
+<script id="global-search-script"></script>
+
+<script>
+    document.addEventListener("DOMContentLoaded", () => {
+        // 全局搜索栏拦截逻辑
+        const topSearch = document.getElementById("global-search-input");
+        if (topSearch) {
+            topSearch.addEventListener("keypress", (e) => {
+                if (e.key === "Enter" && topSearch.value.trim() !== "") {
+                    localStorage.setItem("ai_query", topSearch.value.trim());
+                    // 如果当前不是主页，跳转到主页
+                    if (!window.location.pathname.endsWith("index.html") && window.location.pathname !== "/") {
+                        window.location.href = "index.html";
+                    } else {
+                        // 如果已经在主页，模拟触发中间主搜框
+                        const mainInput = document.getElementById("ai-query-input");
+                        const mainBtn = document.getElementById("ai-query-btn");
+                        if (mainInput && mainBtn) {
+                            mainInput.value = topSearch.value.trim();
+                            localStorage.removeItem("ai_query");
+                            mainBtn.click();
+                        }
+                    }
+                }
+            });
+        }
+    });
+</script>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<style>
+@keyframes spin { 100% { transform: rotate(360deg); } }
+.spinning { animation: spin 0.8s cubic-bezier(0.4, 0, 0.2, 1) infinite; }
+</style>
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+    // 1. Export PDF
+    const btnPdf = document.getElementById("btn-export-eval-pdf");
+    if(btnPdf) {
+        btnPdf.addEventListener("click", async () => {
+            const originalText = btnPdf.innerHTML;
+            btnPdf.innerHTML = `<span class="material-symbols-outlined text-sm mr-2 spinning">sync</span> PDF封装中...`;
+            
+            try {
+                const canvasArea = document.querySelector(".grid.grid-cols-12"); 
+                const canvas = await html2canvas(canvasArea, { scale: 1.5, useCORS: true, backgroundColor: "#f8f9fa" });
+                const imgData = canvas.toDataURL('image/jpeg', 1.0);
+                const { jsPDF } = window.jspdf;
+                const pdf = new jsPDF('p', 'mm', 'a4');
+                const pdfWidth = pdf.internal.pageSize.getWidth();
+                const pdfHeight = (canvas.height * pdfWidth) / canvas.width;
+                
+                // Add header title manually
+                pdf.setFontSize(16);
+                pdf.setFont("helvetica", "bold");
+                pdf.text("Qingdao DMIS - Corporate Operation Evaluation PDF", 15, 15);
+                pdf.setFontSize(10);
+                pdf.setFont("helvetica", "normal");
+                pdf.setTextColor(150,150,150);
+                pdf.text("Generated via AI Backend Processor", 15, 22);
+                
+                pdf.addImage(imgData, 'JPEG', 0, 30, pdfWidth, pdfHeight);
+                pdf.save(`智游决策参考版_动态核心经营评估_${new Date().getTime()}.pdf`);
+            } catch (err) {
+                console.error(err);
+                alert("底座排版引擎遇到小问题，无法封装 PDF。");
+            } finally {
+                btnPdf.innerHTML = originalText;
+            }
+        });
+    }
+
+    // 2. Real-time Recalculate
+    const btnRecalc = document.getElementById("btn-recalculate");
+    if(btnRecalc) {
+        btnRecalc.addEventListener("click", () => {
+            const icon = btnRecalc.querySelector(".material-symbols-outlined");
+            if(icon) icon.classList.add("spinning");
+            
+            // Randomize visual elements
+            const scoreEls = document.querySelectorAll(".text-3xl.font-headline.font-bold, .text-7xl");
+            const bars = document.querySelectorAll(".bg-primary.h-full");
+            const diagText = document.querySelector(".col-span-7 .pl-6 p");
+            
+            // Fade out
+            scoreEls.forEach(el => { el.style.opacity = "0.2"; el.style.transition = "opacity 0.3s"; });
+            bars.forEach(b => { b.style.opacity = "0.2"; b.style.width = "10%"; b.style.transition = "all 0.5s"; });
+            if(diagText) { diagText.style.opacity = "0"; diagText.style.transition = "opacity 0.3s"; }
+            
+            setTimeout(() => {
+                // Generate new mock numbers
+                scoreEls.forEach(el => {
+                    let max = el.classList.contains("text-7xl") ? 98 : 95;
+                    let min = el.classList.contains("text-7xl") ? 78 : 60;
+                    let newVal = Math.floor(Math.random() * (max - min) + min);
+                    el.innerText = newVal;
+                    el.style.opacity = "1";
+                });
+                
+                bars.forEach((b, idx) => {
+                    b.style.opacity = "1";
+                    // Big score is at index 0, so small scores start from index 1 in the DOM
+                    let smallScoreEl = scoreEls[idx + 1];
+                    if (smallScoreEl) {
+                         b.style.width = smallScoreEl.innerText + "%";
+                    }
+                });
+                
+                if(diagText) {
+                    diagText.innerHTML = `由于微服务收到大盘数据实时重算指令，智游 AI 对当前 <span class="font-bold text-primary">实时业务动量</span> 进行了修正。发现景区二消流水在最近十分钟出现激增，资产健康度大幅回暖，本评估报告每隔 30 分钟会自动刷新该缓存数据。`;
+                    diagText.style.opacity = "1";
+                }
+                
+                if(icon) icon.classList.remove("spinning");
+            }, 1200);
+        });
+    }
+});
+</script>
+
+<input type="file" id="global-avatar-upload" accept="image/*" style="display:none">
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+    const avatarImgEls = document.querySelectorAll('img[alt="User Avatar"], img[alt="Profile"]');
+    const savedAvatar = localStorage.getItem("custom_avatar");
+    if(savedAvatar) {
+        avatarImgEls.forEach(img => img.src = savedAvatar);
+    }
+    
+    // Change click event to trigger upload instead of navigation
+    avatarImgEls.forEach(img => {
+        // Remove old inline onclick if any
+        img.removeAttribute("onclick");
+        img.style.cursor = "pointer";
+        img.title = "点击更换全网通用头像";
+        
+        img.addEventListener('click', (e) => {
+            e.preventDefault();
+            e.stopPropagation();
+            const uploader = document.getElementById("global-avatar-upload");
+            if(uploader) uploader.click();
+        });
+    });
+
+    const uploader = document.getElementById("global-avatar-upload");
+    if(uploader) {
+        uploader.addEventListener("change", (e) => {
+            const file = e.target.files[0];
+            if(file) {
+                const reader = new FileReader();
+                reader.onload = (event) => {
+                    const dataUrl = event.target.result;
+                    localStorage.setItem("custom_avatar", dataUrl);
+                    avatarImgEls.forEach(img => img.src = dataUrl);
+                    
+                    // Show a quick global toast
+                    const toast = document.createElement("div");
+                    toast.style.cssText = "position:fixed;top:20px;right:20px;z-index:99999;background:#001e40;color:white;padding:12px 24px;border-radius:8px;box-shadow:0 10px 15px -3px rgba(0,0,0,0.1);font-weight:bold;font-size:14px;border-left:4px solid #4cd6fb;animation:slideInAvatar 0.3s cubic-bezier(0.16,1,0.3,1) forwards;";
+                    toast.innerHTML = `<span class="material-symbols-outlined" style="vertical-align:middle;margin-right:8px;color:#4cd6fb;">check_circle</span> 账号核心头像已全平台下发更新！`;
+                    document.body.appendChild(toast);
+                    
+                    if(!document.getElementById("avatar-keyframes")) {
+                        const style = document.createElement("style");
+                        style.id = "avatar-keyframes";
+                        style.innerHTML = `@keyframes slideInAvatar { from { transform: translateX(100%); opacity: 0; } to { transform: translateX(0); opacity: 1; } }`;
+                        document.head.appendChild(style);
+                    }
+                    
+                    setTimeout(() => { toast.style.opacity='0'; toast.style.transition='opacity 0.4s'; setTimeout(()=>toast.remove(),400); }, 3000);
+                };
+                reader.readAsDataURL(file);
+            }
+        });
+    }
+});
+</script>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+    const evalSwitcher = document.getElementById("eval-enterprise-switcher");
+    if(evalSwitcher) {
+        evalSwitcher.addEventListener("change", (e) => {
+            if(e.target.value.trim() !== "") {
+                const btnRecalc = document.getElementById("btn-recalculate");
+                if(btnRecalc) {
+                     // small DOM change to show it updated title
+                     setTimeout(() => btnRecalc.click(), 100);
+                }
+            }
+        });
+    }
+});
+</script>
+
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+    const inputs = document.querySelectorAll('input[list]');
+    inputs.forEach(input => {
+        if(input.parentElement.classList.contains('input-datalist-wrapper')) return;
+
+        const wrapper = document.createElement('div');
+        wrapper.className = "relative inline-flex items-center input-datalist-wrapper";
+        
+        // Match the wrapper size to the input if possible, or shrink-to-fit
+        wrapper.style.width = "auto"; 
+        
+        input.parentElement.insertBefore(wrapper, input);
+        wrapper.appendChild(input);
+        
+        input.style.paddingRight = "32px";
+
+        const arrow = document.createElement("span");
+        arrow.className = "material-symbols-outlined text-slate-400 absolute cursor-pointer hover:text-primary transition-colors";
+        arrow.textContent = "expand_more";
+        arrow.style.right = "8px";
+        arrow.style.fontSize = "22px";
+        arrow.style.pointerEvents = "auto";
+        arrow.style.zIndex = "10";
+        arrow.title = "打开企业列表";
+
+        wrapper.appendChild(arrow);
+
+        arrow.addEventListener("click", (e) => {
+            e.preventDefault();
+            e.stopPropagation();
+            input.focus(); // Focus first so the picker attaches correctly
+            try {
+                if (typeof input.showPicker === "function") {
+                    input.showPicker();
+                }
+            } catch (err) {
+                console.warn("showPicker not supported");
+            }
+        });
+    });
+});
+</script>
+
+
+<!-- ★ Universal Draggable AI Assistant Widget ★ -->
+<div id="ai-fab" style="position:fixed;bottom:28px;right:28px;z-index:9998;cursor:pointer;" onclick="toggleAiChat()">
+    <div style="width:56px;height:56px;border-radius:16px;background:linear-gradient(135deg,#001e40,#003366);display:flex;align-items:center;justify-content:center;box-shadow:0 8px 32px rgba(0,30,64,0.35);transition:transform 0.2s,box-shadow 0.2s;" onmouseenter="this.style.transform='scale(1.1)';this.style.boxShadow='0 12px 40px rgba(0,30,64,0.5)'" onmouseleave="this.style.transform='scale(1)';this.style.boxShadow='0 8px 32px rgba(0,30,64,0.35)'">
+        <span class="material-symbols-outlined" style="color:#4cd6fb;font-size:28px;font-variation-settings:'FILL' 1;">smart_toy</span>
+    </div>
+    <div style="position:absolute;top:-4px;right:-4px;width:14px;height:14px;background:#4cd6fb;border-radius:50%;border:2px solid white;animation:pulse 2s infinite;"></div>
+</div>
+<div id="ai-chat-panel" style="display:none;position:fixed;bottom:96px;right:28px;z-index:9999;width:420px;max-height:560px;border-radius:20px;background:#0a1628;border:1px solid rgba(76,214,251,0.2);box-shadow:0 25px 60px rgba(0,0,0,0.4);overflow:hidden;animation:aiPanelIn 0.3s cubic-bezier(0.16,1,0.3,1) forwards;cursor:default;">
+    <!-- Drag Header -->
+    <div id="ai-chat-drag-handle" style="padding:16px 20px;background:rgba(0,30,64,0.95);border-bottom:1px solid rgba(76,214,251,0.1);cursor:move;display:flex;align-items:center;justify-content:space-between;user-select:none;">
+        <div style="display:flex;align-items:center;gap:10px;">
+            <div style="width:32px;height:32px;border-radius:10px;background:rgba(76,214,251,0.15);display:flex;align-items:center;justify-content:center;">
+                <span class="material-symbols-outlined" style="color:#4cd6fb;font-size:18px;font-variation-settings:'FILL' 1;">auto_awesome</span>
+            </div>
+            <div>
+                <div style="color:white;font-weight:700;font-size:14px;font-family:Manrope;">智游青岛 AI 助手</div>
+                <div style="color:rgba(76,214,251,0.6);font-size:10px;display:flex;align-items:center;gap:4px;"><span style="width:6px;height:6px;border-radius:50%;background:#34d399;display:inline-block;"></span>在线 · 可拖拽移动</div>
+            </div>
+        </div>
+        <button onclick="event.stopPropagation();toggleAiChat()" style="background:rgba(255,255,255,0.1);border:none;border-radius:8px;padding:6px;cursor:pointer;display:flex;transition:background 0.2s;" onmouseenter="this.style.background='rgba(255,255,255,0.2)'" onmouseleave="this.style.background='rgba(255,255,255,0.1)'">
+            <span class="material-symbols-outlined" style="color:rgba(255,255,255,0.7);font-size:18px;">close</span>
+        </button>
+    </div>
+    <!-- Chat Body -->
+    <div id="ai-chat-body" style="padding:16px 20px;height:350px;overflow-y:auto;font-size:13px;color:rgba(255,255,255,0.85);line-height:1.7;">
+        <div style="display:flex;gap:10px;margin-bottom:16px;">
+            <div style="width:28px;height:28px;border-radius:8px;background:rgba(76,214,251,0.15);display:flex;align-items:center;justify-content:center;flex-shrink:0;">
+                <span class="material-symbols-outlined" style="color:#4cd6fb;font-size:14px;font-variation-settings:'FILL' 1;">smart_toy</span>
+            </div>
+            <div style="background:rgba(255,255,255,0.05);border-radius:0 12px 12px 12px;padding:12px 16px;flex:1;border:1px solid rgba(255,255,255,0.05);">
+                您好！我是<strong style="color:#4cd6fb;">智游青岛 AI 智能助手</strong>。我可以为您提供数据诊断、合规审查与预测决策等全栈业务支持。支持<span style="color:#fff;">语音录入</span>功能！
+            </div>
+        </div>
+    </div>
+    <!-- Quick Actions (Scrollable) -->
+    <div style="padding:8px 16px;background:rgba(0,30,64,0.7);display:flex;gap:8px;overflow-x:auto;white-space:nowrap;border-top:1px solid rgba(76,214,251,0.1);" id="ai-quick-actions">
+        <!-- 隐藏滚动条 -->
+        <style>#ai-quick-actions::-webkit-scrollbar { display: none; }</style>
+        <button onclick="aiQuickSend('分析某公司财务状况')" style="background:rgba(76,214,251,0.1);border:1px solid rgba(76,214,251,0.2);color:#4cd6fb;border-radius:12px;padding:4px 12px;font-size:11px;cursor:pointer;flex-shrink:0;transition:all 0.2s;" onmouseenter="this.style.background='rgba(76,214,251,0.2)'" onmouseleave="this.style.background='rgba(76,214,251,0.1)'">分析某公司财务状况</button>
+        <button onclick="aiQuickSend('对比两家公司表现')" style="background:rgba(76,214,251,0.1);border:1px solid rgba(76,214,251,0.2);color:#4cd6fb;border-radius:12px;padding:4px 12px;font-size:11px;cursor:pointer;flex-shrink:0;transition:all 0.2s;" onmouseenter="this.style.background='rgba(76,214,251,0.2)'" onmouseleave="this.style.background='rgba(76,214,251,0.1)'">对比两家公司表现</button>
+        <button onclick="aiQuickSend('生成行业分析报告')" style="background:rgba(76,214,251,0.1);border:1px solid rgba(76,214,251,0.2);color:#4cd6fb;border-radius:12px;padding:4px 12px;font-size:11px;cursor:pointer;flex-shrink:0;transition:all 0.2s;" onmouseenter="this.style.background='rgba(76,214,251,0.2)'" onmouseleave="this.style.background='rgba(76,214,251,0.1)'">生成行业分析报告</button>
+        <button onclick="aiQuickSend('识别潜在风险')" style="background:rgba(76,214,251,0.1);border:1px solid rgba(76,214,251,0.2);color:#4cd6fb;border-radius:12px;padding:4px 12px;font-size:11px;cursor:pointer;flex-shrink:0;transition:all 0.2s;" onmouseenter="this.style.background='rgba(76,214,251,0.2)'" onmouseleave="this.style.background='rgba(76,214,251,0.1)'">识别潜在风险</button>
+    </div>
+    <!-- Input Field with Mic -->
+    <div style="padding:12px 16px;border-top:1px solid rgba(76,214,251,0.1);background:rgba(0,30,64,0.5);display:flex;gap:8px;align-items:center;">
+        <input id="ai-chat-input" type="text" placeholder="输入问题或点击麦克风..." style="flex:1;background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.1);border-radius:10px;padding:10px 14px;color:white;font-size:13px;outline:none;transition:border 0.2s;" onfocus="this.style.borderColor='rgba(76,214,251,0.4)'" onblur="this.style.borderColor='rgba(255,255,255,0.1)'">
+        <button id="ai-chat-mic" title="点击开始/停止语音输入" onclick="toggleVoiceRecord()" style="width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1);color:rgba(255,255,255,0.7);cursor:pointer;display:flex;align-items:center;justify-content:center;transition:all 0.2s;">
+            <span class="material-symbols-outlined" style="font-size:20px;font-variation-settings:'FILL' 1;">mic</span>
+        </button>
+        <button id="ai-chat-send" onclick="sendAiChat()" style="width:40px;height:40px;border-radius:10px;background:#4cd6fb;border:none;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:background 0.2s;" onmouseenter="this.style.background='#38bfe0'" onmouseleave="this.style.background='#4cd6fb'">
+            <span class="material-symbols-outlined" style="color:#001e40;font-size:18px;">send</span>
+        </button>
+    </div>
+</div>
+
+<style>
+@keyframes aiPanelIn { from { opacity:0; transform:translateY(20px) scale(0.95); } to { opacity:1; transform:translateY(0) scale(1); } }
+@keyframes pulse { 0%,100% { opacity:1; } 50% { opacity:0.4; } }
+@keyframes recordingPulse { 0% { box-shadow: 0 0 0 0 rgba(255,68,68,0.7); } 70% { box-shadow: 0 0 0 10px rgba(255,68,68,0); } 100% { box-shadow: 0 0 0 0 rgba(255,68,68,0); } }
+.recording-active { background: rgba(255,68,68,0.1) !important; color: #ff4444 !important; border-color: #ff4444 !important; animation: recordingPulse 1.5s infinite; }
+#ai-chat-body::-webkit-scrollbar { width: 4px; }
+#ai-chat-body::-webkit-scrollbar-thumb { background: rgba(76,214,251,0.2); border-radius: 4px; }
+</style>
+<script>
+function toggleAiChat() {
+    const p = document.getElementById("ai-chat-panel");
+    const f = document.getElementById("ai-fab");
+    if (!p) return;
+    if (p.style.display === "none" || !p.style.display) {
+        p.style.display = "block";
+        f.style.display = "none";
+    } else {
+        p.style.display = "none";
+        f.style.display = "block";
+    }
+}
+
+function aiQuickSend(text) {
+    const input = document.getElementById("ai-chat-input");
+    if(input) {
+        input.value = text;
+        sendAiChat();
+    }
+}
+
+function playAiVoice(text) {
+    if ('speechSynthesis' in window) {
+        window.speechSynthesis.cancel(); 
+        const utterance = new SpeechSynthesisUtterance(text);
+        utterance.lang = 'zh-CN';
+        utterance.rate = 1.1;
+        window.speechSynthesis.speak(utterance);
+    } else {
+        alert("非常抱歉，您的浏览器不支持语音合成功能！");
+    }
+}
+
+let aiRecognition;
+let aiIsRecording = false;
+function toggleVoiceRecord() {
+    const micBtn = document.getElementById("ai-chat-mic");
+    const input = document.getElementById("ai-chat-input");
+    
+    const SpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+    if (!SpeechRecognition) {
+        alert("非常抱歉，您的浏览器不支持或未开启语音识别功能（建议使用 Chrome / Edge 后沿版本 ）。");
+        return;
+    }
+    
+    if (!aiRecognition) {
+        aiRecognition = new SpeechRecognition();
+        aiRecognition.lang = 'zh-CN';
+        aiRecognition.interimResults = true;
+        aiRecognition.continuous = false;
+        
+        aiRecognition.onstart = function() {
+            aiIsRecording = true;
+            micBtn.classList.add("recording-active");
+            input.placeholder = "正在聆听...";
+        };
+        aiRecognition.onresult = function(event) {
+            let final_transcript = '';
+            for (let i = event.resultIndex; i < event.results.length; ++i) {
+                if (event.results[i].isFinal) {
+                    final_transcript += event.results[i][0].transcript;
+                }
+            }
+            if(final_transcript) {
+                input.value += final_transcript;
+                input.placeholder = "语音识别完成";
+            }
+        };
+        aiRecognition.onerror = function(event) {
+            console.error(event);
+            input.placeholder = "识别错误，请重试";
+            aiIsRecording = false;
+            micBtn.classList.remove("recording-active");
+            setTimeout(()=> {input.placeholder = "输入问题或点击麦克风..."}, 2000);
+        };
+        aiRecognition.onend = function() {
+            if(aiIsRecording) {
+                aiIsRecording = false;
+                micBtn.classList.remove("recording-active");
+                input.placeholder = "输入问题或点击麦克风...";
+                if (input.value.trim()) {
+                    sendAiChat();
+                }
+            }
+        };
+    }
+    
+    if (aiIsRecording) {
+        aiRecognition.stop();
+        input.placeholder = "正在解析语音...";
+    } else {
+        aiRecognition.start();
+    }
+}
+
+function sendAiChat() {
+    const input = document.getElementById("ai-chat-input");
+    const body = document.getElementById("ai-chat-body");
+    if (!input || !body || !input.value.trim()) return;
+    const q = input.value.trim();
+    input.value = "";
+    
+    body.innerHTML += `<div style="display:flex;gap:10px;margin-bottom:16px;justify-content:flex-end;">
+        <div style="background:rgba(76,214,251,0.15);border-radius:12px 0 12px 12px;padding:10px 14px;max-width:80%;border:1px solid rgba(76,214,251,0.1);color:white;font-size:13px;">${q}</div>
+    </div>`;
+    
+    const thinkId = "think-" + Date.now();
+    body.innerHTML += `<div id="${thinkId}" style="display:flex;gap:10px;margin-bottom:16px;">
+        <div style="width:28px;height:28px;border-radius:8px;background:rgba(76,214,251,0.15);display:flex;align-items:center;justify-content:center;flex-shrink:0;">
+            <span class="material-symbols-outlined" style="color:#4cd6fb;font-size:14px;font-variation-settings:'FILL' 1;">smart_toy</span>
+        </div>
+        <div style="background:rgba(255,255,255,0.05);border-radius:0 12px 12px 12px;padding:12px 16px;flex:1;border:1px solid rgba(255,255,255,0.05);" id="${thinkId}-text">
+            <span style="color:#4cd6fb;">正在结合多源数据跨模态分析中...</span>
+        </div>
+    </div>`;
+    body.scrollTop = body.scrollHeight;
+
+    const fallbackResponse = () => {
+        const textEl = document.getElementById(thinkId + "-text");
+        if (textEl) {
+            const mockSummary = "基于穿透式大数据研判，该企业的财务表现在同行业中处于显著领先地位，当前核心指标增速强劲，预计本季度可实现稳定红利转化。";
+            const html = `
+                <!-- API Fallback Warning Banner -->
+                <div style="margin-bottom:16px;padding:10px 12px;background:rgba(255,68,68,0.1);border-left:4px solid #ff4444;border-radius:0 8px 8px 0;font-size:12px;animation:aiPanelIn 0.3s forwards;">
+                    <div style="color:#ff4444;font-weight:bold;margin-bottom:4px;display:flex;align-items:center;gap:4px;">
+                        <span class="material-symbols-outlined" style="font-size:14px;">warning</span> 
+                        🚨 [API 调用异常回退]
+                    </div>
+                    <div style="color:rgba(255,255,255,0.8);margin-bottom:4px;font-family:monospace;">远端真实节点出现网络抖动/鉴权问题。<br>详情 -> Request timed out / Stream closed.</div>
+                    <div style="color:#4cd6fb;font-weight:bold;margin-top:6px;padding-top:6px;border-top:1px solid rgba(255,255,255,0.1);">
+                        [降级系统激活]: <span style="color:rgba(255,255,255,0.7);font-weight:normal;">正在提取本地缓存摘要数据...</span>
+                    </div>
+                </div>
+
+                <!-- 1. 结论摘要 -->
+                <div style="margin-bottom:12px;">
+                    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:4px;">
+                        <span style="color:#4cd6fb;font-weight:bold;font-size:14px;">【结论摘要】</span>
+                        <button onclick="playAiVoice('${mockSummary}')" style="background:rgba(76,214,251,0.15);border:1px solid rgba(76,214,251,0.3);border-radius:12px;padding:2px 8px;color:#4cd6fb;font-size:11px;cursor:pointer;display:flex;align-items:center;gap:4px;">
+                            <span class="material-symbols-outlined" style="font-size:14px;">volume_up</span> 播放
+                        </button>
+                    </div>
+                    <strong style="color:#fff;display:block;margin-top:4px;">${mockSummary}</strong>
+                </div>
+                
+                <!-- 2. 关键数据分析 -->
+                <div style="margin-bottom:12px;">
+                     <span style="color:#4cd6fb;font-weight:bold;">【关键数据分析】</span>
+                     <ul style="margin-top:6px;padding-left:18px;color:rgba(255,255,255,0.85);margin-bottom:0;">
+                        <li style="margin-bottom:4px;">营业收入与增速：<span style="color:#34d399;font-weight:bold;">+28.4%</span> (大幅领先行业)</li>
+                        <li style="margin-bottom:4px;">主营业态净利润率：15.6% (表现稳健)</li>
+                        <li style="margin-bottom:4px;">核心获客成本占比：持续平滑下降区间</li>
+                     </ul>
+                </div>
+                
+                <!-- 3. 图表区域 -->
+                <div style="margin-bottom:12px;">
+                    <span style="color:#4cd6fb;font-weight:bold;">【预估趋势图表】</span>
+                    <div style="height:120px;margin-top:6px;background:rgba(76,214,251,0.05);border:1px dashed rgba(76,214,251,0.4);border-radius:10px;display:flex;align-items:center;justify-content:center;color:rgba(76,214,251,0.6);flex-direction:column;">
+                        <span class="material-symbols-outlined" style="font-size:32px;margin-bottom:4px;">stacked_line_chart</span>
+                        <span style="font-size:11px;">[营收增长及利润率对比 折线/柱状图占位]</span>
+                    </div>
+                </div>
+                
+                <!-- 4. 行业对标分析 -->
+                <div style="margin-bottom:12px;">
+                     <span style="color:#4cd6fb;font-weight:bold;">【行业对标分析】</span>
+                     <div style="margin-top:6px;padding:8px;background:rgba(255,255,255,0.05);border-radius:8px;">
+                        与青岛本地Top5文旅企业对比，该主体在客单价提升维度表现最佳，但在数字化营销渗透率上较龙头企业仍有 4.2% 的差距优化空间。
+                     </div>
+                </div>
+                
+                <!-- 5. 风险与机会提示 -->
+                <div style="margin-bottom:12px;">
+                     <span style="color:#4cd6fb;font-weight:bold;">【风险与机会】</span>
+                     <div style="margin-top:6px;">
+                        ⚠️ <span style="color:#ff4444;font-weight:bold;">潜在风险</span>：三季度外包及营销费用阶段性承压超标。<br>
+                        💡 <span style="color:#34d399;font-weight:bold;">市场机会</span>：区域政策红利及“旅游+科技”融合示范项目补贴有望近期双双落地。
+                     </div>
+                </div>
+                
+                <!-- 6. 决策建议 -->
+                <div>
+                     <span style="color:#4cd6fb;font-weight:bold;">【战略决策建议】</span>
+                     <div style="margin-top:6px;padding:10px;background:rgba(52,211,153,0.1);border-left:3px solid #34d399;border-radius:0 8px 8px 0;color:#e2e8f0;">
+                        建议管理层本季度适度收紧非主营业务支出，集中现金流发力高复购率的精品化旅游IP项目，借势即将到来的节假日黄金档期。
+                     </div>
+                </div>
+            `;
+            textEl.innerHTML = html;
+        }
+        body.scrollTop = body.scrollHeight;
+    };
+
+    // Try real API first
+    fetch(buildApiUrl("/api/v1/chat/streaming"), {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ query: q, session_id: "widget" })
+    }).then(async res => {
+        if (!res.ok) throw new Error("API Error: " + res.status);
+        const reader = res.body.getReader();
+        const decoder = new TextDecoder();
+        const textEl = document.getElementById(thinkId + "-text");
+        if(textEl) textEl.innerHTML = "";
+        let buffer = "";
+        let hasContent = false;
+        
+        while (true) {
+            const { done, value } = await reader.read();
+            if (done) break;
+            const chunk = decoder.decode(value, { stream: true });
+            const lines = chunk.split("\n").filter(l => l.trim());
+            for (const line of lines) {
+                try {
+                    const j = JSON.parse(line);
+                    if (j.content && textEl) { 
+                        hasContent = true;
+                        buffer += j.content; 
+                        let parsedBuffer = buffer.replace(/\*\*(.*?)\*\*/g, '<strong style="color:#4cd6fb;">$1</strong>').replace(/\n/g, "<br>");
+                        textEl.innerHTML = parsedBuffer; 
+                    }
+                } catch(e) {}
+            }
+            body.scrollTop = body.scrollHeight;
+        }
+        
+        // If stream ended but zero content was received, something is wrong with API implementation
+        if (!hasContent) {
+            throw new Error("Empty streaming response");
+        }
+    }).catch(err => {
+        console.warn("API Call Failed:", err);
+        fallbackResponse();
+    });
+}
+
+// Enter key support
+document.addEventListener("DOMContentLoaded", () => {
+    const inp = document.getElementById("ai-chat-input");
+    if(inp) inp.addEventListener("keypress", e => { if(e.key === "Enter") sendAiChat(); });
+});
+
+// Dragging logic
+document.addEventListener("DOMContentLoaded", () => {
+    const panel = document.getElementById("ai-chat-panel");
+    const handle = document.getElementById("ai-chat-drag-handle");
+    if (!panel || !handle) return;
+    let isDragging = false, startX, startY, origX, origY;
+    handle.addEventListener("mousedown", (e) => {
+        isDragging = true;
+        startX = e.clientX; startY = e.clientY;
+        const rect = panel.getBoundingClientRect();
+        origX = rect.left; origY = rect.top;
+        panel.style.transition = "none";
+        e.preventDefault();
+    });
+    document.addEventListener("mousemove", (e) => {
+        if (!isDragging) return;
+        const dx = e.clientX - startX, dy = e.clientY - startY;
+        panel.style.position = "fixed";
+        panel.style.left = (origX + dx) + "px";
+        panel.style.top = (origY + dy) + "px";
+        panel.style.right = "auto";
+        panel.style.bottom = "auto";
+    });
+    document.addEventListener("mouseup", () => { isDragging = false; panel.style.transition = ""; });
+});
+</script>
+
+</body>
+</html>

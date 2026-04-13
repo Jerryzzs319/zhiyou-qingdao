@@ -1,0 +1,82 @@
+[
+  {
+    "category": "GDP",
+    "region": "青岛市",
+    "year": 2023,
+    "value": 15760.34,
+    "unit": "亿元",
+    "growth_rate": 0.057,
+    "source": "青岛市统计局《2023年青岛市国民经济和社会发展统计公报》",
+    "source_url": "http://tjj.qingdao.gov.cn"
+  },
+  {
+    "category": "GDP",
+    "region": "山东省",
+    "year": 2023,
+    "value": 92069.0,
+    "unit": "亿元",
+    "growth_rate": 0.06,
+    "source": "山东省统计局《2023年山东省国民经济和社会发展统计公报》",
+    "source_url": "http://tjj.shandong.gov.cn"
+  },
+  {
+    "category": "CPI",
+    "region": "青岛市",
+    "year": 2023,
+    "value": 100.3,
+    "unit": "上年=100",
+    "growth_rate": 0.003,
+    "source": "国家统计局青岛调查队",
+    "source_url": "https://data.stats.gov.cn"
+  },
+  {
+    "category": "旅游总收入",
+    "region": "青岛市",
+    "year": 2023,
+    "value": 1580.0,
+    "unit": "亿元",
+    "growth_rate": 0.785,
+    "source": "青岛市文化和旅游局年度统计公报",
+    "source_url": "http://wlj.qingdao.gov.cn"
+  },
+  {
+    "category": "国内游客接待量",
+    "region": "青岛市",
+    "year": 2023,
+    "value": 12000.0,
+    "unit": "万人次",
+    "growth_rate": 0.623,
+    "source": "青岛市文化和旅游局年度统计公报",
+    "source_url": "http://wlj.qingdao.gov.cn"
+  },
+  {
+    "category": "第三产业增加值",
+    "region": "青岛市",
+    "year": 2023,
+    "value": 9584.5,
+    "unit": "亿元",
+    "growth_rate": 0.068,
+    "source": "青岛市统计局",
+    "source_url": "http://tjj.qingdao.gov.cn"
+  },
+  {
+    "category": "居民人均可支配收入",
+    "region": "青岛市",
+    "year": 2023,
+    "value": 55181.0,
+    "unit": "元",
+    "growth_rate": 0.058,
+    "source": "国家统计局青岛调查队",
+    "source_url": "https://data.stats.gov.cn"
+  },
+  {
+    "category": "住宿餐饮业营业额",
+    "region": "青岛市",
+    "year": 2023,
+    "value": 680.0,
+    "unit": "亿元",
+    "growth_rate": 0.215,
+    "source": "青岛市商务局公开数据",
+    "source_url": "http://sw.qingdao.gov.cn"
+  }
+]

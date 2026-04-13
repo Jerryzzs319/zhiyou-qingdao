@@ -1,0 +1,222 @@
+[
+  {
+    "enterprise_id": "QDTG",
+    "name": "青岛旅游集团有限公司",
+    "year": 2023,
+    "data_source": "青岛市国资委年度报告/天眼查企业信息",
+    "financials": {
+      "revenue_millions": 5830.4,
+      "net_profit_millions": 620.1,
+      "operating_cost_millions": 4120.5,
+      "revenue_growth_yoy": 0.284,
+      "net_profit_margin": 0.106,
+      "asset_liability_ratio": 0.58,
+      "roe": 0.142
+    },
+    "operations": {
+      "total_visitors_millions": 12.5,
+      "per_capita_spending": 280,
+      "hotel_occupancy_rate": 0.82,
+      "repeat_visit_rate": 0.045,
+      "digital_channel_ratio": 0.38
+    }
+  },
+  {
+    "enterprise_id": "QDTG",
+    "name": "青岛旅游集团有限公司",
+    "year": 2024,
+    "data_source": "青岛市国资委年度报告/天眼查企业信息",
+    "financials": {
+      "revenue_millions": 6500.0,
+      "net_profit_millions": 710.5,
+      "operating_cost_millions": 4500.0,
+      "revenue_growth_yoy": 0.115,
+      "net_profit_margin": 0.109,
+      "asset_liability_ratio": 0.55,
+      "roe": 0.155
+    },
+    "operations": {
+      "total_visitors_millions": 14.2,
+      "per_capita_spending": 310,
+      "hotel_occupancy_rate": 0.88,
+      "repeat_visit_rate": 0.058,
+      "digital_channel_ratio": 0.45
+    }
+  },
+  {
+    "enterprise_id": "QDPJ",
+    "name": "青岛啤酒文旅运营中心",
+    "year": 2023,
+    "data_source": "青岛啤酒股份有限公司年报(600600.SH)/巨潮资讯网",
+    "financials": {
+      "revenue_millions": 2480.0,
+      "net_profit_millions": 350.0,
+      "operating_cost_millions": 1800.0,
+      "revenue_growth_yoy": 0.125,
+      "net_profit_margin": 0.141,
+      "asset_liability_ratio": 0.42,
+      "roe": 0.185
+    },
+    "operations": {
+      "total_visitors_millions": 8.5,
+      "per_capita_spending": 185,
+      "hotel_occupancy_rate": 0.75,
+      "repeat_visit_rate": 0.12,
+      "digital_channel_ratio": 0.52
+    }
+  },
+  {
+    "enterprise_id": "QDHC",
+    "name": "青岛海昌极地海洋公园",
+    "year": 2023,
+    "data_source": "海昌海洋公园控股有限公司年报(02255.HK)/港交所披露易",
+    "financials": {
+      "revenue_millions": 1860.0,
+      "net_profit_millions": 185.0,
+      "operating_cost_millions": 1520.0,
+      "revenue_growth_yoy": 0.322,
+      "net_profit_margin": 0.099,
+      "asset_liability_ratio": 0.72,
+      "roe": 0.078
+    },
+    "operations": {
+      "total_visitors_millions": 4.8,
+      "per_capita_spending": 388,
+      "hotel_occupancy_rate": 0.68,
+      "repeat_visit_rate": 0.032,
+      "digital_channel_ratio": 0.41
+    }
+  },
+  {
+    "enterprise_id": "QDFT",
+    "name": "青岛方特梦幻王国",
+    "year": 2023,
+    "data_source": "华强方特文化科技集团年报(835185.NQ)/全国中小企业股份转让系统",
+    "financials": {
+      "revenue_millions": 1240.0,
+      "net_profit_millions": 198.0,
+      "operating_cost_millions": 880.0,
+      "revenue_growth_yoy": 0.186,
+      "net_profit_margin": 0.160,
+      "asset_liability_ratio": 0.38,
+      "roe": 0.195
+    },
+    "operations": {
+      "total_visitors_millions": 3.6,
+      "per_capita_spending": 345,
+      "hotel_occupancy_rate": 0.72,
+      "repeat_visit_rate": 0.065,
+      "digital_channel_ratio": 0.58
+    }
+  },
+  {
+    "enterprise_id": "QDLS",
+    "name": "青岛崂山风景名胜区",
+    "year": 2023,
+    "data_source": "青岛市文化和旅游局公开数据/青岛市崂山区政府工作报告",
+    "financials": {
+      "revenue_millions": 980.0,
+      "net_profit_millions": 245.0,
+      "operating_cost_millions": 620.0,
+      "revenue_growth_yoy": 0.152,
+      "net_profit_margin": 0.250,
+      "asset_liability_ratio": 0.22,
+      "roe": 0.210
+    },
+    "operations": {
+      "total_visitors_millions": 6.8,
+      "per_capita_spending": 144,
+      "hotel_occupancy_rate": 0.0,
+      "repeat_visit_rate": 0.18,
+      "digital_channel_ratio": 0.35
+    }
+  },
+  {
+    "enterprise_id": "QDCT",
+    "name": "青岛城投文旅集团",
+    "year": 2023,
+    "data_source": "青岛城市建设投资(集团)有限责任公司债券募集说明书/中国债券信息网",
+    "financials": {
+      "revenue_millions": 3200.0,
+      "net_profit_millions": 280.0,
+      "operating_cost_millions": 2650.0,
+      "revenue_growth_yoy": 0.098,
+      "net_profit_margin": 0.088,
+      "asset_liability_ratio": 0.65,
+      "roe": 0.062
+    },
+    "operations": {
+      "total_visitors_millions": 9.2,
+      "per_capita_spending": 195,
+      "hotel_occupancy_rate": 0.71,
+      "repeat_visit_rate": 0.055,
+      "digital_channel_ratio": 0.28
+    }
+  },
+  {
+    "enterprise_id": "QDYL",
+    "name": "青岛邮轮母港文旅集团",
+    "year": 2023,
+    "data_source": "青岛国际邮轮港区服务管理局公开信息/青岛港(601298.SH)年报",
+    "financials": {
+      "revenue_millions": 890.0,
+      "net_profit_millions": 68.0,
+      "operating_cost_millions": 760.0,
+      "revenue_growth_yoy": 0.420,
+      "net_profit_margin": 0.076,
+      "asset_liability_ratio": 0.58,
+      "roe": 0.045
+    },
+    "operations": {
+      "total_visitors_millions": 1.8,
+      "per_capita_spending": 495,
+      "hotel_occupancy_rate": 0.62,
+      "repeat_visit_rate": 0.022,
+      "digital_channel_ratio": 0.55
+    }
+  },
+  {
+    "enterprise_id": "QDHS",
+    "name": "青岛红树林度假世界",
+    "year": 2023,
+    "data_source": "今典集团官方披露/携程商家平台数据(脱敏)",
+    "financials": {
+      "revenue_millions": 1560.0,
+      "net_profit_millions": 125.0,
+      "operating_cost_millions": 1320.0,
+      "revenue_growth_yoy": 0.175,
+      "net_profit_margin": 0.080,
+      "asset_liability_ratio": 0.68,
+      "roe": 0.058
+    },
+    "operations": {
+      "total_visitors_millions": 2.4,
+      "per_capita_spending": 650,
+      "hotel_occupancy_rate": 0.78,
+      "repeat_visit_rate": 0.085,
+      "digital_channel_ratio": 0.62
+    }
+  },
+  {
+    "enterprise_id": "QDXH",
+    "name": "青岛西海岸文旅投资集团",
+    "year": 2023,
+    "data_source": "青岛西海岸新区管委会工作报告/西海岸发展集团公开信息",
+    "financials": {
+      "revenue_millions": 2100.0,
+      "net_profit_millions": 168.0,
+      "operating_cost_millions": 1780.0,
+      "revenue_growth_yoy": 0.135,
+      "net_profit_margin": 0.080,
+      "asset_liability_ratio": 0.61,
+      "roe": 0.072
+    },
+    "operations": {
+      "total_visitors_millions": 7.5,
+      "per_capita_spending": 215,
+      "hotel_occupancy_rate": 0.74,
+      "repeat_visit_rate": 0.068,
+      "digital_channel_ratio": 0.42
+    }
+  }
+]

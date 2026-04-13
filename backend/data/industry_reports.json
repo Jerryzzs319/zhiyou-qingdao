@@ -1,0 +1,96 @@
+[
+  {
+    "report_id": "IR-2024-001",
+    "topic": "华东沿海地区文旅产业竞争格局分析",
+    "source": "中国旅游研究院《中国旅游经济蓝皮书(2023-2024)》",
+    "source_url": "https://www.ctaweb.org.cn",
+    "summary": "2023-2024年华东沿海地区文旅产业呈现显著的两极分化态势，具备'强IP+强运营'属性的头部企业凭借非门票收入的大幅增长实现破局。",
+    "key_competitors": ["青岛啤酒文旅", "大连星海旅游集团", "山东水浒文旅", "烟台蓬莱文旅", "威海华夏城"],
+    "benchmarks": {
+      "average_revenue_growth": 0.125,
+      "average_net_profit_margin": 0.08,
+      "average_per_capita_spending_cny": 245,
+      "average_digital_channel_ratio": 0.35,
+      "average_repeat_visit_rate": 0.06
+    },
+    "risk_factors": [
+      "人力运维成本持续上升",
+      "门票经济依赖度仍过高",
+      "淡季获客成本翻倍",
+      "同质化竞争加剧"
+    ]
+  },
+  {
+    "report_id": "IR-2024-002",
+    "topic": "青岛市文化和旅游发展统计公报",
+    "source": "青岛市文化和旅游局《2023年青岛市文化和旅游发展统计公报》",
+    "source_url": "http://wlj.qingdao.gov.cn",
+    "summary": "2023年青岛市接待国内游客1.2亿人次，同比增长62.3%；实现旅游总收入1580亿元，同比增长78.5%。全市A级景区达到118家，其中5A级景区2家。",
+    "key_metrics": {
+      "total_domestic_tourists_millions": 120.0,
+      "total_tourism_revenue_billions": 158.0,
+      "a_level_scenic_spots": 118,
+      "five_a_level_spots": 2,
+      "star_hotels": 86,
+      "travel_agencies": 425
+    }
+  },
+  {
+    "report_id": "IR-2024-003",
+    "topic": "山东省文旅融合发展专项资金使用效益评估",
+    "source": "山东省文化和旅游厅《文旅融合发展专项资金使用管理办法》",
+    "source_url": "http://wht.shandong.gov.cn",
+    "summary": "山东省2023年度文旅融合专项资金规模达12亿元，其中青岛市获批2.8亿元，主要投向数字化转型、夜间经济、研学旅行三大领域。资金使用综合效益评分为87.5分。",
+    "qingdao_allocation": {
+      "total_millions": 280,
+      "digital_transformation": 120,
+      "night_economy": 85,
+      "study_travel": 75
+    }
+  },
+  {
+    "report_id": "IR-2024-004",
+    "topic": "中国主题公园与文旅综合体年度白皮书",
+    "source": "中国主题公园研究院/中国游艺机游乐园协会联合发布",
+    "source_url": "https://www.caapa.org",
+    "summary": "2023年中国主题公园行业总营收突破900亿元，客流量恢复至2019年的112%。头部企业呈现'IP驱动+科技赋能+二消突破'三大趋势。青岛方特、海昌极地等山东省内主题公园表现优于全国平均水平。",
+    "benchmarks": {
+      "national_avg_per_capita_spending": 268,
+      "national_avg_secondary_spending_ratio": 0.35,
+      "shandong_avg_visitor_satisfaction": 4.2
+    }
+  },
+  {
+    "report_id": "IR-2024-005",
+    "topic": "数字文旅与元宇宙沉浸式体验发展趋势研究",
+    "source": "艾瑞咨询《2024年中国数字文旅产业年度分析报告》",
+    "source_url": "https://www.iresearch.com.cn",
+    "summary": "2023年全国沉浸式文旅项目投资额突破150亿元。XR、裸眼3D等技术在主题公园和历史街区的渗透率达到18.5%。青岛等东部沿海城市在数字文旅相关的政策扶持和落地应用方面处于全国第一梯队。",
+    "benchmarks": {
+      "digital_investment_growth": 0.32,
+      "immersion_scenario_roi": 0.14
+    }
+  },
+  {
+    "report_id": "IR-2024-006",
+    "topic": "邮轮母港经济带与滨海度假产业深度融合探索",
+    "source": "中国交通运输协会邮轮游艇分会(CCYIA)《中国邮轮产业发展报告》",
+    "source_url": "http://www.ccyia.com",
+    "summary": "随着国际航线的全面复苏，青岛国际邮轮母港迎来爆发式增长。在此带动下，周边餐饮、高端住宿等关联产业实现超45%的连带增长。邮轮经济与滨海观光、休闲度假的深度融合成为未来三年的黄金增长极。但高端服务人才短缺是目前主要制约因素。",
+    "key_metrics": {
+      "cruise_passengers_yoy": 1.25,
+      "peripheral_industry_growth": 0.45
+    }
+  },
+  {
+    "report_id": "IR-2024-007",
+    "topic": "夜间文旅消费潜力与促消费政策效果跟踪评测",
+    "source": "麦肯锡(McKinsey & Company)《中国消费市场季报-文旅专刊》",
+    "source_url": "https://www.mckinsey.com.cn",
+    "summary": "夜间经济逐渐成为文旅企业打破门票依赖、延长游客停留时间的关键策略。结合青岛市“夜经济20条”专项补贴政策，头部景区夜间门票与二消收入占全天比重由12%提升至28%。其中啤酒节、灯光秀等核心IP贡献了主要增量。",
+    "benchmarks": {
+      "night_economy_revenue_ratio": 0.28,
+      "policy_subsidy_efficiency": "High"
+    }
+  }
+]

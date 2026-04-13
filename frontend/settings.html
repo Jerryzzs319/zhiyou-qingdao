@@ -1,0 +1,826 @@
+<!DOCTYPE html>
+
+<html class="light" lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>系统设置 - Maritime Intelligence</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script src="./runtime-config.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-tertiary-container": "#00aacc",
+              "secondary-fixed": "#d5e3ff",
+              "on-tertiary-fixed": "#001f27",
+              "inverse-on-surface": "#f0f1f2",
+              "surface-tint": "#3a5f94",
+              "on-error": "#ffffff",
+              "error-container": "#ffdad6",
+              "surface-bright": "#f8f9fa",
+              "on-error-container": "#93000a",
+              "surface-container-highest": "#e1e3e4",
+              "inverse-primary": "#a7c8ff",
+              "surface-variant": "#e1e3e4",
+              "on-primary-fixed": "#001b3c",
+              "inverse-surface": "#2e3132",
+              "tertiary-container": "#003946",
+              "secondary": "#175ead",
+              "tertiary-fixed": "#b3ebff",
+              "surface-container-lowest": "#ffffff",
+              "tertiary-fixed-dim": "#4cd6fb",
+              "surface": "#f8f9fa",
+              "surface-container": "#edeeef",
+              "primary-fixed": "#d5e3ff",
+              "primary": "#001e40",
+              "on-surface": "#191c1d",
+              "tertiary": "#00222b",
+              "surface-container-high": "#e7e8e9",
+              "surface-dim": "#d9dadb",
+              "on-tertiary": "#ffffff",
+              "on-primary": "#ffffff",
+              "on-secondary-container": "#003d79",
+              "primary-fixed-dim": "#a7c8ff",
+              "secondary-container": "#72aafe",
+              "background": "#f8f9fa",
+              "primary-container": "#003366",
+              "on-secondary-fixed": "#001b3c",
+              "surface-container-low": "#f3f4f5",
+              "on-tertiary-fixed-variant": "#004e5f",
+              "secondary-fixed-dim": "#a8c8ff",
+              "on-primary-fixed-variant": "#1f477b",
+              "outline-variant": "#c3c6d1",
+              "on-surface-variant": "#43474f",
+              "outline": "#737780",
+              "on-secondary": "#ffffff",
+              "error": "#ba1a1a",
+              "on-secondary-fixed-variant": "#004689",
+              "on-primary-container": "#799dd6",
+              "on-background": "#191c1d"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; background-color: #f8f9fa; color: #191c1d; }
+        h1, h2, h3 { font-family: 'Manrope', sans-serif; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        .bg-glass { backdrop-filter: blur(20px); background-color: rgba(255, 255, 255, 0.7); }
+    </style>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}[type='text'],input:where(:not([type])),[type='email'],[type='url'],[type='password'],[type='number'],[type='date'],[type='datetime-local'],[type='month'],[type='search'],[type='tel'],[type='time'],[type='week'],[multiple],textarea,select{-webkit-appearance:none;appearance:none;background-color:#fff;border-color:#6b7280;border-width:1px;border-radius:0px;padding-top:0.5rem;padding-right:0.75rem;padding-bottom:0.5rem;padding-left:0.75rem;font-size:1rem;line-height:1.5rem;--tw-shadow:0 0 #0000;}[type='text']:focus, input:where(:not([type])):focus, [type='email']:focus, [type='url']:focus, [type='password']:focus, [type='number']:focus, [type='date']:focus, [type='datetime-local']:focus, [type='month']:focus, [type='search']:focus, [type='tel']:focus, [type='time']:focus, [type='week']:focus, [multiple]:focus, textarea:focus, select:focus{outline:2px solid transparent;outline-offset:2px;--tw-ring-inset:var(--tw-empty,/*!*/ /*!*/);--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:#2563eb;--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(1px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);border-color:#2563eb}input::placeholder,textarea::placeholder{color:#6b7280;opacity:1}::-webkit-datetime-edit-fields-wrapper{padding:0}::-webkit-date-and-time-value{min-height:1.5em;text-align:inherit}::-webkit-datetime-edit{display:inline-flex}::-webkit-datetime-edit,::-webkit-datetime-edit-year-field,::-webkit-datetime-edit-month-field,::-webkit-datetime-edit-day-field,::-webkit-datetime-edit-hour-field,::-webkit-datetime-edit-minute-field,::-webkit-datetime-edit-second-field,::-webkit-datetime-edit-millisecond-field,::-webkit-datetime-edit-meridiem-field{padding-top:0;padding-bottom:0}select{background-image:url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg%3e");background-position:right 0.5rem center;background-repeat:no-repeat;background-size:1.5em 1.5em;padding-right:2.5rem;print-color-adjust:exact}[multiple],[size]:where(select:not([size="1"])){background-image:initial;background-position:initial;background-repeat:unset;background-size:initial;padding-right:0.75rem;print-color-adjust:unset}[type='checkbox'],[type='radio']{-webkit-appearance:none;appearance:none;padding:0;print-color-adjust:exact;display:inline-block;vertical-align:middle;background-origin:border-box;-webkit-user-select:none;user-select:none;flex-shrink:0;height:1rem;width:1rem;color:#2563eb;background-color:#fff;border-color:#6b7280;border-width:1px;--tw-shadow:0 0 #0000}[type='checkbox']{border-radius:0px}[type='radio']{border-radius:100%}[type='checkbox']:focus,[type='radio']:focus{outline:2px solid transparent;outline-offset:2px;--tw-ring-inset:var(--tw-empty,/*!*/ /*!*/);--tw-ring-offset-width:2px;--tw-ring-offset-color:#fff;--tw-ring-color:#2563eb;--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow)}[type='checkbox']:checked,[type='radio']:checked{border-color:transparent;background-color:currentColor;background-size:100% 100%;background-position:center;background-repeat:no-repeat}[type='checkbox']:checked{background-image:url("data:image/svg+xml,%3csvg viewBox='0 0 16 16' fill='white' xmlns='http://www.w3.org/2000/svg'%3e%3cpath d='M12.207 4.793a1 1 0 010 1.414l-5 5a1 1 0 01-1.414 0l-2-2a1 1 0 011.414-1.414L6.5 9.086l4.293-4.293a1 1 0 011.414 0z'/%3e%3c/svg%3e");}@media (forced-colors: active) {[type='checkbox']:checked{-webkit-appearance:auto;appearance:auto}}[type='radio']:checked{background-image:url("data:image/svg+xml,%3csvg viewBox='0 0 16 16' fill='white' xmlns='http://www.w3.org/2000/svg'%3e%3ccircle cx='8' cy='8' r='3'/%3e%3c/svg%3e");}@media (forced-colors: active) {[type='radio']:checked{-webkit-appearance:auto;appearance:auto}}[type='checkbox']:checked:hover,[type='checkbox']:checked:focus,[type='radio']:checked:hover,[type='radio']:checked:focus{border-color:transparent;background-color:currentColor}[type='checkbox']:indeterminate{background-image:url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 16 16'%3e%3cpath stroke='white' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M4 8h8'/%3e%3c/svg%3e");border-color:transparent;background-color:currentColor;background-size:100% 100%;background-position:center;background-repeat:no-repeat;}@media (forced-colors: active) {[type='checkbox']:indeterminate{-webkit-appearance:auto;appearance:auto}}[type='checkbox']:indeterminate:hover,[type='checkbox']:indeterminate:focus{border-color:transparent;background-color:currentColor}[type='file']{background:unset;border-color:inherit;border-width:0;border-radius:0;padding:0;font-size:unset;line-height:inherit}[type='file']:focus{outline:1px solid ButtonText;outline:1px auto -webkit-focus-ring-color}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0, 0, 0, 0);white-space:nowrap;border-width:0}.pointer-events-none{pointer-events:none}.fixed{position:fixed}.relative{position:relative}.bottom-0{bottom:0px}.left-0{left:0px}.right-0{right:0px}.top-0{top:0px}.z-50{z-index:50}.col-span-1{grid-column:span 1 / span 1}.mx-auto{margin-left:auto;margin-right:auto}.mb-1{margin-bottom:0.25rem}.mb-10{margin-bottom:2.5rem}.mb-2{margin-bottom:0.5rem}.mb-4{margin-bottom:1rem}.mb-6{margin-bottom:1.5rem}.mb-8{margin-bottom:2rem}.ml-2{margin-left:0.5rem}.mt-1{margin-top:0.25rem}.mt-auto{margin-top:auto}.block{display:block}.flex{display:flex}.inline-flex{display:inline-flex}.grid{display:grid}.hidden{display:none}.h-2{height:0.5rem}.h-20{height:5rem}.h-3{height:0.75rem}.h-4{height:1rem}.h-48{height:12rem}.h-6{height:1.5rem}.h-\[1px\]{height:1px}.h-full{height:100%}.min-h-screen{min-height:100vh}.w-11{width:2.75rem}.w-2\/3{width:66.666667%}.w-32{width:8rem}.w-\[1px\]{width:1px}.w-fit{width:-moz-fit-content;width:fit-content}.w-full{width:100%}.max-w-4xl{max-width:56rem}.max-w-full{max-width:100%}.flex-1{flex:1 1 0%}.flex-grow{flex-grow:1}.cursor-pointer{cursor:pointer}.appearance-none{-webkit-appearance:none;appearance:none}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.flex-col{flex-direction:column}.items-center{align-items:center}.justify-between{justify-content:space-between}.gap-1{gap:0.25rem}.gap-10{gap:2.5rem}.gap-2{gap:0.5rem}.gap-3{gap:0.75rem}.gap-4{gap:1rem}.gap-6{gap:1.5rem}.gap-8{gap:2rem}.space-y-10 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(2.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(2.5rem * var(--tw-space-y-reverse))}.space-y-2 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.5rem * var(--tw-space-y-reverse))}.space-y-4 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))}.space-y-6 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.5rem * var(--tw-space-y-reverse))}.space-y-8 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(2rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(2rem * var(--tw-space-y-reverse))}.overflow-hidden{overflow:hidden}.rounded{border-radius:0.125rem}.rounded-full{border-radius:0.75rem}.rounded-lg{border-radius:0.25rem}.rounded-md{border-radius:0.375rem}.rounded-sm{border-radius:0.125rem}.rounded-xl{border-radius:0.5rem}.border{border-width:1px}.border-2{border-width:2px}.border-l{border-left-width:1px}.border-t{border-top-width:1px}.border-none{border-style:none}.border-primary{--tw-border-opacity:1;border-color:rgb(0 30 64 / var(--tw-border-opacity, 1))}.border-primary\/20{border-color:rgb(0 30 64 / 0.2)}.border-slate-100{--tw-border-opacity:1;border-color:rgb(241 245 249 / var(--tw-border-opacity, 1))}.border-slate-200{--tw-border-opacity:1;border-color:rgb(226 232 240 / var(--tw-border-opacity, 1))}.border-transparent{border-color:transparent}.bg-\[\#001e40\]{--tw-bg-opacity:1;background-color:rgb(0 30 64 / var(--tw-bg-opacity, 1))}.bg-\[\#00bcd4\]{--tw-bg-opacity:1;background-color:rgb(0 188 212 / var(--tw-bg-opacity, 1))}.bg-\[\#175ead\]{--tw-bg-opacity:1;background-color:rgb(23 94 173 / var(--tw-bg-opacity, 1))}.bg-\[\#263238\]{--tw-bg-opacity:1;background-color:rgb(38 50 56 / var(--tw-bg-opacity, 1))}.bg-\[\#4caf50\]{--tw-bg-opacity:1;background-color:rgb(76 175 80 / var(--tw-bg-opacity, 1))}.bg-\[\#4cd6fb\]{--tw-bg-opacity:1;background-color:rgb(76 214 251 / var(--tw-bg-opacity, 1))}.bg-\[\#673ab7\]{--tw-bg-opacity:1;background-color:rgb(103 58 183 / var(--tw-bg-opacity, 1))}.bg-\[\#90a4ae\]{--tw-bg-opacity:1;background-color:rgb(144 164 174 / var(--tw-bg-opacity, 1))}.bg-\[\#cfd8dc\]{--tw-bg-opacity:1;background-color:rgb(207 216 220 / var(--tw-bg-opacity, 1))}.bg-\[\#e91e63\]{--tw-bg-opacity:1;background-color:rgb(233 30 99 / var(--tw-bg-opacity, 1))}.bg-\[\#ff5252\]{--tw-bg-opacity:1;background-color:rgb(255 82 82 / var(--tw-bg-opacity, 1))}.bg-\[\#ffeb3b\]{--tw-bg-opacity:1;background-color:rgb(255 235 59 / var(--tw-bg-opacity, 1))}.bg-blue-500\/20{background-color:rgb(59 130 246 / 0.2)}.bg-primary{--tw-bg-opacity:1;background-color:rgb(0 30 64 / var(--tw-bg-opacity, 1))}.bg-primary\/10{background-color:rgb(0 30 64 / 0.1)}.bg-secondary-fixed{--tw-bg-opacity:1;background-color:rgb(213 227 255 / var(--tw-bg-opacity, 1))}.bg-slate-100{--tw-bg-opacity:1;background-color:rgb(241 245 249 / var(--tw-bg-opacity, 1))}.bg-slate-100\/50{background-color:rgb(241 245 249 / 0.5)}.bg-slate-200{--tw-bg-opacity:1;background-color:rgb(226 232 240 / var(--tw-bg-opacity, 1))}.bg-slate-50{--tw-bg-opacity:1;background-color:rgb(248 250 252 / var(--tw-bg-opacity, 1))}.bg-slate-700{--tw-bg-opacity:1;background-color:rgb(51 65 85 / var(--tw-bg-opacity, 1))}.bg-slate-900{--tw-bg-opacity:1;background-color:rgb(15 23 42 / var(--tw-bg-opacity, 1))}.bg-surface{--tw-bg-opacity:1;background-color:rgb(248 249 250 / var(--tw-bg-opacity, 1))}.bg-surface-container-highest{--tw-bg-opacity:1;background-color:rgb(225 227 228 / var(--tw-bg-opacity, 1))}.bg-surface-container-low{--tw-bg-opacity:1;background-color:rgb(243 244 245 / var(--tw-bg-opacity, 1))}.bg-surface-container-lowest{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-white\/70{background-color:rgb(255 255 255 / 0.7)}.p-1{padding:0.25rem}.p-2{padding:0.5rem}.p-4{padding:1rem}.p-8{padding:2rem}.px-2{padding-left:0.5rem;padding-right:0.5rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-4{padding-left:1rem;padding-right:1rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.px-6{padding-left:1.5rem;padding-right:1.5rem}.px-8{padding-left:2rem;padding-right:2rem}.py-0\.5{padding-top:0.125rem;padding-bottom:0.125rem}.py-12{padding-top:3rem;padding-bottom:3rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-3{padding-top:0.75rem;padding-bottom:0.75rem}.py-4{padding-top:1rem;padding-bottom:1rem}.pb-20{padding-bottom:5rem}.pl-8{padding-left:2rem}.pt-28{padding-top:7rem}.pt-8{padding-top:2rem}.text-left{text-align:left}.text-center{text-align:center}.font-\[\'Inter\'\]{font-family:'Inter'}.font-\[\'Manrope\'\]{font-family:'Manrope'}.font-body{font-family:Inter}.font-headline{font-family:Manrope}.text-4xl{font-size:2.25rem;line-height:2.5rem}.text-\[10px\]{font-size:10px}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:0.75rem;line-height:1rem}.font-bold{font-weight:700}.font-extrabold{font-weight:800}.font-medium{font-weight:500}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.tracking-tight{letter-spacing:-0.025em}.tracking-wide{letter-spacing:0.025em}.tracking-wider{letter-spacing:0.05em}.tracking-widest{letter-spacing:0.1em}.text-\[\#001e40\]{--tw-text-opacity:1;color:rgb(0 30 64 / var(--tw-text-opacity, 1))}.text-on-secondary-container{--tw-text-opacity:1;color:rgb(0 61 121 / var(--tw-text-opacity, 1))}.text-on-surface{--tw-text-opacity:1;color:rgb(25 28 29 / var(--tw-text-opacity, 1))}.text-on-surface-variant{--tw-text-opacity:1;color:rgb(67 71 79 / var(--tw-text-opacity, 1))}.text-primary{--tw-text-opacity:1;color:rgb(0 30 64 / var(--tw-text-opacity, 1))}.text-slate-400{--tw-text-opacity:1;color:rgb(148 163 184 / var(--tw-text-opacity, 1))}.text-slate-500{--tw-text-opacity:1;color:rgb(100 116 139 / var(--tw-text-opacity, 1))}.text-slate-600{--tw-text-opacity:1;color:rgb(71 85 105 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.underline{-webkit-text-decoration-line:underline;text-decoration-line:underline}.opacity-20{opacity:0.2}.opacity-5{opacity:0.05}.opacity-60{opacity:0.6}.shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-primary\/20{--tw-shadow-color:rgb(0 30 64 / 0.2);--tw-shadow:var(--tw-shadow-colored)}.backdrop-blur-xl{--tw-backdrop-blur:blur(24px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-colors{transition-property:color, background-color, border-color, fill, stroke, -webkit-text-decoration-color;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, -webkit-text-decoration-color;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-opacity{transition-property:opacity;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.duration-200{transition-duration:200ms}.duration-300{transition-duration:300ms}.after\:absolute::after{content:var(--tw-content);position:absolute}.after\:start-\[2px\]::after{content:var(--tw-content);inset-inline-start:2px}.after\:top-\[2px\]::after{content:var(--tw-content);top:2px}.after\:h-5::after{content:var(--tw-content);height:1.25rem}.after\:w-5::after{content:var(--tw-content);width:1.25rem}.after\:rounded-full::after{content:var(--tw-content);border-radius:0.75rem}.after\:border::after{content:var(--tw-content);border-width:1px}.after\:border-gray-300::after{content:var(--tw-content);--tw-border-opacity:1;border-color:rgb(209 213 219 / var(--tw-border-opacity, 1))}.after\:bg-white::after{content:var(--tw-content);--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.after\:transition-all::after{content:var(--tw-content);transition-property:all;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.after\:content-\[\'\'\]::after{--tw-content:'';content:var(--tw-content)}.hover\:border-slate-200:hover{--tw-border-opacity:1;border-color:rgb(226 232 240 / var(--tw-border-opacity, 1))}.hover\:bg-slate-100\/50:hover{background-color:rgb(241 245 249 / 0.5)}.hover\:bg-surface-variant:hover{--tw-bg-opacity:1;background-color:rgb(225 227 228 / var(--tw-bg-opacity, 1))}.hover\:text-\[\#001e40\]:hover{--tw-text-opacity:1;color:rgb(0 30 64 / var(--tw-text-opacity, 1))}.hover\:text-primary:hover{--tw-text-opacity:1;color:rgb(0 30 64 / var(--tw-text-opacity, 1))}.hover\:opacity-100:hover{opacity:1}.hover\:opacity-90:hover{opacity:0.9}.focus\:ring-2:focus{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000)}.focus\:ring-primary\/20:focus{--tw-ring-color:rgb(0 30 64 / 0.2)}.active\:scale-95:active{--tw-scale-x:.95;--tw-scale-y:.95;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.peer:checked ~ .peer-checked\:bg-primary{--tw-bg-opacity:1;background-color:rgb(0 30 64 / var(--tw-bg-opacity, 1))}.peer:checked ~ .peer-checked\:after\:translate-x-full::after{content:var(--tw-content);--tw-translate-x:100%;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.peer:checked ~ .peer-checked\:after\:border-white::after{content:var(--tw-content);--tw-border-opacity:1;border-color:rgb(255 255 255 / var(--tw-border-opacity, 1))}.peer:focus ~ .peer-focus\:outline-none{outline:2px solid transparent;outline-offset:2px}@media (min-width: 768px){.md\:col-span-2{grid-column:span 2 / span 2}.md\:mb-0{margin-bottom:0px}.md\:flex{display:flex}.md\:hidden{display:none}.md\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.md\:grid-cols-4{grid-template-columns:repeat(4, minmax(0, 1fr))}.md\:flex-row{flex-direction:row}.md\:px-0{padding-left:0px;padding-right:0px}}.peer:checked ~ .rtl\:peer-checked\:after\:-translate-x-full:where([dir="rtl"], [dir="rtl"] *)::after{content:var(--tw-content);--tw-translate-x:-100%;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}</style><style>
+  @keyframes slide-down {
+    0% { transform: translate(-50%, -100%); opacity: 0; }
+    10% { transform: translate(-50%, 0); opacity: 1; }
+    90% { transform: translate(-50%, 0); opacity: 1; }
+    100% { transform: translate(-50%, -100%); opacity: 0; }
+  }
+  .toast-animation {
+    animation: slide-down 3s ease-in-out forwards;
+  }
+</style></head>
+<body class="min-h-screen flex flex-col" data-mode="connect"><div class="fixed top-6 left-1/2 -translate-x-1/2 z-[100] hidden" id="success-toast">
+<div class="bg-white border-l-4 border-green-500 shadow-xl rounded-lg px-6 py-3 flex items-center gap-3 min-w-[300px]">
+<span class="material-symbols-outlined text-green-500" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<div class="flex flex-col">
+<p class="text-sm font-bold text-slate-800">操作成功</p>
+<p class="text-xs text-slate-500">您的系统更改已成功保存</p>
+</div>
+</div>
+</div>
+<!-- TopAppBar -->
+<header class="bg-white/70 backdrop-blur-xl text-[#001e40] fixed top-0 w-full z-50 shadow-sm">
+<div class="flex justify-between items-center px-8 py-4 max-w-full">
+<div class="flex items-center gap-6">
+<button onclick="window.location.href='index.html'" class="flex items-center gap-2 px-3 py-2 text-slate-500 hover:text-[#001e40] hover:bg-slate-100/50 rounded-md transition-colors font-['Manrope'] font-semibold tracking-tight active:scale-95 duration-200">
+<span class="material-symbols-outlined">arrow_back</span>
+<span>返回首页</span>
+</button>
+<div class="h-6 w-[1px] bg-slate-200"></div>
+<span class="text-xl font-bold text-[#001e40] font-['Manrope']">智游青岛</span>
+</div>
+<div class="hidden md:flex items-center gap-8">
+<nav class="flex gap-6 items-center">
+<a class="text-slate-500 hover:text-[#001e40] transition-colors font-['Manrope'] font-semibold tracking-tight" href="#"><br/></a>
+<a class="text-slate-500 hover:text-[#001e40] transition-colors font-['Manrope'] font-semibold tracking-tight" href="#"><br/></a>
+<a class="text-slate-500 hover:text-[#001e40] transition-colors font-['Manrope'] font-semibold tracking-tight" href="#"><br/></a>
+<a class="text-slate-500 hover:text-[#001e40] transition-colors font-['Manrope'] font-semibold tracking-tight" href="#"><br/></a>
+</nav>
+<div class="flex items-center gap-4 border-l pl-8 border-slate-100">
+<button onclick="window.location.href='notifications.html'" class="p-2 text-slate-500 hover:bg-slate-100/50 rounded-md transition-all active:scale-95">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<button class="bg-primary text-white px-5 py-2 rounded-lg text-sm font-semibold hover:opacity-90 transition-all active:scale-95 shadow-sm">
+                        保存更改
+                    </button>
+</div>
+</div>
+</div>
+<div class="bg-slate-100 h-[1px] w-full opacity-20"></div>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-grow pt-28 pb-20 px-4 md:px-0">
+<div class="max-w-4xl mx-auto">
+<!-- Page Header -->
+<div class="mb-10 text-left">
+<h1 class="text-4xl font-extrabold text-primary tracking-tight mb-2">系统设置</h1>
+<p class="text-on-surface-variant text-sm font-body">管理您的账户安全、通知偏好及系统界面配置</p>
+</div>
+<div class="space-y-6">
+<!-- Section 1: Account Security -->
+<section class="bg-surface-container-lowest p-8 rounded-xl shadow-sm">
+<div class="flex items-center gap-3 mb-8">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">security</span>
+<h2 class="text-lg font-bold text-primary">账户安全</h2>
+</div>
+<div class="space-y-8">
+<div class="flex justify-between items-center">
+<div>
+<p class="text-on-surface font-semibold text-sm">更改密码</p>
+<p class="text-on-surface-variant text-xs mt-1">定期更换密码以确保您的账户安全</p>
+</div>
+<button onclick="document.getElementById('password-modal').classList.remove('hidden'); document.getElementById('password-modal').classList.add('flex');" class="px-4 py-2 bg-surface-container-highest text-primary font-semibold text-sm rounded-lg hover:bg-surface-variant transition-colors active:scale-95">
+                                修改密码
+                            </button>
+</div>
+<div class="flex justify-between items-center">
+<div>
+<p class="text-on-surface font-semibold text-sm">双因素身份验证 (2FA)</p>
+<p class="text-on-surface-variant text-xs mt-1">登录时需要额外的验证码，提升安全性</p>
+</div>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox" value=""/>
+<div class="w-11 h-6 bg-surface-container-highest peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full rtl:peer-checked:after:-translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:start-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+</label>
+</div>
+</div>
+</section>
+<!-- Section 2: Notification Channels -->
+<section class="bg-surface-container-lowest p-8 rounded-xl shadow-sm">
+<div class="flex items-center gap-3 mb-8">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">notifications_active</span>
+<h2 class="text-lg font-bold text-primary">通知渠道</h2>
+</div>
+<div class="space-y-8">
+<div class="flex justify-between items-center">
+<div class="">
+<p class="text-on-surface font-semibold text-sm">高风险预警邮件通知</p>
+<p class="text-on-surface-variant text-xs mt-1">当系统检测到海上异常活动时，立即向您的邮箱发送提醒</p>
+</div>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox" value=""/>
+<div class="w-11 h-6 bg-surface-container-highest peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full rtl:peer-checked:after:-translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:start-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+</label>
+</div>
+<div class="flex justify-between items-center">
+<div>
+<p class="text-on-surface font-semibold text-sm">报告生成浏览器通知</p>
+<p class="text-on-surface-variant text-xs mt-1">数据分析报告完成后在浏览器右下角显示即时提醒</p>
+</div>
+<label class="relative inline-flex items-center cursor-pointer">
+<input class="sr-only peer" type="checkbox" value=""/>
+<div class="w-11 h-6 bg-surface-container-highest peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full rtl:peer-checked:after:-translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:start-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+</label>
+</div>
+</div>
+</section>
+<!-- Section 3: Data Localization -->
+<section class="bg-surface-container-lowest p-8 rounded-xl shadow-sm">
+<div class="flex items-center gap-3 mb-8">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">language</span>
+<h2 class="text-lg font-bold text-primary">数据本地化</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+<div class="space-y-2">
+<label class="text-on-surface font-semibold text-sm block">首选语言</label>
+<select class="w-full bg-surface-container-low border-none rounded-lg py-3 px-4 text-sm text-on-surface focus:ring-2 focus:ring-primary/20 appearance-none">
+<option>简体中文</option>
+<option>English (US)</option>
+</select>
+</div>
+<div class="space-y-2">
+<label class="text-on-surface font-semibold text-sm block">默认货币</label>
+<select class="w-full bg-surface-container-low border-none rounded-lg py-3 px-4 text-sm text-on-surface focus:ring-2 focus:ring-primary/20 appearance-none">
+<option>CNY (¥) - 人民币</option>
+<option>USD ($) - 美元</option>
+</select>
+</div>
+<div class="col-span-1 md:col-span-2 space-y-4">
+<label class="text-on-surface font-semibold text-sm block">数据刷新频率</label>
+<div class="flex p-1 bg-surface-container-low rounded-xl w-fit">
+<button class="px-6 py-2 text-xs font-bold text-primary bg-white shadow-sm rounded-lg transition-all">实时</button>
+<button class="px-6 py-2 text-xs font-medium text-slate-500 hover:text-primary transition-all">5 分钟</button>
+<button class="px-6 py-2 text-xs font-medium text-slate-500 hover:text-primary transition-all">15 分钟</button>
+<button class="px-6 py-2 text-xs font-medium text-slate-500 hover:text-primary transition-all">每小时</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 4: Visual Interface -->
+<section class="bg-surface-container-lowest p-8 rounded-xl shadow-sm">
+<div class="flex items-center gap-3 mb-8">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">palette</span>
+<h2 class="text-lg font-bold text-primary">界面视觉</h2>
+</div>
+<div class="space-y-10">
+<div class="">
+<p class="text-on-surface font-semibold text-sm mb-4">系统主题模式</p>
+<div class="flex gap-4">
+<button class="flex flex-col gap-3 group">
+<div class="w-32 h-20 rounded-lg border-2 border-primary bg-white shadow-sm overflow-hidden p-2 flex flex-col gap-1">
+<div class="h-2 w-full bg-slate-100 rounded"></div>
+<div class="h-2 w-2/3 bg-slate-100 rounded"></div>
+<div class="mt-auto h-4 w-full bg-primary/10 rounded"></div>
+</div>
+<span class="text-xs font-bold text-primary text-center w-full">浅色模式</span>
+</button>
+<button class="flex flex-col gap-3 group opacity-60 hover:opacity-100 transition-opacity">
+<div class="w-32 h-20 rounded-lg border-2 border-transparent bg-slate-900 overflow-hidden p-2 flex flex-col gap-1">
+<div class="h-2 w-full bg-slate-700 rounded"></div>
+<div class="h-2 w-2/3 bg-slate-700 rounded"></div>
+<div class="mt-auto h-4 w-full bg-blue-500/20 rounded"></div>
+</div>
+<span class="text-xs font-medium text-slate-500 text-center w-full">深色模式</span>
+</button>
+</div>
+</div>
+<div>
+<p class="text-on-surface font-semibold text-sm mb-4">图表配色方案</p>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+<div class="p-4 rounded-xl bg-surface border border-primary/20 flex flex-col gap-3 cursor-pointer">
+<div class="flex gap-1 h-3">
+<div class="w-full bg-[#001e40] rounded-sm"></div>
+<div class="w-full bg-[#175ead] rounded-sm"></div>
+<div class="w-full bg-[#4cd6fb] rounded-sm"></div>
+</div>
+<span class="text-[10px] font-bold text-primary uppercase tracking-wider">Deep Sea Primary</span>
+</div>
+<div class="p-4 rounded-xl bg-surface border border-transparent hover:border-slate-200 flex flex-col gap-3 cursor-pointer transition-all">
+<div class="flex gap-1 h-3">
+<div class="w-full bg-[#ff5252] rounded-sm"></div>
+<div class="w-full bg-[#ffeb3b] rounded-sm"></div>
+<div class="w-full bg-[#4caf50] rounded-sm"></div>
+</div>
+<span class="text-[10px] font-medium text-slate-500 uppercase tracking-wider">High Contrast Radar</span>
+</div>
+<div class="p-4 rounded-xl bg-surface border border-transparent hover:border-slate-200 flex flex-col gap-3 cursor-pointer transition-all">
+<div class="flex gap-1 h-3">
+<div class="w-full bg-[#673ab7] rounded-sm"></div>
+<div class="w-full bg-[#e91e63] rounded-sm"></div>
+<div class="w-full bg-[#00bcd4] rounded-sm"></div>
+</div>
+<span class="text-[10px] font-medium text-slate-500 uppercase tracking-wider">Cyber Marina</span>
+</div>
+<div class="p-4 rounded-xl bg-surface border border-transparent hover:border-slate-200 flex flex-col gap-3 cursor-pointer transition-all">
+<div class="flex gap-1 h-3">
+<div class="w-full bg-[#263238] rounded-sm"></div>
+<div class="w-full bg-[#cfd8dc] rounded-sm"></div>
+<div class="w-full bg-[#90a4ae] rounded-sm"></div>
+</div>
+<span class="text-[10px] font-medium text-slate-500 uppercase tracking-wider">Monochrome Slate</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 5: System Info -->
+<section class="bg-slate-100/50 p-8 rounded-xl">
+<div class="flex items-center gap-3 mb-6">
+<span class="material-symbols-outlined text-slate-400">info</span>
+<h2 class="text-lg font-bold text-slate-600">系统信息</h2>
+</div>
+<div class="flex flex-col md:flex-row gap-8">
+<div class="flex-1">
+<p class="text-xs font-bold text-slate-400 uppercase tracking-widest mb-1">当前版本</p>
+<p class="text-xl font-headline font-bold text-primary">v2.4.0 <span class="text-xs font-medium bg-secondary-fixed text-on-secondary-container px-2 py-0.5 rounded-full ml-2">稳定版</span></p>
+</div>
+<div class="flex-1">
+<p class="text-xs font-bold text-slate-400 uppercase tracking-widest mb-1">上次安全审计日期</p>
+<p class="text-sm font-semibold text-on-surface">2024年3月15日 14:30:22</p>
+</div>
+<div class="flex-1">
+<p class="text-xs font-bold text-slate-400 uppercase tracking-widest mb-1">核心算法支持</p>
+<p class="text-sm font-semibold text-on-surface">智游 AI 模型 V4</p>
+</div>
+</div>
+</section>
+<!-- Footer Actions Mobile -->
+<div class="md:hidden pt-8">
+<button class="w-full bg-primary text-white py-4 rounded-xl font-bold shadow-lg shadow-primary/20">
+                        保存所有更改
+                    </button>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full border-t border-slate-200 bg-slate-50">
+<div class="flex flex-col md:flex-row justify-between items-center px-8 py-12 w-full mt-auto">
+<div class="mb-6 md:mb-0">
+<p class="font-['Inter'] text-xs tracking-wide text-slate-500">© 2024 Digital Maritime Intelligence. 保留所有权利。</p>
+</div>
+<div class="flex gap-8">
+<a class="font-['Inter'] text-xs tracking-wide text-slate-500 hover:text-[#001e40] underline transition-all duration-300" href="#">隐私政策</a>
+<a class="font-['Inter'] text-xs tracking-wide text-slate-500 hover:text-[#001e40] underline transition-all duration-300" href="#">服务协议</a>
+<a class="font-['Inter'] text-xs tracking-wide text-slate-500 hover:text-[#001e40] underline transition-all duration-300" href="#">数据安全</a>
+<a class="font-['Inter'] text-xs tracking-wide text-slate-500 hover:text-[#001e40] underline transition-all duration-300" href="#">联系支持</a>
+</div>
+</div>
+</footer>
+<!-- Decorative Subtle Element -->
+<div class="fixed bottom-0 left-0 right-0 h-48 pointer-events-none opacity-5 overflow-hidden">
+<svg class="w-full h-full" preserveaspectratio="none" viewbox="0 0 1440 320">
+<path d="M0,160L48,176C96,192,192,224,288,229.3C384,235,480,213,576,186.7C672,160,768,128,864,138.7C960,149,1056,203,1152,218.7C1248,235,1344,213,1392,202.7L1440,192L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z" fill="#001e40"></path>
+</svg>
+</div>
+<!-- Password Modal -->
+<div id="password-modal" class="fixed inset-0 z-[110] hidden items-center justify-center bg-slate-900/40 backdrop-blur-sm">
+    <div class="bg-white rounded-2xl shadow-xl w-full max-w-md overflow-hidden relative" onclick="event.stopPropagation()">
+        <!-- Header -->
+        <div class="px-6 py-4 border-b border-slate-100 flex justify-between items-center">
+            <h3 class="font-['Manrope'] font-bold text-lg text-primary">修改密码</h3>
+            <button onclick="document.getElementById('password-modal').classList.add('hidden'); document.getElementById('password-modal').classList.remove('flex');" class="text-slate-400 hover:text-slate-600 transition-colors">
+                <span class="material-symbols-outlined">close</span>
+            </button>
+        </div>
+        <!-- Body -->
+        <div class="p-6 space-y-4">
+            <div>
+                <label class="block text-sm font-semibold text-slate-700 mb-2">当前密码</label>
+                <input type="password" class="w-full bg-slate-50 border border-slate-200 rounded-lg px-4 py-2.5 text-sm focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all" placeholder="输入当前密码">
+            </div>
+            <div>
+                <label class="block text-sm font-semibold text-slate-700 mb-2">新密码</label>
+                <input type="password" class="w-full bg-slate-50 border border-slate-200 rounded-lg px-4 py-2.5 text-sm focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all" placeholder="输入新密码">
+            </div>
+            <div>
+                <label class="block text-sm font-semibold text-slate-700 mb-2">确认新密码</label>
+                <input type="password" class="w-full bg-slate-50 border border-slate-200 rounded-lg px-4 py-2.5 text-sm focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all" placeholder="再次输入新密码">
+            </div>
+        </div>
+        <!-- Footer -->
+        <div class="px-6 py-4 bg-slate-50 border-t border-slate-100 flex justify-end gap-3">
+            <button onclick="document.getElementById('password-modal').classList.add('hidden'); document.getElementById('password-modal').classList.remove('flex');" class="px-4 py-2 text-sm font-semibold text-slate-600 hover:bg-slate-200 rounded-lg transition-colors">取消</button>
+            <button onclick="document.getElementById('password-modal').classList.add('hidden'); document.getElementById('password-modal').classList.remove('flex'); var t=document.getElementById('success-toast'); t.classList.remove('hidden','toast-animation'); void t.offsetWidth; t.classList.remove('hidden'); t.classList.add('toast-animation'); setTimeout(() => { t.classList.add('hidden'); t.classList.remove('toast-animation'); }, 3000);" class="px-4 py-2 text-sm font-semibold bg-primary text-white hover:opacity-90 rounded-lg transition-colors shadow-sm">确认修改</button>
+        </div>
+    </div>
+</div>
+
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const saveButtons = document.querySelectorAll('button:contains("保存更改"), button:contains("保存所有更改")');
+    // Fallback if contains selector isn't supported in this environment's querySelector
+    const allButtons = Array.from(document.querySelectorAll('button'));
+    const targets = allButtons.filter(btn => btn.textContent.trim() === '保存更改' || btn.textContent.trim() === '保存所有更改');
+    
+    const toast = document.getElementById('success-toast');
+    
+    targets.forEach(btn => {
+      btn.addEventListener('click', () => {
+        // Reset toast if it's already showing
+        toast.classList.remove('hidden', 'toast-animation');
+        void toast.offsetWidth; // Trigger reflow
+        
+        toast.classList.remove('hidden');
+        toast.classList.add('toast-animation');
+        
+        setTimeout(() => {
+          toast.classList.add('hidden');
+          toast.classList.remove('toast-animation');
+        }, 3000);
+      });
+    });
+  });
+</script><script id="global-search-script"></script>
+
+<script>
+    document.addEventListener("DOMContentLoaded", () => {
+        // 全局搜索栏拦截逻辑
+        const topSearch = document.getElementById("global-search-input");
+        if (topSearch) {
+            topSearch.addEventListener("keypress", (e) => {
+                if (e.key === "Enter" && topSearch.value.trim() !== "") {
+                    localStorage.setItem("ai_query", topSearch.value.trim());
+                    // 如果当前不是主页，跳转到主页
+                    if (!window.location.pathname.endsWith("index.html") && window.location.pathname !== "/") {
+                        window.location.href = "index.html";
+                    } else {
+                        // 如果已经在主页，模拟触发中间主搜框
+                        const mainInput = document.getElementById("ai-query-input");
+                        const mainBtn = document.getElementById("ai-query-btn");
+                        if (mainInput && mainBtn) {
+                            mainInput.value = topSearch.value.trim();
+                            localStorage.removeItem("ai_query");
+                            mainBtn.click();
+                        }
+                    }
+                }
+            });
+        }
+    });
+</script>
+
+<input type="file" id="global-avatar-upload" accept="image/*" style="display:none">
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+    const avatarImgEls = document.querySelectorAll('img[alt="User Avatar"], img[alt="Profile"]');
+    const savedAvatar = localStorage.getItem("custom_avatar");
+    if(savedAvatar) {
+        avatarImgEls.forEach(img => img.src = savedAvatar);
+    }
+    
+    // Change click event to trigger upload instead of navigation
+    avatarImgEls.forEach(img => {
+        // Remove old inline onclick if any
+        img.removeAttribute("onclick");
+        img.style.cursor = "pointer";
+        img.title = "点击更换全网通用头像";
+        
+        img.addEventListener('click', (e) => {
+            e.preventDefault();
+            e.stopPropagation();
+            const uploader = document.getElementById("global-avatar-upload");
+            if(uploader) uploader.click();
+        });
+    });
+
+    const uploader = document.getElementById("global-avatar-upload");
+    if(uploader) {
+        uploader.addEventListener("change", (e) => {
+            const file = e.target.files[0];
+            if(file) {
+                const reader = new FileReader();
+                reader.onload = (event) => {
+                    const dataUrl = event.target.result;
+                    localStorage.setItem("custom_avatar", dataUrl);
+                    avatarImgEls.forEach(img => img.src = dataUrl);
+                    
+                    // Show a quick global toast
+                    const toast = document.createElement("div");
+                    toast.style.cssText = "position:fixed;top:20px;right:20px;z-index:99999;background:#001e40;color:white;padding:12px 24px;border-radius:8px;box-shadow:0 10px 15px -3px rgba(0,0,0,0.1);font-weight:bold;font-size:14px;border-left:4px solid #4cd6fb;animation:slideInAvatar 0.3s cubic-bezier(0.16,1,0.3,1) forwards;";
+                    toast.innerHTML = `<span class="material-symbols-outlined" style="vertical-align:middle;margin-right:8px;color:#4cd6fb;">check_circle</span> 账号核心头像已全平台下发更新！`;
+                    document.body.appendChild(toast);
+                    
+                    if(!document.getElementById("avatar-keyframes")) {
+                        const style = document.createElement("style");
+                        style.id = "avatar-keyframes";
+                        style.innerHTML = `@keyframes slideInAvatar { from { transform: translateX(100%); opacity: 0; } to { transform: translateX(0); opacity: 1; } }`;
+                        document.head.appendChild(style);
+                    }
+                    
+                    setTimeout(() => { toast.style.opacity='0'; toast.style.transition='opacity 0.4s'; setTimeout(()=>toast.remove(),400); }, 3000);
+                };
+                reader.readAsDataURL(file);
+            }
+        });
+    }
+});
+</script>
+
+<!-- ★ Universal Draggable AI Assistant Widget ★ -->
+<div id="ai-fab" style="position:fixed;bottom:28px;right:28px;z-index:9998;cursor:pointer;" onclick="toggleAiChat()">
+    <div style="width:56px;height:56px;border-radius:16px;background:linear-gradient(135deg,#001e40,#003366);display:flex;align-items:center;justify-content:center;box-shadow:0 8px 32px rgba(0,30,64,0.35);transition:transform 0.2s,box-shadow 0.2s;" onmouseenter="this.style.transform='scale(1.1)';this.style.boxShadow='0 12px 40px rgba(0,30,64,0.5)'" onmouseleave="this.style.transform='scale(1)';this.style.boxShadow='0 8px 32px rgba(0,30,64,0.35)'">
+        <span class="material-symbols-outlined" style="color:#4cd6fb;font-size:28px;font-variation-settings:'FILL' 1;">smart_toy</span>
+    </div>
+    <div style="position:absolute;top:-4px;right:-4px;width:14px;height:14px;background:#4cd6fb;border-radius:50%;border:2px solid white;animation:pulse 2s infinite;"></div>
+</div>
+<div id="ai-chat-panel" style="display:none;position:fixed;bottom:96px;right:28px;z-index:9999;width:420px;max-height:560px;border-radius:20px;background:#0a1628;border:1px solid rgba(76,214,251,0.2);box-shadow:0 25px 60px rgba(0,0,0,0.4);overflow:hidden;animation:aiPanelIn 0.3s cubic-bezier(0.16,1,0.3,1) forwards;cursor:default;">
+    <!-- Drag Header -->
+    <div id="ai-chat-drag-handle" style="padding:16px 20px;background:rgba(0,30,64,0.95);border-bottom:1px solid rgba(76,214,251,0.1);cursor:move;display:flex;align-items:center;justify-content:space-between;user-select:none;">
+        <div style="display:flex;align-items:center;gap:10px;">
+            <div style="width:32px;height:32px;border-radius:10px;background:rgba(76,214,251,0.15);display:flex;align-items:center;justify-content:center;">
+                <span class="material-symbols-outlined" style="color:#4cd6fb;font-size:18px;font-variation-settings:'FILL' 1;">auto_awesome</span>
+            </div>
+            <div>
+                <div style="color:white;font-weight:700;font-size:14px;font-family:Manrope;">智游青岛 AI 助手</div>
+                <div style="color:rgba(76,214,251,0.6);font-size:10px;display:flex;align-items:center;gap:4px;"><span style="width:6px;height:6px;border-radius:50%;background:#34d399;display:inline-block;"></span>在线 · 可拖拽移动</div>
+            </div>
+        </div>
+        <button onclick="event.stopPropagation();toggleAiChat()" style="background:rgba(255,255,255,0.1);border:none;border-radius:8px;padding:6px;cursor:pointer;display:flex;transition:background 0.2s;" onmouseenter="this.style.background='rgba(255,255,255,0.2)'" onmouseleave="this.style.background='rgba(255,255,255,0.1)'">
+            <span class="material-symbols-outlined" style="color:rgba(255,255,255,0.7);font-size:18px;">close</span>
+        </button>
+    </div>
+    <!-- Chat Body -->
+    <div id="ai-chat-body" style="padding:16px 20px;height:350px;overflow-y:auto;font-size:13px;color:rgba(255,255,255,0.85);line-height:1.7;">
+        <div style="display:flex;gap:10px;margin-bottom:16px;">
+            <div style="width:28px;height:28px;border-radius:8px;background:rgba(76,214,251,0.15);display:flex;align-items:center;justify-content:center;flex-shrink:0;">
+                <span class="material-symbols-outlined" style="color:#4cd6fb;font-size:14px;font-variation-settings:'FILL' 1;">smart_toy</span>
+            </div>
+            <div style="background:rgba(255,255,255,0.05);border-radius:0 12px 12px 12px;padding:12px 16px;flex:1;border:1px solid rgba(255,255,255,0.05);">
+                您好！我是<strong style="color:#4cd6fb;">智游青岛 AI 智能助手</strong>。我可以为您提供数据诊断、合规审查与预测决策等全栈业务支持。支持<span style="color:#fff;">语音录入</span>功能！
+            </div>
+        </div>
+    </div>
+    <!-- Quick Actions (Scrollable) -->
+    <div style="padding:8px 16px;background:rgba(0,30,64,0.7);display:flex;gap:8px;overflow-x:auto;white-space:nowrap;border-top:1px solid rgba(76,214,251,0.1);" id="ai-quick-actions">
+        <!-- 隐藏滚动条 -->
+        <style>#ai-quick-actions::-webkit-scrollbar { display: none; }</style>
+        <button onclick="aiQuickSend('分析某公司财务状况')" style="background:rgba(76,214,251,0.1);border:1px solid rgba(76,214,251,0.2);color:#4cd6fb;border-radius:12px;padding:4px 12px;font-size:11px;cursor:pointer;flex-shrink:0;transition:all 0.2s;" onmouseenter="this.style.background='rgba(76,214,251,0.2)'" onmouseleave="this.style.background='rgba(76,214,251,0.1)'">分析某公司财务状况</button>
+        <button onclick="aiQuickSend('对比两家公司表现')" style="background:rgba(76,214,251,0.1);border:1px solid rgba(76,214,251,0.2);color:#4cd6fb;border-radius:12px;padding:4px 12px;font-size:11px;cursor:pointer;flex-shrink:0;transition:all 0.2s;" onmouseenter="this.style.background='rgba(76,214,251,0.2)'" onmouseleave="this.style.background='rgba(76,214,251,0.1)'">对比两家公司表现</button>
+        <button onclick="aiQuickSend('生成行业分析报告')" style="background:rgba(76,214,251,0.1);border:1px solid rgba(76,214,251,0.2);color:#4cd6fb;border-radius:12px;padding:4px 12px;font-size:11px;cursor:pointer;flex-shrink:0;transition:all 0.2s;" onmouseenter="this.style.background='rgba(76,214,251,0.2)'" onmouseleave="this.style.background='rgba(76,214,251,0.1)'">生成行业分析报告</button>
+        <button onclick="aiQuickSend('识别潜在风险')" style="background:rgba(76,214,251,0.1);border:1px solid rgba(76,214,251,0.2);color:#4cd6fb;border-radius:12px;padding:4px 12px;font-size:11px;cursor:pointer;flex-shrink:0;transition:all 0.2s;" onmouseenter="this.style.background='rgba(76,214,251,0.2)'" onmouseleave="this.style.background='rgba(76,214,251,0.1)'">识别潜在风险</button>
+    </div>
+    <!-- Input Field with Mic -->
+    <div style="padding:12px 16px;border-top:1px solid rgba(76,214,251,0.1);background:rgba(0,30,64,0.5);display:flex;gap:8px;align-items:center;">
+        <input id="ai-chat-input" type="text" placeholder="输入问题或点击麦克风..." style="flex:1;background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.1);border-radius:10px;padding:10px 14px;color:white;font-size:13px;outline:none;transition:border 0.2s;" onfocus="this.style.borderColor='rgba(76,214,251,0.4)'" onblur="this.style.borderColor='rgba(255,255,255,0.1)'">
+        <button id="ai-chat-mic" title="点击开始/停止语音输入" onclick="toggleVoiceRecord()" style="width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1);color:rgba(255,255,255,0.7);cursor:pointer;display:flex;align-items:center;justify-content:center;transition:all 0.2s;">
+            <span class="material-symbols-outlined" style="font-size:20px;font-variation-settings:'FILL' 1;">mic</span>
+        </button>
+        <button id="ai-chat-send" onclick="sendAiChat()" style="width:40px;height:40px;border-radius:10px;background:#4cd6fb;border:none;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:background 0.2s;" onmouseenter="this.style.background='#38bfe0'" onmouseleave="this.style.background='#4cd6fb'">
+            <span class="material-symbols-outlined" style="color:#001e40;font-size:18px;">send</span>
+        </button>
+    </div>
+</div>
+
+<style>
+@keyframes aiPanelIn { from { opacity:0; transform:translateY(20px) scale(0.95); } to { opacity:1; transform:translateY(0) scale(1); } }
+@keyframes pulse { 0%,100% { opacity:1; } 50% { opacity:0.4; } }
+@keyframes recordingPulse { 0% { box-shadow: 0 0 0 0 rgba(255,68,68,0.7); } 70% { box-shadow: 0 0 0 10px rgba(255,68,68,0); } 100% { box-shadow: 0 0 0 0 rgba(255,68,68,0); } }
+.recording-active { background: rgba(255,68,68,0.1) !important; color: #ff4444 !important; border-color: #ff4444 !important; animation: recordingPulse 1.5s infinite; }
+#ai-chat-body::-webkit-scrollbar { width: 4px; }
+#ai-chat-body::-webkit-scrollbar-thumb { background: rgba(76,214,251,0.2); border-radius: 4px; }
+</style>
+<script>
+function toggleAiChat() {
+    const p = document.getElementById("ai-chat-panel");
+    const f = document.getElementById("ai-fab");
+    if (!p) return;
+    if (p.style.display === "none" || !p.style.display) {
+        p.style.display = "block";
+        f.style.display = "none";
+    } else {
+        p.style.display = "none";
+        f.style.display = "block";
+    }
+}
+
+function aiQuickSend(text) {
+    const input = document.getElementById("ai-chat-input");
+    if(input) {
+        input.value = text;
+        sendAiChat();
+    }
+}
+
+function playAiVoice(text) {
+    if ('speechSynthesis' in window) {
+        window.speechSynthesis.cancel(); 
+        const utterance = new SpeechSynthesisUtterance(text);
+        utterance.lang = 'zh-CN';
+        utterance.rate = 1.1;
+        window.speechSynthesis.speak(utterance);
+    } else {
+        alert("非常抱歉，您的浏览器不支持语音合成功能！");
+    }
+}
+
+let aiRecognition;
+let aiIsRecording = false;
+function toggleVoiceRecord() {
+    const micBtn = document.getElementById("ai-chat-mic");
+    const input = document.getElementById("ai-chat-input");
+    
+    const SpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+    if (!SpeechRecognition) {
+        alert("非常抱歉，您的浏览器不支持或未开启语音识别功能（建议使用 Chrome / Edge 后沿版本 ）。");
+        return;
+    }
+    
+    if (!aiRecognition) {
+        aiRecognition = new SpeechRecognition();
+        aiRecognition.lang = 'zh-CN';
+        aiRecognition.interimResults = true;
+        aiRecognition.continuous = false;
+        
+        aiRecognition.onstart = function() {
+            aiIsRecording = true;
+            micBtn.classList.add("recording-active");
+            input.placeholder = "正在聆听...";
+        };
+        aiRecognition.onresult = function(event) {
+            let final_transcript = '';
+            for (let i = event.resultIndex; i < event.results.length; ++i) {
+                if (event.results[i].isFinal) {
+                    final_transcript += event.results[i][0].transcript;
+                }
+            }
+            if(final_transcript) {
+                input.value += final_transcript;
+                input.placeholder = "语音识别完成";
+            }
+        };
+        aiRecognition.onerror = function(event) {
+            console.error(event);
+            input.placeholder = "识别错误，请重试";
+            aiIsRecording = false;
+            micBtn.classList.remove("recording-active");
+            setTimeout(()=> {input.placeholder = "输入问题或点击麦克风..."}, 2000);
+        };
+        aiRecognition.onend = function() {
+            if(aiIsRecording) {
+                aiIsRecording = false;
+                micBtn.classList.remove("recording-active");
+                input.placeholder = "输入问题或点击麦克风...";
+                if (input.value.trim()) {
+                    sendAiChat();
+                }
+            }
+        };
+    }
+    
+    if (aiIsRecording) {
+        aiRecognition.stop();
+        input.placeholder = "正在解析语音...";
+    } else {
+        aiRecognition.start();
+    }
+}
+
+function sendAiChat() {
+    const input = document.getElementById("ai-chat-input");
+    const body = document.getElementById("ai-chat-body");
+    if (!input || !body || !input.value.trim()) return;
+    const q = input.value.trim();
+    input.value = "";
+    
+    body.innerHTML += `<div style="display:flex;gap:10px;margin-bottom:16px;justify-content:flex-end;">
+        <div style="background:rgba(76,214,251,0.15);border-radius:12px 0 12px 12px;padding:10px 14px;max-width:80%;border:1px solid rgba(76,214,251,0.1);color:white;font-size:13px;">${q}</div>
+    </div>`;
+    
+    const thinkId = "think-" + Date.now();
+    body.innerHTML += `<div id="${thinkId}" style="display:flex;gap:10px;margin-bottom:16px;">
+        <div style="width:28px;height:28px;border-radius:8px;background:rgba(76,214,251,0.15);display:flex;align-items:center;justify-content:center;flex-shrink:0;">
+            <span class="material-symbols-outlined" style="color:#4cd6fb;font-size:14px;font-variation-settings:'FILL' 1;">smart_toy</span>
+        </div>
+        <div style="background:rgba(255,255,255,0.05);border-radius:0 12px 12px 12px;padding:12px 16px;flex:1;border:1px solid rgba(255,255,255,0.05);" id="${thinkId}-text">
+            <span style="color:#4cd6fb;">正在结合多源数据跨模态分析中...</span>
+        </div>
+    </div>`;
+    body.scrollTop = body.scrollHeight;
+
+    const fallbackResponse = () => {
+        const textEl = document.getElementById(thinkId + "-text");
+        if (textEl) {
+            const mockSummary = "基于穿透式大数据研判，该企业的财务表现在同行业中处于显著领先地位，当前核心指标增速强劲，预计本季度可实现稳定红利转化。";
+            const html = `
+                <!-- API Fallback Warning Banner -->
+                <div style="margin-bottom:16px;padding:10px 12px;background:rgba(255,68,68,0.1);border-left:4px solid #ff4444;border-radius:0 8px 8px 0;font-size:12px;animation:aiPanelIn 0.3s forwards;">
+                    <div style="color:#ff4444;font-weight:bold;margin-bottom:4px;display:flex;align-items:center;gap:4px;">
+                        <span class="material-symbols-outlined" style="font-size:14px;">warning</span> 
+                        🚨 [API 调用异常回退]
+                    </div>
+                    <div style="color:rgba(255,255,255,0.8);margin-bottom:4px;font-family:monospace;">远端真实节点出现网络抖动/鉴权问题。<br>详情 -> Request timed out / Stream closed.</div>
+                    <div style="color:#4cd6fb;font-weight:bold;margin-top:6px;padding-top:6px;border-top:1px solid rgba(255,255,255,0.1);">
+                        [降级系统激活]: <span style="color:rgba(255,255,255,0.7);font-weight:normal;">正在提取本地缓存摘要数据...</span>
+                    </div>
+                </div>
+
+                <!-- 1. 结论摘要 -->
+                <div style="margin-bottom:12px;">
+                    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:4px;">
+                        <span style="color:#4cd6fb;font-weight:bold;font-size:14px;">【结论摘要】</span>
+                        <button onclick="playAiVoice('${mockSummary}')" style="background:rgba(76,214,251,0.15);border:1px solid rgba(76,214,251,0.3);border-radius:12px;padding:2px 8px;color:#4cd6fb;font-size:11px;cursor:pointer;display:flex;align-items:center;gap:4px;">
+                            <span class="material-symbols-outlined" style="font-size:14px;">volume_up</span> 播放
+                        </button>
+                    </div>
+                    <strong style="color:#fff;display:block;margin-top:4px;">${mockSummary}</strong>
+                </div>
+                
+                <!-- 2. 关键数据分析 -->
+                <div style="margin-bottom:12px;">
+                     <span style="color:#4cd6fb;font-weight:bold;">【关键数据分析】</span>
+                     <ul style="margin-top:6px;padding-left:18px;color:rgba(255,255,255,0.85);margin-bottom:0;">
+                        <li style="margin-bottom:4px;">营业收入与增速：<span style="color:#34d399;font-weight:bold;">+28.4%</span> (大幅领先行业)</li>
+                        <li style="margin-bottom:4px;">主营业态净利润率：15.6% (表现稳健)</li>
+                        <li style="margin-bottom:4px;">核心获客成本占比：持续平滑下降区间</li>
+                     </ul>
+                </div>
+                
+                <!-- 3. 图表区域 -->
+                <div style="margin-bottom:12px;">
+                    <span style="color:#4cd6fb;font-weight:bold;">【预估趋势图表】</span>
+                    <div style="height:120px;margin-top:6px;background:rgba(76,214,251,0.05);border:1px dashed rgba(76,214,251,0.4);border-radius:10px;display:flex;align-items:center;justify-content:center;color:rgba(76,214,251,0.6);flex-direction:column;">
+                        <span class="material-symbols-outlined" style="font-size:32px;margin-bottom:4px;">stacked_line_chart</span>
+                        <span style="font-size:11px;">[营收增长及利润率对比 折线/柱状图占位]</span>
+                    </div>
+                </div>
+                
+                <!-- 4. 行业对标分析 -->
+                <div style="margin-bottom:12px;">
+                     <span style="color:#4cd6fb;font-weight:bold;">【行业对标分析】</span>
+                     <div style="margin-top:6px;padding:8px;background:rgba(255,255,255,0.05);border-radius:8px;">
+                        与青岛本地Top5文旅企业对比，该主体在客单价提升维度表现最佳，但在数字化营销渗透率上较龙头企业仍有 4.2% 的差距优化空间。
+                     </div>
+                </div>
+                
+                <!-- 5. 风险与机会提示 -->
+                <div style="margin-bottom:12px;">
+                     <span style="color:#4cd6fb;font-weight:bold;">【风险与机会】</span>
+                     <div style="margin-top:6px;">
+                        ⚠️ <span style="color:#ff4444;font-weight:bold;">潜在风险</span>：三季度外包及营销费用阶段性承压超标。<br>
+                        💡 <span style="color:#34d399;font-weight:bold;">市场机会</span>：区域政策红利及“旅游+科技”融合示范项目补贴有望近期双双落地。
+                     </div>
+                </div>
+                
+                <!-- 6. 决策建议 -->
+                <div>
+                     <span style="color:#4cd6fb;font-weight:bold;">【战略决策建议】</span>
+                     <div style="margin-top:6px;padding:10px;background:rgba(52,211,153,0.1);border-left:3px solid #34d399;border-radius:0 8px 8px 0;color:#e2e8f0;">
+                        建议管理层本季度适度收紧非主营业务支出，集中现金流发力高复购率的精品化旅游IP项目，借势即将到来的节假日黄金档期。
+                     </div>
+                </div>
+            `;
+            textEl.innerHTML = html;
+        }
+        body.scrollTop = body.scrollHeight;
+    };
+
+    // Try real API first
+    fetch(buildApiUrl("/api/v1/chat/streaming"), {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ query: q, session_id: "widget" })
+    }).then(async res => {
+        if (!res.ok) throw new Error("API Error: " + res.status);
+        const reader = res.body.getReader();
+        const decoder = new TextDecoder();
+        const textEl = document.getElementById(thinkId + "-text");
+        if(textEl) textEl.innerHTML = "";
+        let buffer = "";
+        let hasContent = false;
+        
+        while (true) {
+            const { done, value } = await reader.read();
+            if (done) break;
+            const chunk = decoder.decode(value, { stream: true });
+            const lines = chunk.split("\n").filter(l => l.trim());
+            for (const line of lines) {
+                try {
+                    const j = JSON.parse(line);
+                    if (j.content && textEl) { 
+                        hasContent = true;
+                        buffer += j.content; 
+                        let parsedBuffer = buffer.replace(/\*\*(.*?)\*\*/g, '<strong style="color:#4cd6fb;">$1</strong>').replace(/\n/g, "<br>");
+                        textEl.innerHTML = parsedBuffer; 
+                    }
+                } catch(e) {}
+            }
+            body.scrollTop = body.scrollHeight;
+        }
+        
+        // If stream ended but zero content was received, something is wrong with API implementation
+        if (!hasContent) {
+            throw new Error("Empty streaming response");
+        }
+    }).catch(err => {
+        console.warn("API Call Failed:", err);
+        fallbackResponse();
+    });
+}
+
+// Enter key support
+document.addEventListener("DOMContentLoaded", () => {
+    const inp = document.getElementById("ai-chat-input");
+    if(inp) inp.addEventListener("keypress", e => { if(e.key === "Enter") sendAiChat(); });
+});
+
+// Dragging logic
+document.addEventListener("DOMContentLoaded", () => {
+    const panel = document.getElementById("ai-chat-panel");
+    const handle = document.getElementById("ai-chat-drag-handle");
+    if (!panel || !handle) return;
+    let isDragging = false, startX, startY, origX, origY;
+    handle.addEventListener("mousedown", (e) => {
+        isDragging = true;
+        startX = e.clientX; startY = e.clientY;
+        const rect = panel.getBoundingClientRect();
+        origX = rect.left; origY = rect.top;
+        panel.style.transition = "none";
+        e.preventDefault();
+    });
+    document.addEventListener("mousemove", (e) => {
+        if (!isDragging) return;
+        const dx = e.clientX - startX, dy = e.clientY - startY;
+        panel.style.position = "fixed";
+        panel.style.left = (origX + dx) + "px";
+        panel.style.top = (origY + dy) + "px";
+        panel.style.right = "auto";
+        panel.style.bottom = "auto";
+    });
+    document.addEventListener("mouseup", () => { isDragging = false; panel.style.transition = ""; });
+});
+</script>
+
+</body>
+</html>

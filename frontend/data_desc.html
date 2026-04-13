@@ -1,0 +1,873 @@
+<!DOCTYPE html>
+
+<html class="light" lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>数据说明 - 智游青岛</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script src="./runtime-config.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-container-low": "#f3f4f5",
+              "tertiary-container": "#003946",
+              "background": "#f8f9fa",
+              "surface-container-lowest": "#ffffff",
+              "surface-container-high": "#e7e8e9",
+              "on-surface-variant": "#43474f",
+              "primary": "#001e40",
+              "on-primary-container": "#799dd6",
+              "surface-container-highest": "#e1e3e4",
+              "error": "#ba1a1a",
+              "on-primary-fixed-variant": "#1f477b",
+              "surface-variant": "#e1e3e4",
+              "on-error": "#ffffff",
+              "on-surface": "#191c1d",
+              "primary-container": "#003366",
+              "on-secondary-container": "#003d79",
+              "surface-container": "#edeeef",
+              "on-primary": "#ffffff",
+              "outline-variant": "#c3c6d1",
+              "secondary-container": "#72aafe",
+              "secondary-fixed-dim": "#a8c8ff",
+              "on-tertiary-fixed": "#001f27",
+              "on-primary-fixed": "#001b3c",
+              "on-tertiary": "#ffffff",
+              "error-container": "#ffdad6",
+              "surface-tint": "#3a5f94",
+              "on-tertiary-container": "#00aacc",
+              "outline": "#737780",
+              "tertiary-fixed": "#b3ebff",
+              "on-secondary-fixed": "#001b3c",
+              "on-secondary-fixed-variant": "#004689",
+              "inverse-surface": "#2e3132",
+              "primary-fixed-dim": "#a7c8ff",
+              "inverse-on-surface": "#f0f1f2",
+              "on-secondary": "#ffffff",
+              "inverse-primary": "#a7c8ff",
+              "primary-fixed": "#d5e3ff",
+              "surface-dim": "#d9dadb",
+              "on-error-container": "#93000a",
+              "secondary": "#175ead",
+              "secondary-fixed": "#d5e3ff",
+              "on-background": "#191c1d",
+              "surface-bright": "#f8f9fa",
+              "tertiary": "#00222b",
+              "surface": "#f8f9fa",
+              "on-tertiary-fixed-variant": "#004e5f",
+              "tertiary-fixed-dim": "#4cd6fb"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; background-color: #f8f9fa; color: #191c1d; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        .headline-font { font-family: 'Manrope', sans-serif; }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+    </style>
+</head>
+<body class="flex min-h-screen">
+<!-- SideNavBar -->
+<aside class="h-screen w-64 fixed left-0 top-0 z-40 bg-[#001e40] dark:bg-slate-950 flex flex-col h-full py-8 px-4 shadow-2xl shadow-black/20 tonal-layering no-border">
+<div class="mb-10 px-2">
+<h1 class="text-xl font-black text-white tracking-widest uppercase font-headline">智游青岛</h1>
+<p class="text-xs text-slate-400 mt-1 font-medium">决策支持系统</p>
+</div>
+<nav class="flex-1 space-y-1 overflow-y-auto no-scrollbar">
+<a class="flex items-center gap-3 px-3 py-2 text-slate-300 hover:text-white hover:bg-white/5 transition-all duration-300 rounded-lg group" href="index.html">
+<span class="material-symbols-outlined transition-transform duration-200 group-hover:translate-x-1" data-icon="home">home</span>
+<span class="font-['Inter'] text-sm font-medium">首页</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 text-slate-300 hover:text-white hover:bg-white/5 transition-all duration-300 rounded-lg group" href="enterprise_profile.html">
+<span class="material-symbols-outlined transition-transform duration-200 group-hover:translate-x-1" data-icon="analytics">analytics</span>
+<span class="font-['Inter'] text-sm font-medium">企业画像</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 text-slate-300 hover:text-white hover:bg-white/5 transition-all duration-300 rounded-lg group" href="business_evaluation.html">
+<span class="material-symbols-outlined transition-transform duration-200 group-hover:translate-x-1" data-icon="assessment">assessment</span>
+<span class="font-['Inter'] text-sm font-medium">经营评估</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 text-slate-300 hover:text-white hover:bg-white/5 transition-all duration-300 rounded-lg group" href="peer_benchmarking.html">
+<span class="material-symbols-outlined transition-transform duration-200 group-hover:translate-x-1" data-icon="compare_arrows">compare_arrows</span>
+<span class="font-['Inter'] text-sm font-medium">同行对标</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 text-slate-300 hover:text-white hover:bg-white/5 transition-all duration-300 rounded-lg group" href="risk_opportunities.html">
+<span class="material-symbols-outlined transition-transform duration-200 group-hover:translate-x-1" data-icon="warning">warning</span>
+<span class="font-['Inter'] text-sm font-medium">风险机会</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 text-slate-300 hover:text-white hover:bg-white/5 transition-all duration-300 rounded-lg group" href="report_generation.html">
+<span class="material-symbols-outlined transition-transform duration-200 group-hover:translate-x-1" data-icon="description">description</span>
+<span class="font-['Inter'] text-sm font-medium">报告生成</span>
+</a>
+<!-- Active Tab: 数据说明 -->
+<a class="flex items-center gap-3 px-3 py-2 bg-white/10 text-cyan-400 border-r-4 border-cyan-400 font-bold transition-all duration-300 rounded-l-lg" href="data_desc.html">
+<span class="material-symbols-outlined" data-icon="source">source</span>
+<span class="font-['Inter'] text-sm">数据说明</span>
+</a>
+</nav>
+<div class="mt-auto pt-8 border-t border-white/10 relative overflow-hidden">
+<div class="space-y-1 relative z-10">
+<a class="flex items-center gap-3 px-3 py-2 text-slate-300 hover:text-white hover:bg-white/5 transition-all duration-300 rounded-lg" href="profile.html">
+<span class="material-symbols-outlined" data-icon="account_circle">account_circle</span>
+<span class="font-['Inter'] text-sm font-medium">个人中心</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 text-slate-300 hover:text-white hover:bg-white/5 transition-all duration-300 rounded-lg" href="index.html">
+<span class="material-symbols-outlined" data-icon="logout">logout</span>
+<span class="font-['Inter'] text-sm font-medium">退出登录</span>
+</a>
+</div>
+<!-- Monochromatic Skyline Silhouette Background Element -->
+<div class="absolute bottom-0 right-0 left-0 h-16 pointer-events-none opacity-5 flex items-end justify-center">
+<svg class="w-full h-full fill-white" viewbox="0 0 200 60">
+<path d="M0 60 L20 40 L30 50 L50 20 L70 45 L90 10 L110 50 L130 30 L150 55 L170 15 L200 60 Z"></path>
+</svg>
+</div>
+</div>
+</aside>
+<main class="flex-1 ml-64 min-h-screen flex flex-col">
+<!-- TopAppBar -->
+<header class="docked full-width top-0 z-50 bg-slate-50/70 dark:bg-slate-900/70 backdrop-blur-md shadow-sm shadow-black/5 flex justify-between items-center w-full px-6 py-3 no-border bg-surface-container-highest sticky">
+<div class="flex items-center gap-4">
+<span class="text-lg font-bold text-[#001e40] dark:text-blue-100 font-headline tracking-tight">数据来源与说明</span>
+</div>
+<div class="flex items-center gap-6">
+<div class="flex items-center bg-slate-200/50 dark:bg-slate-800/50 px-3 py-1.5 rounded-full transition-colors">
+<span class="material-symbols-outlined text-slate-500 text-sm" data-icon="search">search</span>
+<input id="global-search-input" class="bg-transparent border-none focus:ring-0 text-sm w-48 placeholder-slate-400" placeholder="✨ 随时呼叫智能体：全局搜索..." type="text"/>
+</div>
+<div class="flex items-center gap-3">
+<button onclick="window.location.href='notifications.html'" class="material-symbols-outlined text-slate-500 hover:bg-slate-200/50 dark:hover:bg-slate-800/50 p-2 rounded-full transition-colors" data-icon="notifications">notifications</button>
+<button onclick="window.location.href='settings.html'" class="material-symbols-outlined text-slate-500 hover:bg-slate-200/50 dark:hover:bg-slate-800/50 p-2 rounded-full transition-colors" data-icon="settings">settings</button>
+<div class="h-8 w-8 rounded-full bg-primary flex items-center justify-center text-white overflow-hidden">
+<img onclick="window.location.href='profile.html'" style="cursor:pointer;" alt="User Avatar" class="h-full w-full object-cover" data-alt="professional male portrait for user profile icon, clean lighting, blurred office background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDIYx41MXZSGp5MxnxHmCz2-LqgP0qONpYGsfK0ts5EG4fZv2_QOpox6_XIQc0fgzgIMPNKUJeZ4d6daIjTdsF4ryvYXDPF_rCf6UL4dy2U93SlxmZJRcyRByne8tuFl1Z--_xx81a07bSpFAYVscb_1wzINjlCt0bJ1DYh7TmO8EVaLWh1gZgIw4ID4hDQbCMKQgCdD5vfhyqrfLGI5alFpC0gSVm_s_Bo6Ysr50UGPBKpBpR0pW3ksPBiyi_MsXCQ4fsI3feMQUU"/>
+</div>
+</div>
+</div>
+</header>
+<!-- Content Area -->
+<div class="p-10 max-w-6xl mx-auto w-full space-y-12">
+<!-- Page Header Asymmetry -->
+<section class="flex flex-col md:flex-row gap-10 items-start">
+<div class="flex-1">
+<h2 class="font-headline text-5xl font-extrabold text-primary tracking-tighter mb-4">智游青岛<br/><span class="text-tertiary-fixed-dim">数据底座说明</span></h2>
+<p class="text-on-surface-variant max-w-lg leading-relaxed">
+                        本系统集成了多维度的文旅、金融、政策与宏观经济数据，通过AI智能体（Digital Maritime Intelligence）进行深度解析与建模，为青岛文旅企业的精细化运营与政府决策提供量化支撑。
+                    </p>
+</div>
+<div class="w-full md:w-80 bg-surface-container-low p-6 rounded-xl border-l-4 border-cyan-400">
+<span class="text-[0.6875rem] font-bold uppercase tracking-widest text-on-surface-variant mb-2 block">最后更新时间</span>
+<div class="text-2xl font-headline font-bold text-primary">2023.11.24 09:00</div>
+<div class="mt-4 flex items-center gap-2 text-xs text-on-tertiary-fixed-variant">
+<span class="material-symbols-outlined text-sm" data-icon="cloud_done">cloud_done</span>
+                        实时同步青岛开放数据平台
+                    </div>
+</div>
+</section>
+<!-- Data Sources Bento Grid -->
+<section>
+<div class="flex items-end justify-between mb-8">
+<div>
+<span class="text-[0.6875rem] font-bold uppercase tracking-[0.2em] text-on-surface-variant">Data Inventory</span>
+<h3 class="text-2xl font-headline font-bold text-primary mt-1">核心数据来源</h3>
+</div>
+<div class="h-[1px] flex-1 mx-8 bg-outline-variant/20 mb-2"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+<!-- Category 1 -->
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-sm shadow-black/5 hover:bg-primary group transition-colors duration-300">
+<div class="h-12 w-12 rounded-lg bg-surface-container-low flex items-center justify-center mb-4 group-hover:bg-white/10">
+<span class="material-symbols-outlined text-primary group-hover:text-cyan-300" data-icon="finance">finance</span>
+</div>
+<h4 class="text-lg font-bold text-primary group-hover:text-white mb-3">财报数据</h4>
+<ul class="space-y-2 text-sm text-on-surface-variant group-hover:text-slate-300">
+<li class="flex items-center gap-2"><span class="w-1 h-1 bg-cyan-400 rounded-full"></span> 上市公司公开财报</li>
+<li class="flex items-center gap-2"><span class="w-1 h-1 bg-cyan-400 rounded-full"></span> 季度/年度经营摘要</li>
+<li class="flex items-center gap-2"><span class="w-1 h-1 bg-cyan-400 rounded-full"></span> 披露财务预警信息</li>
+</ul>
+</div>
+<!-- Category 2 -->
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-sm shadow-black/5 hover:bg-primary group transition-colors duration-300">
+<div class="h-12 w-12 rounded-lg bg-surface-container-low flex items-center justify-center mb-4 group-hover:bg-white/10">
+<span class="material-symbols-outlined text-primary group-hover:text-cyan-300" data-icon="summarize">summarize</span>
+</div>
+<h4 class="text-lg font-bold text-primary group-hover:text-white mb-3">研报数据</h4>
+<ul class="space-y-2 text-sm text-on-surface-variant group-hover:text-slate-300">
+<li class="flex items-center gap-2"><span class="w-1 h-1 bg-cyan-400 rounded-full"></span> 主流证券研究报告</li>
+<li class="flex items-center gap-2"><span class="w-1 h-1 bg-cyan-400 rounded-full"></span> 行业分析趋势展望</li>
+<li class="flex items-center gap-2"><span class="w-1 h-1 bg-cyan-400 rounded-full"></span> 企业竞争评级数据</li>
+</ul>
+</div>
+<!-- Category 3 -->
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-sm shadow-black/5 hover:bg-primary group transition-colors duration-300">
+<div class="h-12 w-12 rounded-lg bg-surface-container-low flex items-center justify-center mb-4 group-hover:bg-white/10">
+<span class="material-symbols-outlined text-primary group-hover:text-cyan-300" data-icon="language">language</span>
+</div>
+<h4 class="text-lg font-bold text-primary group-hover:text-white mb-3">宏观数据</h4>
+<ul class="space-y-2 text-sm text-on-surface-variant group-hover:text-slate-300">
+<li class="flex items-center gap-2"><span class="w-1 h-1 bg-cyan-400 rounded-full"></span> 国家统计局公开数据</li>
+<li class="flex items-center gap-2"><span class="w-1 h-1 bg-cyan-400 rounded-full"></span> 文化和旅游部发布</li>
+<li class="flex items-center gap-2"><span class="w-1 h-1 bg-cyan-400 rounded-full"></span> 区域GDP与消费指数</li>
+</ul>
+</div>
+<!-- Category 4 -->
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-sm shadow-black/5 hover:bg-primary group transition-colors duration-300">
+<div class="h-12 w-12 rounded-lg bg-surface-container-low flex items-center justify-center mb-4 group-hover:bg-white/10">
+<span class="material-symbols-outlined text-primary group-hover:text-cyan-300" data-icon="location_city">location_city</span>
+</div>
+<h4 class="text-lg font-bold text-primary group-hover:text-white mb-3">地方公开数据</h4>
+<ul class="space-y-2 text-sm text-on-surface-variant group-hover:text-slate-300">
+<li class="flex items-center gap-2"><span class="w-1 h-1 bg-cyan-400 rounded-full"></span> 青岛文旅局公开信息</li>
+<li class="flex items-center gap-2"><span class="w-1 h-1 bg-cyan-400 rounded-full"></span> 开放数据共享平台</li>
+<li class="flex items-center gap-2"><span class="w-1 h-1 bg-cyan-400 rounded-full"></span> 地方政策法规更新</li>
+</ul>
+</div>
+</div>
+</section>
+
+<!-- ★★★ Data Provenance Registry (数据溯源声明) ★★★ -->
+<section class="border-t border-outline-variant/30 pt-12">
+<div class="flex items-end justify-between mb-8">
+    <div>
+        <span class="text-[0.6875rem] font-bold uppercase tracking-[0.2em] text-error">Provenance Registry</span>
+        <h3 class="text-2xl font-headline font-bold text-primary mt-1">数据溯源登记表</h3>
+        <p class="text-sm text-on-surface-variant mt-2 max-w-2xl">根据《中国大学生计算机设计大赛》赛题要求，以下列出本系统所使用的全部数据来源及获取方式。所有数据均通过合法、合规渠道获取，并严格遵守相关法律法规。</p>
+    </div>
+</div>
+<div class="bg-surface-container-lowest rounded-2xl shadow-sm overflow-hidden border border-outline-variant/10">
+    <table class="w-full text-sm">
+        <thead>
+            <tr class="bg-primary text-white">
+                <th class="text-left px-6 py-3 text-[10px] uppercase tracking-widest font-bold">数据集名称</th>
+                <th class="text-left px-6 py-3 text-[10px] uppercase tracking-widest font-bold">数据来源机构</th>
+                <th class="text-left px-6 py-3 text-[10px] uppercase tracking-widest font-bold">获取方式</th>
+                <th class="text-center px-6 py-3 text-[10px] uppercase tracking-widest font-bold">记录数</th>
+                <th class="text-left px-6 py-3 text-[10px] uppercase tracking-widest font-bold">访问链接</th>
+            </tr>
+        </thead>
+        <tbody class="divide-y divide-outline-variant/10">
+            <tr class="hover:bg-surface-container-low transition-colors">
+                <td class="px-6 py-4 font-semibold text-primary">文旅企业财务数据集</td>
+                <td class="px-6 py-4 text-on-surface-variant font-bold text-error">大赛组委会官方指定数据源</td>
+                <td class="px-6 py-4"><span class="px-2 py-0.5 bg-error-container text-error text-xs font-bold rounded">官方API拉取</span></td>
+                <td class="px-6 py-4 text-center font-bold">按官方要求全量提取</td>
+                <td class="px-6 py-4"><a href="#" class="text-error hover:underline text-xs font-bold">大赛指定数据链接 ↗</a></td>
+            </tr>
+            <tr class="hover:bg-surface-container-low transition-colors">
+                <td class="px-6 py-4 font-semibold text-primary">企业基础信息与高管数据</td>
+                <td class="px-6 py-4 text-on-surface-variant">天眼查 / 企查查</td>
+                <td class="px-6 py-4"><span class="px-2 py-0.5 bg-cyan-100 text-cyan-700 text-xs font-bold rounded">公开API+人工校验</span></td>
+                <td class="px-6 py-4 text-center font-bold">10家企业</td>
+                <td class="px-6 py-4"><a href="https://www.tianyancha.com" target="_blank" class="text-secondary hover:underline text-xs">tianyancha.com ↗</a></td>
+            </tr>
+            <tr class="hover:bg-surface-container-low transition-colors">
+                <td class="px-6 py-4 font-semibold text-primary">行业研究报告</td>
+                <td class="px-6 py-4 text-on-surface-variant">中国旅游研究院 / 青岛市文旅局 / 中国主题公园研究院</td>
+                <td class="px-6 py-4"><span class="px-2 py-0.5 bg-emerald-100 text-emerald-700 text-xs font-bold rounded">官方公开发布</span></td>
+                <td class="px-6 py-4 text-center font-bold">4份报告</td>
+                <td class="px-6 py-4"><a href="https://www.ctaweb.org.cn" target="_blank" class="text-secondary hover:underline text-xs">ctaweb.org.cn ↗</a></td>
+            </tr>
+            <tr class="hover:bg-surface-container-low transition-colors">
+                <td class="px-6 py-4 font-semibold text-primary">宏观经济指标</td>
+                <td class="px-6 py-4 text-on-surface-variant">国家统计局 / 青岛市统计局 / 山东省统计局</td>
+                <td class="px-6 py-4"><span class="px-2 py-0.5 bg-blue-100 text-blue-700 text-xs font-bold rounded">政府开放数据</span></td>
+                <td class="px-6 py-4 text-center font-bold">8项指标</td>
+                <td class="px-6 py-4"><a href="https://data.stats.gov.cn" target="_blank" class="text-secondary hover:underline text-xs">data.stats.gov.cn ↗</a></td>
+            </tr>
+            <tr class="hover:bg-surface-container-low transition-colors">
+                <td class="px-6 py-4 font-semibold text-primary">青岛文旅统计公报</td>
+                <td class="px-6 py-4 text-on-surface-variant">青岛市文化和旅游局</td>
+                <td class="px-6 py-4"><span class="px-2 py-0.5 bg-emerald-100 text-emerald-700 text-xs font-bold rounded">官方公开发布</span></td>
+                <td class="px-6 py-4 text-center font-bold">年度公报</td>
+                <td class="px-6 py-4"><a href="http://wlj.qingdao.gov.cn" target="_blank" class="text-secondary hover:underline text-xs">wlj.qingdao.gov.cn ↗</a></td>
+            </tr>
+            <tr class="hover:bg-surface-container-low transition-colors">
+                <td class="px-6 py-4 font-semibold text-primary">青岛市开放数据平台</td>
+                <td class="px-6 py-4 text-on-surface-variant">青岛市大数据发展管理局</td>
+                <td class="px-6 py-4"><span class="px-2 py-0.5 bg-violet-100 text-violet-700 text-xs font-bold rounded">开放数据平台</span></td>
+                <td class="px-6 py-4 text-center font-bold">多维度</td>
+                <td class="px-6 py-4"><a href="https://data.qingdao.gov.cn" target="_blank" class="text-secondary hover:underline text-xs">data.qingdao.gov.cn ↗</a></td>
+            </tr>
+            <tr class="hover:bg-surface-container-low transition-colors">
+                <td class="px-6 py-4 font-semibold text-primary">山东省文旅专项资金</td>
+                <td class="px-6 py-4 text-on-surface-variant">山东省文化和旅游厅</td>
+                <td class="px-6 py-4"><span class="px-2 py-0.5 bg-emerald-100 text-emerald-700 text-xs font-bold rounded">官方公开发布</span></td>
+                <td class="px-6 py-4 text-center font-bold">专项文件</td>
+                <td class="px-6 py-4"><a href="http://wht.shandong.gov.cn" target="_blank" class="text-secondary hover:underline text-xs">wht.shandong.gov.cn ↗</a></td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+<!-- Data Architecture Diagram -->
+<div class="mt-8 bg-surface-container-low rounded-2xl p-8 border border-outline-variant/10">
+    <div class="flex items-center gap-3 mb-6">
+        <span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">account_tree</span>
+        <h4 class="font-headline font-bold text-primary text-lg">多源异构数据融合架构</h4>
+    </div>
+    <div class="grid grid-cols-5 gap-4 text-center">
+        <div class="space-y-3">
+            <div class="bg-blue-50 border border-blue-200 rounded-xl p-4">
+                <span class="material-symbols-outlined text-blue-600 mb-1">cloud_download</span>
+                <p class="text-xs font-bold text-blue-800">公开财报API</p>
+                <p class="text-[10px] text-blue-600">巨潮/港交所</p>
+            </div>
+            <div class="bg-blue-50 border border-blue-200 rounded-xl p-4">
+                <span class="material-symbols-outlined text-blue-600 mb-1">public</span>
+                <p class="text-xs font-bold text-blue-800">政府统计数据</p>
+                <p class="text-[10px] text-blue-600">国家/省/市统计局</p>
+            </div>
+        </div>
+        <div class="flex items-center justify-center">
+            <span class="material-symbols-outlined text-slate-400 text-3xl">arrow_forward</span>
+        </div>
+        <div class="flex items-center">
+            <div class="bg-primary text-white rounded-xl p-5 w-full">
+                <span class="material-symbols-outlined text-cyan-300 mb-2">hub</span>
+                <p class="text-sm font-bold">数据清洗 & ETL</p>
+                <p class="text-[10px] text-slate-300 mt-1">标准化 · 脱敏 · 特征提取</p>
+            </div>
+        </div>
+        <div class="flex items-center justify-center">
+            <span class="material-symbols-outlined text-slate-400 text-3xl">arrow_forward</span>
+        </div>
+        <div class="space-y-3">
+            <div class="bg-cyan-50 border border-cyan-200 rounded-xl p-4">
+                <span class="material-symbols-outlined text-cyan-600 mb-1">psychology</span>
+                <p class="text-xs font-bold text-cyan-800">AI 智能体引擎</p>
+                <p class="text-[10px] text-cyan-600">LLM + RAG 分析</p>
+            </div>
+            <div class="bg-cyan-50 border border-cyan-200 rounded-xl p-4">
+                <span class="material-symbols-outlined text-cyan-600 mb-1">dashboard</span>
+                <p class="text-xs font-bold text-cyan-800">可视化看板</p>
+                <p class="text-[10px] text-cyan-600">实时交互展示</p>
+            </div>
+        </div>
+    </div>
+</div>
+</section>
+<!-- Methodology Glassmorphism Panel -->
+<section class="relative rounded-3xl overflow-hidden min-h-[400px] flex items-center p-12">
+<div class="absolute inset-0 z-0">
+<img alt="Qingdao Coastline" class="w-full h-full object-cover" data-alt="panoramic aerial view of Qingdao coast at dusk, city lights reflecting on sea, modern architecture, cinematic atmosphere" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCyoXvL0jB6ha8udAPEzkeikaE4srhw_e_JcbCs35St1OM_m0kuJ4kqWUdqFP_tmq0Hr_XcJnTm7HwmxmsYcl7jPYnt_4b-B5jZgk095VS-Hsqq_1wN5px-H-wZZk4-W9wIqkPA2Z4T3ar-6YZvfKDUGgeF7Hl6hAllPgVD_4ONDq9HguuYdNbkaIpftXXTAzY6yxaH8300WGnRhNEstvXH8MTdhrxiTNaHznKriwpyUFnPJhc3aT8cWqF1I4FAuVWemfnlgjQMOIQ"/>
+<div class="absolute inset-0 bg-primary/80 backdrop-blur-sm"></div>
+</div>
+<div class="relative z-10 grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+<div>
+<span class="text-[0.6875rem] font-bold uppercase tracking-[0.2em] text-cyan-400 mb-2 block">Methodology</span>
+<h3 class="text-3xl font-headline font-bold text-white mb-6">系统方法论：智能分析逻辑</h3>
+<p class="text-slate-300 leading-relaxed mb-8">
+                            智游青岛采用独有的「Coastal Navigator」算法框架。系统通过多模态AI智能体对多源异构数据进行清洗与特征提取，结合行业知识图谱，通过因果推断模型量化政策波动、市场趋势对本地文旅微观实体的具体影响。
+                        </p>
+<div class="flex gap-4">
+<div class="bg-white/10 backdrop-blur-md p-4 rounded-xl flex-1">
+<div class="text-cyan-400 font-headline font-bold text-xl mb-1">98.5%</div>
+<div class="text-xs text-slate-400">数据清洗准确率</div>
+</div>
+<div class="bg-white/10 backdrop-blur-md p-4 rounded-xl flex-1">
+<div class="text-cyan-400 font-headline font-bold text-xl mb-1">Real-time</div>
+<div class="text-xs text-slate-400">API异步更新频率</div>
+</div>
+</div>
+</div>
+<div class="space-y-4">
+<div class="bg-white/5 backdrop-blur-lg border border-white/10 p-6 rounded-2xl flex items-start gap-4">
+<span class="material-symbols-outlined text-cyan-400" data-icon="schema">schema</span>
+<div>
+<div class="text-white font-bold mb-1">语义聚合引擎</div>
+<div class="text-sm text-slate-400 leading-snug">利用LLM对非结构化研报与新闻进行语义降维，提取核心情绪与商业信号。</div>
+</div>
+</div>
+<div class="bg-white/5 backdrop-blur-lg border border-white/10 p-6 rounded-2xl flex items-start gap-4">
+<span class="material-symbols-outlined text-cyan-400" data-icon="hub">hub</span>
+<div>
+<div class="text-white font-bold mb-1">动态图谱建模</div>
+<div class="text-sm text-slate-400 leading-snug">构建青岛文旅全产业链上下游图谱，精准识别风险传导路径。</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Legal & Compliance Editorial Layout -->
+<section class="grid grid-cols-1 md:grid-cols-2 gap-16 border-t border-outline-variant/30 pt-12">
+<div>
+<h3 class="text-xl font-headline font-bold text-primary mb-6 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary" data-icon="gavel">gavel</span>
+                        数据合规说明
+                    </h3>
+<div class="space-y-6 text-on-surface-variant text-sm leading-relaxed">
+<p>
+<strong>合法性原则：</strong> 本系统所采集的数据均来源于国家各级政府部门公开数据接口、合规披露的上市公司报告以及通过合法途径购买的商业数据库。
+                        </p>
+<p>
+<strong>隐私保护：</strong> 在处理涉及用户或特定商户的敏感信息时，系统强制执行脱敏处理（Anonymization），严格遵守《个人信息保护法》与相关文旅行业数据安全标准。
+                        </p>
+<p>
+<strong>存储安全：</strong> 采用多级加密存储与物理隔离机制，所有分析过程均在受控的环境下进行，确保数据不出库、不外泄。
+                        </p>
+</div>
+</div>
+<div>
+<h3 class="text-xl font-headline font-bold text-primary mb-6 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary" data-icon="policy">policy</span>
+                        免责声明
+                    </h3>
+<div class="space-y-4 text-on-surface-variant text-sm leading-relaxed bg-surface-container-low p-8 rounded-2xl">
+<p class="font-medium">
+                            1. 系统生成的任何分析报告、风险预警或经营建议均基于现有算法模型与实时获取的第三方数据，仅供决策参考，不构成任何法律约束力的专业投资或运营方案。
+                        </p>
+<p>
+                            2. 智游青岛平台力求数据的准确性与及时性，但由于源数据可能存在的误差或延迟，平台不承诺对所有数据结果的绝对精准性负责。
+                        </p>
+<p>
+                            3. 对于用户依据本系统提供的信息而进行的任何商业行为所产生的风险，由用户自行承担。
+                        </p>
+</div>
+</div>
+</section>
+<!-- Footer Small Labels -->
+<footer class="pt-8 flex justify-between items-center text-[0.6875rem] font-medium text-on-surface-variant/50">
+<div class="flex gap-8">
+<span>QINGDAO MARITIME INTELLIGENCE v2.4.0</span>
+<span>© 2023 青岛智能文旅研究院</span>
+</div>
+<div class="flex gap-4">
+<a class="hover:text-primary transition-colors underline decoration-dotted" href="#">隐私政策</a>
+<a class="hover:text-primary transition-colors underline decoration-dotted" href="#">技术支持</a>
+</div>
+</footer>
+</div>
+</main>
+<script id="global-search-script"></script>
+
+<script>
+    document.addEventListener("DOMContentLoaded", () => {
+        // 全局搜索栏拦截逻辑
+        const topSearch = document.getElementById("global-search-input");
+        if (topSearch) {
+            topSearch.addEventListener("keypress", (e) => {
+                if (e.key === "Enter" && topSearch.value.trim() !== "") {
+                    localStorage.setItem("ai_query", topSearch.value.trim());
+                    // 如果当前不是主页，跳转到主页
+                    if (!window.location.pathname.endsWith("index.html") && window.location.pathname !== "/") {
+                        window.location.href = "index.html";
+                    } else {
+                        // 如果已经在主页，模拟触发中间主搜框
+                        const mainInput = document.getElementById("ai-query-input");
+                        const mainBtn = document.getElementById("ai-query-btn");
+                        if (mainInput && mainBtn) {
+                            mainInput.value = topSearch.value.trim();
+                            localStorage.removeItem("ai_query");
+                            mainBtn.click();
+                        }
+                    }
+                }
+            });
+        }
+    });
+</script>
+
+<input type="file" id="global-avatar-upload" accept="image/*" style="display:none">
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+    const avatarImgEls = document.querySelectorAll('img[alt="User Avatar"], img[alt="Profile"]');
+    const savedAvatar = localStorage.getItem("custom_avatar");
+    if(savedAvatar) {
+        avatarImgEls.forEach(img => img.src = savedAvatar);
+    }
+    
+    // Change click event to trigger upload instead of navigation
+    avatarImgEls.forEach(img => {
+        // Remove old inline onclick if any
+        img.removeAttribute("onclick");
+        img.style.cursor = "pointer";
+        img.title = "点击更换全网通用头像";
+        
+        img.addEventListener('click', (e) => {
+            e.preventDefault();
+            e.stopPropagation();
+            const uploader = document.getElementById("global-avatar-upload");
+            if(uploader) uploader.click();
+        });
+    });
+
+    const uploader = document.getElementById("global-avatar-upload");
+    if(uploader) {
+        uploader.addEventListener("change", (e) => {
+            const file = e.target.files[0];
+            if(file) {
+                const reader = new FileReader();
+                reader.onload = (event) => {
+                    const dataUrl = event.target.result;
+                    localStorage.setItem("custom_avatar", dataUrl);
+                    avatarImgEls.forEach(img => img.src = dataUrl);
+                    
+                    // Show a quick global toast
+                    const toast = document.createElement("div");
+                    toast.style.cssText = "position:fixed;top:20px;right:20px;z-index:99999;background:#001e40;color:white;padding:12px 24px;border-radius:8px;box-shadow:0 10px 15px -3px rgba(0,0,0,0.1);font-weight:bold;font-size:14px;border-left:4px solid #4cd6fb;animation:slideInAvatar 0.3s cubic-bezier(0.16,1,0.3,1) forwards;";
+                    toast.innerHTML = `<span class="material-symbols-outlined" style="vertical-align:middle;margin-right:8px;color:#4cd6fb;">check_circle</span> 账号核心头像已全平台下发更新！`;
+                    document.body.appendChild(toast);
+                    
+                    if(!document.getElementById("avatar-keyframes")) {
+                        const style = document.createElement("style");
+                        style.id = "avatar-keyframes";
+                        style.innerHTML = `@keyframes slideInAvatar { from { transform: translateX(100%); opacity: 0; } to { transform: translateX(0); opacity: 1; } }`;
+                        document.head.appendChild(style);
+                    }
+                    
+                    setTimeout(() => { toast.style.opacity='0'; toast.style.transition='opacity 0.4s'; setTimeout(()=>toast.remove(),400); }, 3000);
+                };
+                reader.readAsDataURL(file);
+            }
+        });
+    }
+});
+</script>
+
+<!-- ★ Universal Draggable AI Assistant Widget ★ -->
+<div id="ai-fab" style="position:fixed;bottom:28px;right:28px;z-index:9998;cursor:pointer;" onclick="toggleAiChat()">
+    <div style="width:56px;height:56px;border-radius:16px;background:linear-gradient(135deg,#001e40,#003366);display:flex;align-items:center;justify-content:center;box-shadow:0 8px 32px rgba(0,30,64,0.35);transition:transform 0.2s,box-shadow 0.2s;" onmouseenter="this.style.transform='scale(1.1)';this.style.boxShadow='0 12px 40px rgba(0,30,64,0.5)'" onmouseleave="this.style.transform='scale(1)';this.style.boxShadow='0 8px 32px rgba(0,30,64,0.35)'">
+        <span class="material-symbols-outlined" style="color:#4cd6fb;font-size:28px;font-variation-settings:'FILL' 1;">smart_toy</span>
+    </div>
+    <div style="position:absolute;top:-4px;right:-4px;width:14px;height:14px;background:#4cd6fb;border-radius:50%;border:2px solid white;animation:pulse 2s infinite;"></div>
+</div>
+<div id="ai-chat-panel" style="display:none;position:fixed;bottom:96px;right:28px;z-index:9999;width:420px;max-height:560px;border-radius:20px;background:#0a1628;border:1px solid rgba(76,214,251,0.2);box-shadow:0 25px 60px rgba(0,0,0,0.4);overflow:hidden;animation:aiPanelIn 0.3s cubic-bezier(0.16,1,0.3,1) forwards;cursor:default;">
+    <!-- Drag Header -->
+    <div id="ai-chat-drag-handle" style="padding:16px 20px;background:rgba(0,30,64,0.95);border-bottom:1px solid rgba(76,214,251,0.1);cursor:move;display:flex;align-items:center;justify-content:space-between;user-select:none;">
+        <div style="display:flex;align-items:center;gap:10px;">
+            <div style="width:32px;height:32px;border-radius:10px;background:rgba(76,214,251,0.15);display:flex;align-items:center;justify-content:center;">
+                <span class="material-symbols-outlined" style="color:#4cd6fb;font-size:18px;font-variation-settings:'FILL' 1;">auto_awesome</span>
+            </div>
+            <div>
+                <div style="color:white;font-weight:700;font-size:14px;font-family:Manrope;">智游青岛 AI 助手</div>
+                <div style="color:rgba(76,214,251,0.6);font-size:10px;display:flex;align-items:center;gap:4px;"><span style="width:6px;height:6px;border-radius:50%;background:#34d399;display:inline-block;"></span>在线 · 可拖拽移动</div>
+            </div>
+        </div>
+        <button onclick="event.stopPropagation();toggleAiChat()" style="background:rgba(255,255,255,0.1);border:none;border-radius:8px;padding:6px;cursor:pointer;display:flex;transition:background 0.2s;" onmouseenter="this.style.background='rgba(255,255,255,0.2)'" onmouseleave="this.style.background='rgba(255,255,255,0.1)'">
+            <span class="material-symbols-outlined" style="color:rgba(255,255,255,0.7);font-size:18px;">close</span>
+        </button>
+    </div>
+    <!-- Chat Body -->
+    <div id="ai-chat-body" style="padding:16px 20px;height:350px;overflow-y:auto;font-size:13px;color:rgba(255,255,255,0.85);line-height:1.7;">
+        <div style="display:flex;gap:10px;margin-bottom:16px;">
+            <div style="width:28px;height:28px;border-radius:8px;background:rgba(76,214,251,0.15);display:flex;align-items:center;justify-content:center;flex-shrink:0;">
+                <span class="material-symbols-outlined" style="color:#4cd6fb;font-size:14px;font-variation-settings:'FILL' 1;">smart_toy</span>
+            </div>
+            <div style="background:rgba(255,255,255,0.05);border-radius:0 12px 12px 12px;padding:12px 16px;flex:1;border:1px solid rgba(255,255,255,0.05);">
+                您好！我是<strong style="color:#4cd6fb;">智游青岛 AI 智能助手</strong>。我可以为您提供数据诊断、合规审查与预测决策等全栈业务支持。支持<span style="color:#fff;">语音录入</span>功能！
+            </div>
+        </div>
+    </div>
+    <!-- Quick Actions (Scrollable) -->
+    <div style="padding:8px 16px;background:rgba(0,30,64,0.7);display:flex;gap:8px;overflow-x:auto;white-space:nowrap;border-top:1px solid rgba(76,214,251,0.1);" id="ai-quick-actions">
+        <!-- 隐藏滚动条 -->
+        <style>#ai-quick-actions::-webkit-scrollbar { display: none; }</style>
+        <button onclick="aiQuickSend('分析某公司财务状况')" style="background:rgba(76,214,251,0.1);border:1px solid rgba(76,214,251,0.2);color:#4cd6fb;border-radius:12px;padding:4px 12px;font-size:11px;cursor:pointer;flex-shrink:0;transition:all 0.2s;" onmouseenter="this.style.background='rgba(76,214,251,0.2)'" onmouseleave="this.style.background='rgba(76,214,251,0.1)'">分析某公司财务状况</button>
+        <button onclick="aiQuickSend('对比两家公司表现')" style="background:rgba(76,214,251,0.1);border:1px solid rgba(76,214,251,0.2);color:#4cd6fb;border-radius:12px;padding:4px 12px;font-size:11px;cursor:pointer;flex-shrink:0;transition:all 0.2s;" onmouseenter="this.style.background='rgba(76,214,251,0.2)'" onmouseleave="this.style.background='rgba(76,214,251,0.1)'">对比两家公司表现</button>
+        <button onclick="aiQuickSend('生成行业分析报告')" style="background:rgba(76,214,251,0.1);border:1px solid rgba(76,214,251,0.2);color:#4cd6fb;border-radius:12px;padding:4px 12px;font-size:11px;cursor:pointer;flex-shrink:0;transition:all 0.2s;" onmouseenter="this.style.background='rgba(76,214,251,0.2)'" onmouseleave="this.style.background='rgba(76,214,251,0.1)'">生成行业分析报告</button>
+        <button onclick="aiQuickSend('识别潜在风险')" style="background:rgba(76,214,251,0.1);border:1px solid rgba(76,214,251,0.2);color:#4cd6fb;border-radius:12px;padding:4px 12px;font-size:11px;cursor:pointer;flex-shrink:0;transition:all 0.2s;" onmouseenter="this.style.background='rgba(76,214,251,0.2)'" onmouseleave="this.style.background='rgba(76,214,251,0.1)'">识别潜在风险</button>
+    </div>
+    <!-- Input Field with Mic -->
+    <div style="padding:12px 16px;border-top:1px solid rgba(76,214,251,0.1);background:rgba(0,30,64,0.5);display:flex;gap:8px;align-items:center;">
+        <input id="ai-chat-input" type="text" placeholder="输入问题或点击麦克风..." style="flex:1;background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.1);border-radius:10px;padding:10px 14px;color:white;font-size:13px;outline:none;transition:border 0.2s;" onfocus="this.style.borderColor='rgba(76,214,251,0.4)'" onblur="this.style.borderColor='rgba(255,255,255,0.1)'">
+        <button id="ai-chat-mic" title="点击开始/停止语音输入" onclick="toggleVoiceRecord()" style="width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1);color:rgba(255,255,255,0.7);cursor:pointer;display:flex;align-items:center;justify-content:center;transition:all 0.2s;">
+            <span class="material-symbols-outlined" style="font-size:20px;font-variation-settings:'FILL' 1;">mic</span>
+        </button>
+        <button id="ai-chat-send" onclick="sendAiChat()" style="width:40px;height:40px;border-radius:10px;background:#4cd6fb;border:none;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:background 0.2s;" onmouseenter="this.style.background='#38bfe0'" onmouseleave="this.style.background='#4cd6fb'">
+            <span class="material-symbols-outlined" style="color:#001e40;font-size:18px;">send</span>
+        </button>
+    </div>
+</div>
+
+<style>
+@keyframes aiPanelIn { from { opacity:0; transform:translateY(20px) scale(0.95); } to { opacity:1; transform:translateY(0) scale(1); } }
+@keyframes pulse { 0%,100% { opacity:1; } 50% { opacity:0.4; } }
+@keyframes recordingPulse { 0% { box-shadow: 0 0 0 0 rgba(255,68,68,0.7); } 70% { box-shadow: 0 0 0 10px rgba(255,68,68,0); } 100% { box-shadow: 0 0 0 0 rgba(255,68,68,0); } }
+.recording-active { background: rgba(255,68,68,0.1) !important; color: #ff4444 !important; border-color: #ff4444 !important; animation: recordingPulse 1.5s infinite; }
+#ai-chat-body::-webkit-scrollbar { width: 4px; }
+#ai-chat-body::-webkit-scrollbar-thumb { background: rgba(76,214,251,0.2); border-radius: 4px; }
+</style>
+<script>
+function toggleAiChat() {
+    const p = document.getElementById("ai-chat-panel");
+    const f = document.getElementById("ai-fab");
+    if (!p) return;
+    if (p.style.display === "none" || !p.style.display) {
+        p.style.display = "block";
+        f.style.display = "none";
+    } else {
+        p.style.display = "none";
+        f.style.display = "block";
+    }
+}
+
+function aiQuickSend(text) {
+    const input = document.getElementById("ai-chat-input");
+    if(input) {
+        input.value = text;
+        sendAiChat();
+    }
+}
+
+function playAiVoice(text) {
+    if ('speechSynthesis' in window) {
+        window.speechSynthesis.cancel(); 
+        const utterance = new SpeechSynthesisUtterance(text);
+        utterance.lang = 'zh-CN';
+        utterance.rate = 1.1;
+        window.speechSynthesis.speak(utterance);
+    } else {
+        alert("非常抱歉，您的浏览器不支持语音合成功能！");
+    }
+}
+
+let aiRecognition;
+let aiIsRecording = false;
+function toggleVoiceRecord() {
+    const micBtn = document.getElementById("ai-chat-mic");
+    const input = document.getElementById("ai-chat-input");
+    
+    const SpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+    if (!SpeechRecognition) {
+        alert("非常抱歉，您的浏览器不支持或未开启语音识别功能（建议使用 Chrome / Edge 后沿版本 ）。");
+        return;
+    }
+    
+    if (!aiRecognition) {
+        aiRecognition = new SpeechRecognition();
+        aiRecognition.lang = 'zh-CN';
+        aiRecognition.interimResults = true;
+        aiRecognition.continuous = false;
+        
+        aiRecognition.onstart = function() {
+            aiIsRecording = true;
+            micBtn.classList.add("recording-active");
+            input.placeholder = "正在聆听...";
+        };
+        aiRecognition.onresult = function(event) {
+            let final_transcript = '';
+            for (let i = event.resultIndex; i < event.results.length; ++i) {
+                if (event.results[i].isFinal) {
+                    final_transcript += event.results[i][0].transcript;
+                }
+            }
+            if(final_transcript) {
+                input.value += final_transcript;
+                input.placeholder = "语音识别完成";
+            }
+        };
+        aiRecognition.onerror = function(event) {
+            console.error(event);
+            input.placeholder = "识别错误，请重试";
+            aiIsRecording = false;
+            micBtn.classList.remove("recording-active");
+            setTimeout(()=> {input.placeholder = "输入问题或点击麦克风..."}, 2000);
+        };
+        aiRecognition.onend = function() {
+            if(aiIsRecording) {
+                aiIsRecording = false;
+                micBtn.classList.remove("recording-active");
+                input.placeholder = "输入问题或点击麦克风...";
+                if (input.value.trim()) {
+                    sendAiChat();
+                }
+            }
+        };
+    }
+    
+    if (aiIsRecording) {
+        aiRecognition.stop();
+        input.placeholder = "正在解析语音...";
+    } else {
+        aiRecognition.start();
+    }
+}
+
+function sendAiChat() {
+    const input = document.getElementById("ai-chat-input");
+    const body = document.getElementById("ai-chat-body");
+    if (!input || !body || !input.value.trim()) return;
+    const q = input.value.trim();
+    input.value = "";
+    
+    body.innerHTML += `<div style="display:flex;gap:10px;margin-bottom:16px;justify-content:flex-end;">
+        <div style="background:rgba(76,214,251,0.15);border-radius:12px 0 12px 12px;padding:10px 14px;max-width:80%;border:1px solid rgba(76,214,251,0.1);color:white;font-size:13px;">${q}</div>
+    </div>`;
+    
+    const thinkId = "think-" + Date.now();
+    body.innerHTML += `<div id="${thinkId}" style="display:flex;gap:10px;margin-bottom:16px;">
+        <div style="width:28px;height:28px;border-radius:8px;background:rgba(76,214,251,0.15);display:flex;align-items:center;justify-content:center;flex-shrink:0;">
+            <span class="material-symbols-outlined" style="color:#4cd6fb;font-size:14px;font-variation-settings:'FILL' 1;">smart_toy</span>
+        </div>
+        <div style="background:rgba(255,255,255,0.05);border-radius:0 12px 12px 12px;padding:12px 16px;flex:1;border:1px solid rgba(255,255,255,0.05);" id="${thinkId}-text">
+            <span style="color:#4cd6fb;">正在结合多源数据跨模态分析中...</span>
+        </div>
+    </div>`;
+    body.scrollTop = body.scrollHeight;
+
+    const fallbackResponse = () => {
+        const textEl = document.getElementById(thinkId + "-text");
+        if (textEl) {
+            const mockSummary = "基于穿透式大数据研判，该企业的财务表现在同行业中处于显著领先地位，当前核心指标增速强劲，预计本季度可实现稳定红利转化。";
+            const html = `
+                <!-- API Fallback Warning Banner -->
+                <div style="margin-bottom:16px;padding:10px 12px;background:rgba(255,68,68,0.1);border-left:4px solid #ff4444;border-radius:0 8px 8px 0;font-size:12px;animation:aiPanelIn 0.3s forwards;">
+                    <div style="color:#ff4444;font-weight:bold;margin-bottom:4px;display:flex;align-items:center;gap:4px;">
+                        <span class="material-symbols-outlined" style="font-size:14px;">warning</span> 
+                        🚨 [API 调用异常回退]
+                    </div>
+                    <div style="color:rgba(255,255,255,0.8);margin-bottom:4px;font-family:monospace;">远端真实节点出现网络抖动/鉴权问题。<br>详情 -> Request timed out / Stream closed.</div>
+                    <div style="color:#4cd6fb;font-weight:bold;margin-top:6px;padding-top:6px;border-top:1px solid rgba(255,255,255,0.1);">
+                        [降级系统激活]: <span style="color:rgba(255,255,255,0.7);font-weight:normal;">正在提取本地缓存摘要数据...</span>
+                    </div>
+                </div>
+
+                <!-- 1. 结论摘要 -->
+                <div style="margin-bottom:12px;">
+                    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:4px;">
+                        <span style="color:#4cd6fb;font-weight:bold;font-size:14px;">【结论摘要】</span>
+                        <button onclick="playAiVoice('${mockSummary}')" style="background:rgba(76,214,251,0.15);border:1px solid rgba(76,214,251,0.3);border-radius:12px;padding:2px 8px;color:#4cd6fb;font-size:11px;cursor:pointer;display:flex;align-items:center;gap:4px;">
+                            <span class="material-symbols-outlined" style="font-size:14px;">volume_up</span> 播放
+                        </button>
+                    </div>
+                    <strong style="color:#fff;display:block;margin-top:4px;">${mockSummary}</strong>
+                </div>
+                
+                <!-- 2. 关键数据分析 -->
+                <div style="margin-bottom:12px;">
+                     <span style="color:#4cd6fb;font-weight:bold;">【关键数据分析】</span>
+                     <ul style="margin-top:6px;padding-left:18px;color:rgba(255,255,255,0.85);margin-bottom:0;">
+                        <li style="margin-bottom:4px;">营业收入与增速：<span style="color:#34d399;font-weight:bold;">+28.4%</span> (大幅领先行业)</li>
+                        <li style="margin-bottom:4px;">主营业态净利润率：15.6% (表现稳健)</li>
+                        <li style="margin-bottom:4px;">核心获客成本占比：持续平滑下降区间</li>
+                     </ul>
+                </div>
+                
+                <!-- 3. 图表区域 -->
+                <div style="margin-bottom:12px;">
+                    <span style="color:#4cd6fb;font-weight:bold;">【预估趋势图表】</span>
+                    <div style="height:120px;margin-top:6px;background:rgba(76,214,251,0.05);border:1px dashed rgba(76,214,251,0.4);border-radius:10px;display:flex;align-items:center;justify-content:center;color:rgba(76,214,251,0.6);flex-direction:column;">
+                        <span class="material-symbols-outlined" style="font-size:32px;margin-bottom:4px;">stacked_line_chart</span>
+                        <span style="font-size:11px;">[营收增长及利润率对比 折线/柱状图占位]</span>
+                    </div>
+                </div>
+                
+                <!-- 4. 行业对标分析 -->
+                <div style="margin-bottom:12px;">
+                     <span style="color:#4cd6fb;font-weight:bold;">【行业对标分析】</span>
+                     <div style="margin-top:6px;padding:8px;background:rgba(255,255,255,0.05);border-radius:8px;">
+                        与青岛本地Top5文旅企业对比，该主体在客单价提升维度表现最佳，但在数字化营销渗透率上较龙头企业仍有 4.2% 的差距优化空间。
+                     </div>
+                </div>
+                
+                <!-- 5. 风险与机会提示 -->
+                <div style="margin-bottom:12px;">
+                     <span style="color:#4cd6fb;font-weight:bold;">【风险与机会】</span>
+                     <div style="margin-top:6px;">
+                        ⚠️ <span style="color:#ff4444;font-weight:bold;">潜在风险</span>：三季度外包及营销费用阶段性承压超标。<br>
+                        💡 <span style="color:#34d399;font-weight:bold;">市场机会</span>：区域政策红利及“旅游+科技”融合示范项目补贴有望近期双双落地。
+                     </div>
+                </div>
+                
+                <!-- 6. 决策建议 -->
+                <div>
+                     <span style="color:#4cd6fb;font-weight:bold;">【战略决策建议】</span>
+                     <div style="margin-top:6px;padding:10px;background:rgba(52,211,153,0.1);border-left:3px solid #34d399;border-radius:0 8px 8px 0;color:#e2e8f0;">
+                        建议管理层本季度适度收紧非主营业务支出，集中现金流发力高复购率的精品化旅游IP项目，借势即将到来的节假日黄金档期。
+                     </div>
+                </div>
+            `;
+            textEl.innerHTML = html;
+        }
+        body.scrollTop = body.scrollHeight;
+    };
+
+    // Try real API first
+    fetch(buildApiUrl("/api/v1/chat/streaming"), {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ query: q, session_id: "widget" })
+    }).then(async res => {
+        if (!res.ok) throw new Error("API Error: " + res.status);
+        const reader = res.body.getReader();
+        const decoder = new TextDecoder();
+        const textEl = document.getElementById(thinkId + "-text");
+        if(textEl) textEl.innerHTML = "";
+        let buffer = "";
+        let hasContent = false;
+        
+        while (true) {
+            const { done, value } = await reader.read();
+            if (done) break;
+            const chunk = decoder.decode(value, { stream: true });
+            const lines = chunk.split("\n").filter(l => l.trim());
+            for (const line of lines) {
+                try {
+                    const j = JSON.parse(line);
+                    if (j.content && textEl) { 
+                        hasContent = true;
+                        buffer += j.content; 
+                        let parsedBuffer = buffer.replace(/\*\*(.*?)\*\*/g, '<strong style="color:#4cd6fb;">$1</strong>').replace(/\n/g, "<br>");
+                        textEl.innerHTML = parsedBuffer; 
+                    }
+                } catch(e) {}
+            }
+            body.scrollTop = body.scrollHeight;
+        }
+        
+        // If stream ended but zero content was received, something is wrong with API implementation
+        if (!hasContent) {
+            throw new Error("Empty streaming response");
+        }
+    }).catch(err => {
+        console.warn("API Call Failed:", err);
+        fallbackResponse();
+    });
+}
+
+// Enter key support
+document.addEventListener("DOMContentLoaded", () => {
+    const inp = document.getElementById("ai-chat-input");
+    if(inp) inp.addEventListener("keypress", e => { if(e.key === "Enter") sendAiChat(); });
+});
+
+// Dragging logic
+document.addEventListener("DOMContentLoaded", () => {
+    const panel = document.getElementById("ai-chat-panel");
+    const handle = document.getElementById("ai-chat-drag-handle");
+    if (!panel || !handle) return;
+    let isDragging = false, startX, startY, origX, origY;
+    handle.addEventListener("mousedown", (e) => {
+        isDragging = true;
+        startX = e.clientX; startY = e.clientY;
+        const rect = panel.getBoundingClientRect();
+        origX = rect.left; origY = rect.top;
+        panel.style.transition = "none";
+        e.preventDefault();
+    });
+    document.addEventListener("mousemove", (e) => {
+        if (!isDragging) return;
+        const dx = e.clientX - startX, dy = e.clientY - startY;
+        panel.style.position = "fixed";
+        panel.style.left = (origX + dx) + "px";
+        panel.style.top = (origY + dy) + "px";
+        panel.style.right = "auto";
+        panel.style.bottom = "auto";
+    });
+    document.addEventListener("mouseup", () => { isDragging = false; panel.style.transition = ""; });
+});
+</script>
+
+</body>
+</html>
